@@ -16,13 +16,13 @@
 > ### 3.3 Sprint 1 Planning 
 
 # Diseño de la Arquitectura 
-## 1. Alcance 
-## 2. Dimensiones del sistema y Requisitos no funcionales
-## 3. Modelado del dominio
-## 4. Descripción de los componentes 
-## 5. Diagrama de componentes del sistema 
-## 6. Tecnologías a emplear 
+> ### 1. Alcance 
+> ### 2. Dimensiones del sistema y Requisitos no funcionales
+> ### 3. Modelado del dominio
+> ### 4. Descripción de los componentes 
+> ### 5. Diagrama de componentes del sistema 
+> ### 6. Tecnologías a emplear 
 
 # Diseño de Interfaces 
-## 1. Prototipo 
-## 2. Prueba de prototipo 
+> ## 1. Prototipo 
+> ## 2. Prueba de prototipo 
