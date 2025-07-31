@@ -1,14 +1,34 @@
 # Definición del Proyecto
 ### 1. Generalidades del Proyecto
 > ### 1.1 Descripción del problema y su solución software
-> ### 1.2 Personas y roles del proyecto
-En Colombia, las enfermedades del cacao como la moniliasis y la escoba de bruja afectan gravemente la productividad y calidad del fruto. Actualmente, los métodos de detección son tardíos, poco precisos y dependen del criterio visual de los agricultores, lo cual puede causar pérdidas significativas.
+> > En Colombia, y particularmente en Antioquia, las enfermedades en el cacao (en este caso la Moniliasis) afectan gravemente la productividad y calidad del fruto. Actualmente, los métodos de detección son tardíos, poco precisos y dependen del criterio visual de los agricultores, lo cual puede causar pérdidas significativas.
 
 La solución planteada es un sistema inteligente compuesto por sensores capacitivos conectados a una app móvil que determina el estado del fruto (inmaduro, maduro, enfermo). Además, la app contará con geolocalización, para mapear zonas de cultivo con presencia de enfermedades, creando alertas comunitarias y permitiendo a los agricultores tomar decisiones informadas.
 
 Esta app funcionará como una especie de SIATA agrícola, identificando y visualizando focos de enfermedad en tiempo real sobre un mapa, con alertas y análisis históricos.
 
+> ### 1.2 Personas y roles del proyecto
 > ### 1.3 Público objetivo y contexto
+> > El sistema está dirigido a:
+Pequeños y medianos agricultores de cacao, ubicados en regiones rurales de Colombia.
+
+Asociaciones agrícolas interesadas en el monitoreo de plagas y enfermedades.
+
+Investigadores agroindustriales, para análisis de patrones de comportamiento.
+
+Contexto técnico:
+
+Dispositivo sensor capacitivo conectado a un microcontrolador STM32.
+
+Transmisión de datos a una app móvil vía Bluetooth.
+
+Procesamiento e interpretación de la señal.
+
+Visualización en tiempo real del estado del fruto + ubicación GPS.
+
+Mapa tipo “calor” para observar zonas afectadas.
+
+Posible conexión a base de datos en la nube (Firebase o Supabase).
 > ### 1.4 Descripción del proceso de interacción
 > ### 1.5  Glosario de términos 
 
