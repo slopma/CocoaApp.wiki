@@ -24,5 +24,5 @@
 > ### 6. Tecnologías a emplear 
 
 # Diseño de Interfaces 
-> ## 1. Prototipo 
-> ## 2. Prueba de prototipo 
+> #### 1. Prototipo 
+> #### 2. Prueba de prototipo 
