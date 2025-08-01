@@ -57,6 +57,23 @@
 ### 2. Determinación de necesidades
 > ### 2.1 Requisitos Funcionales
 > ### 2.2 Exploración de antecedentes
+> > A. Plantix
+> > > URL: https://plantix.net
+> > > App que diagnostica enfermedades por foto. No muestra mapas comunitarios ni zonas críticas.
+
+> > B. AgroSmart
+> > URL: https://agrosmart.com.br
+> > Herramienta para grandes cultivos, centrada en clima y sensores. No es accesible para pequeños agricultores.
+
+> > C. CropIn
+> > URL: https://www.cropin.com
+> > Plataforma empresarial con análisis satelital. No permite entrada manual ni mapas comunitarios.
+
+> > Diferenciador de nuestra app:
+> > - Simple, accesible, específica para cacao.
+> > - Visualiza zonas enfermas en un mapa comunitario.
+> > - Se adapta a las necesidades y geolocalización del cacaocultor. 
+> > - Integración con sensores precisos. 
 
 ### 3. User Story Mapping y Backlog del producto 
 > ### 3.1 Story Mapping
