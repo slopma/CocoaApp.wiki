@@ -19,7 +19,7 @@
 > > - Investigadores agroindustriales, para análisis de patrones de comportamiento.
 
 > > Contexto técnico:
-> > - Dispositivo sensor capacitivo conectado a un microcontrolador ESP2.
+> > - Dispositivo sensor capacitivo conectado a un microcontrolador ESP32.
 > > - Transmisión de datos a una app móvil vía Bluetooth y WiFi.
 > > - Procesamiento e interpretación de la señal.
 > > - Visualización en tiempo real del estado del fruto + ubicación GPS.
@@ -46,7 +46,7 @@ SARA FALTA DIAGRAMA DE FLUJO
 
 > ### 1.5  Glosario de términos 
 > > - Capacitancia: Magnitud eléctrica que se relaciona con el estado interno del fruto.
-> > - STM32: Microcontrolador utilizado para procesar señales del sensor.
+> > - ESP32: Microcontrolador utilizado para procesar señales del sensor.
 > > - SIATA: Sistema de Alerta Temprana del Valle de Aburrá; referencia conceptual para este proyecto.
 > > - Geolocalización: Registro de coordenadas del lugar donde se hace el análisis.
 > > - Mapa de calor: Visualización en colores según intensidad o frecuencia de eventos.
@@ -69,6 +69,8 @@ SARA FALTA DIAGRAMA DE FLUJO
 > > > URL: https://www.cropin.com
 > > > Plataforma empresarial con análisis satelital. No permite entrada manual ni mapas comunitarios.
 
+> > <img width="1169" height="491" alt="image" src="https://github.com/user-attachments/assets/8066ba3e-bdcf-4a6e-b0f7-cd84a3a6a383" />
+
 > > Diferenciador de nuestra app:
 > > - Simple, accesible, específica para cacao.
 > > - Visualiza zonas enfermas en un mapa comunitario.
@@ -78,7 +80,6 @@ SARA FALTA DIAGRAMA DE FLUJO
 ### 3. User Story Mapping y Backlog del producto 
 > ### 3.1 Story Mapping
 > > Objetivo principal del usuario: Monitorear el estado de salud del cacao y visualizar zonas afectadas en un mapa.
-
 
 > > Épica 1: Gestión de usuario y cultivo
 > > > - HU01: Como agricultor, quiero registrarme en la app para guardar mi información.
