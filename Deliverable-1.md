@@ -98,7 +98,7 @@ SARA FALTA DIAGRAMA DE FLUJO
 > > > - HU09: Como agricultor, quiero ver un historial de mis registros de análisis.
 > > > - HU10: Como agricultor, quiero exportar mis datos por zona y fecha.
 
-SARA PASARLO A UNA TABLA O CANVA
+> > <img width="885" height="315" alt="image" src="https://github.com/user-attachments/assets/12db1d72-d557-4a9f-8c8c-628ace3fe1c9" />
 
 
 > ### 3.2 Backlog
