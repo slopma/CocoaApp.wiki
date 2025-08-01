@@ -103,7 +103,9 @@ SARA PASARLO A UNA TABLA O CANVA
 
 > ### 3.2 Backlog
 > > Se adjunta el backlog del proyecto (por ahora): 
+
 SARA PONER LA IMAGEN CON LAS HU
+
 > ### 3.3 Sprint 1 Planning 
 > >
 
@@ -117,4 +119,9 @@ SARA PONER LA IMAGEN CON LAS HU
 
 # Diseño de Interfaces 
 > ### 1. Prototipo 
+> > Se adjuntan algunos de los Mockups realizados para la elaboración de la app: 
+> > - <img width="1024" height="1536" alt="img3" src="https://github.com/user-attachments/assets/b5c638ed-94c8-46f4-ad61-fc2339e0472a" />
+> > - <img width="1024" height="1536" alt="img2" src="https://github.com/user-attachments/assets/a27bae5a-f738-4736-96c7-38584269a0e8" />
+> > - <img width="1024" height="1536" alt="img1" src="https://github.com/user-attachments/assets/932953c9-6066-4e18-aa45-2c53baad6353" />
+
 > ### 2. Prueba de prototipo 
