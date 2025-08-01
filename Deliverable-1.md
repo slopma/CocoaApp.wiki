@@ -120,6 +120,7 @@ SARA PONER LA IMAGEN CON LAS HU
 # Diseño de Interfaces 
 > ### 1. Prototipo 
 > > Se adjuntan algunos de los Mockups realizados para la elaboración de la app: 
+
 > > <img width="693" height="374" alt="image" src="https://github.com/user-attachments/assets/047954ed-9a3b-4034-9f12-33690f2c4dbd" />
 
 
