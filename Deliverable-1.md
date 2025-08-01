@@ -116,6 +116,10 @@ SARA PONER LA IMAGEN CON LAS HU
 > ### 4. Descripción de los componentes 
 > ### 5. Diagrama de componentes del sistema 
 > ### 6. Tecnologías a emplear 
+> > Se adjunta, un resumen de las tecnologías a utilizar en el proyecto.
+
+> > <img width="729" height="236" alt="image" src="https://github.com/user-attachments/assets/0cd01a10-7a4c-4440-8d08-6101f059453c" />
+
 
 # Diseño de Interfaces 
 > ### 1. Prototipo 
