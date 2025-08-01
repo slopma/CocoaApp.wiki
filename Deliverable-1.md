@@ -102,7 +102,10 @@ SARA PASARLO A UNA TABLA O CANVA
 
 
 > ### 3.2 Backlog
+> > Se adjunta el backlog del proyecto (por ahora): 
+SARA PONER LA IMAGEN CON LAS HU
 > ### 3.3 Sprint 1 Planning 
+> >
 
 # Diseño de la Arquitectura 
 > ### 1. Alcance 
