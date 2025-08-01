@@ -19,8 +19,8 @@
 > > - Investigadores agroindustriales, para análisis de patrones de comportamiento.
 
 > > Contexto técnico:
-> > - Dispositivo sensor capacitivo conectado a un microcontrolador STM32.
-> > - Transmisión de datos a una app móvil vía Bluetooth.
+> > - Dispositivo sensor capacitivo conectado a un microcontrolador ESP2.
+> > - Transmisión de datos a una app móvil vía Bluetooth y WiFi.
 > > - Procesamiento e interpretación de la señal.
 > > - Visualización en tiempo real del estado del fruto + ubicación GPS.
 > > - Mapa tipo “calor” para observar zonas afectadas.
