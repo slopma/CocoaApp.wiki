@@ -9,7 +9,7 @@
 
 > ### 1.2 Personas y roles del proyecto
 > > El proyecto está compuesto por: 
-> > - <img width="497" height="247" alt="image" src="https://github.com/user-attachments/assets/280fadf6-1ff9-418e-b9e1-b7782cb1ab44" />
+> > <img width="497" height="247" alt="image" src="https://github.com/user-attachments/assets/280fadf6-1ff9-418e-b9e1-b7782cb1ab44" />
 
 > ### 1.3 Público objetivo y contexto
 > > El sistema está dirigido a:
@@ -25,6 +25,7 @@
 > > - Mapa tipo “calor” para observar zonas afectadas.
 > > - Posible conexión a base de datos en la nube (Firebase o Supabase).
 > >  <img width="941" height="523" alt="image" src="https://github.com/user-attachments/assets/b214b3d0-aa86-42a5-99c0-9fa79f3d1789" />
+
 > > SARA FALTA EL DIAGRAMA DE CONTEXTO 
 
 > ### 1.4 Descripción del proceso de interacción
@@ -39,6 +40,7 @@
 > > - Si hay múltiples registros enfermos cercanos, genera una alerta de zona crítica.
 > > - Envía reportes. 
 > > - El usuario puede consultar un historial o exportar reportes.
+
 > > SARA FALTA DIAGRAMA DE FLUJO 
 
 > ### 1.5  Glosario de términos 
