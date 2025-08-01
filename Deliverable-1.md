@@ -27,7 +27,7 @@
 > > - Posible conexión a base de datos en la nube (Firebase o Supabase).
 > >  <img width="941" height="523" alt="image" src="https://github.com/user-attachments/assets/b214b3d0-aa86-42a5-99c0-9fa79f3d1789" />
 
-> > SARA FALTA EL DIAGRAMA DE CONTEXTO 
+SARA FALTA EL DIAGRAMA DE CONTEXTO 
 
 > ### 1.4 Descripción del proceso de interacción
 
@@ -42,7 +42,7 @@
 > > - Envía reportes. 
 > > - El usuario puede consultar un historial o exportar reportes.
 
-> > SARA FALTA DIAGRAMA DE FLUJO 
+SARA FALTA DIAGRAMA DE FLUJO 
 
 > ### 1.5  Glosario de términos 
 > > - Capacitancia: Magnitud eléctrica que se relaciona con el estado interno del fruto.
@@ -62,12 +62,12 @@
 > > > App que diagnostica enfermedades por foto. No muestra mapas comunitarios ni zonas críticas.
 
 > > B. AgroSmart
-> > URL: https://agrosmart.com.br
-> > Herramienta para grandes cultivos, centrada en clima y sensores. No es accesible para pequeños agricultores.
+> > > URL: https://agrosmart.com.br
+> > > Herramienta para grandes cultivos, centrada en clima y sensores. No es accesible para pequeños agricultores.
 
 > > C. CropIn
-> > URL: https://www.cropin.com
-> > Plataforma empresarial con análisis satelital. No permite entrada manual ni mapas comunitarios.
+> > > URL: https://www.cropin.com
+> > > Plataforma empresarial con análisis satelital. No permite entrada manual ni mapas comunitarios.
 
 > > Diferenciador de nuestra app:
 > > - Simple, accesible, específica para cacao.
@@ -77,6 +77,30 @@
 
 ### 3. User Story Mapping y Backlog del producto 
 > ### 3.1 Story Mapping
+> > Objetivo principal del usuario: Monitorear el estado de salud del cacao y visualizar zonas afectadas en un mapa.
+
+
+> > Épica 1: Gestión de usuario y cultivo
+> > > - HU01: Como agricultor, quiero registrarme en la app para guardar mi información.
+> > > - HU02: Como agricultor, quiero registrar mis cultivos y lotes para organizarlos.
+
+> > Épica 2: Registro de análisis
+> > > - HU03: Como agricultor, quiero registrar manualmente el estado del fruto (sano, maduro, enfermo).
+> > > - HU04: Como agricultor, quiero que se capture automáticamente mi ubicación cuando realizo un análisis.
+> > > - HU05: Como agricultor, quiero guardar los datos del análisis para consultar después.
+
+> > Épica 3: Visualización en mapa
+> > > - HU06: Como agricultor, quiero ver en un mapa todos los registros de análisis.
+> > > - HU07: Como agricultor, quiero identificar zonas con alta concentración de enfermedades mediante colores o alertas.
+> > > - HU08: Como agricultor, quiero poder filtrar los datos del mapa por fecha o lote.
+
+> > Épica 4: Historial y reportes
+> > > - HU09: Como agricultor, quiero ver un historial de mis registros de análisis.
+> > > - HU10: Como agricultor, quiero exportar mis datos por zona y fecha.
+
+SARA PASARLO A UNA TABLA O CANVA
+
+
 > ### 3.2 Backlog
 > ### 3.3 Sprint 1 Planning 
 
