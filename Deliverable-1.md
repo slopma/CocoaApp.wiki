@@ -3,11 +3,14 @@
 > ### 1.1 Descripción del problema y su solución software
 > > En Colombia, y particularmente en Antioquia, las enfermedades en el cacao (en este caso la Moniliasis) afectan gravemente la productividad y calidad del fruto. Actualmente, los métodos de detección son tardíos, poco precisos y dependen del criterio visual de los agricultores, lo cual puede causar pérdidas significativas.
 
-> > La solución planteada es un sistema inteligente compuesto por sensores capacitivos conectados a una app móvil que determina el estado del fruto (inmaduro, maduro, enfermo). Además, la app contará con geolocalización, para mapear zonas de cultivo con presencia de enfermedades, creando alertas comunitarias y permitiendo a los agricultores tomar decisiones informadas.
+> > La solución planteada es un sistema inteligente compuesto por sensores capacitivos (desarrollados en el SISE de EAFIT) conectados a una app móvil que determina el estado del fruto (inmaduro, maduro, enfermo). Además, la app contará con geolocalización, para mapear zonas de cultivo con presencia de enfermedades, creando alertas comunitarias y permitiendo a los agricultores tomar decisiones informadas.
 
 > > Esta app funcionará como una especie de SIATA agrícola, identificando y visualizando focos de enfermedad en tiempo real sobre un mapa, con alertas y análisis históricos.
 
 > ### 1.2 Personas y roles del proyecto
+> > El proyecto está compuesto por: 
+> > - <img width="497" height="247" alt="image" src="https://github.com/user-attachments/assets/280fadf6-1ff9-418e-b9e1-b7782cb1ab44" />
+
 > ### 1.3 Público objetivo y contexto
 > > El sistema está dirigido a:
 > > - Pequeños y medianos agricultores de cacao, ubicados en regiones rurales de Antioquia.
@@ -22,9 +25,31 @@
 > > - Mapa tipo “calor” para observar zonas afectadas.
 > > - Posible conexión a base de datos en la nube (Firebase o Supabase).
 > >  <img width="941" height="523" alt="image" src="https://github.com/user-attachments/assets/b214b3d0-aa86-42a5-99c0-9fa79f3d1789" />
+> > SARA FALTA EL DIAGRAMA DE CONTEXTO 
 
 > ### 1.4 Descripción del proceso de interacción
+
+> > Usuario: Agricultor
+> > - Conecta el sensor al fruto.
+> > - El microcontrolador procesa la capacitancia.
+> > - Envía el valor a la app móvil.
+> > - La app interpreta el estado del fruto (colores/íconos).
+> > - Geolocaliza automáticamente el análisis.
+> > - Guarda el dato en la nube y lo visualiza en el mapa.
+> > - Si hay múltiples registros enfermos cercanos, genera una alerta de zona crítica.
+> > - Envía reportes. 
+> > - El usuario puede consultar un historial o exportar reportes.
+> > SARA FALTA DIAGRAMA DE FLUJO 
+
 > ### 1.5  Glosario de términos 
+> > - Capacitancia: Magnitud eléctrica que se relaciona con el estado interno del fruto.
+> > - STM32: Microcontrolador utilizado para procesar señales del sensor.
+> > - SIATA: Sistema de Alerta Temprana del Valle de Aburrá; referencia conceptual para este proyecto.
+> > - Geolocalización: Registro de coordenadas del lugar donde se hace el análisis.
+> > - Mapa de calor: Visualización en colores según intensidad o frecuencia de eventos.
+> > - Firebase: Plataforma usada para almacenamiento y análisis de datos en tiempo real.
+> > - Moniliasis: Enfermedad fúngica que afecta principalmente al cultivo de cacao, afectando su desarrollo y calidad.
+> > - SISE: Semillero de Sistemas Embebidos de la Universidad EAFIT. 
 
 ### 2. Determinación de necesidades
 > ### 2.1 Requisitos Funcionales
