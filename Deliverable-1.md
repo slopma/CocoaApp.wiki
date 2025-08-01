@@ -120,10 +120,50 @@ SARA FALTA DIAGRAMA DE FLUJO
 
 # Diseño de la Arquitectura 
 > ### 1. Alcance 
+> > El MVP del proyecto se limita a:
+> > - Registrar análisis del estado del fruto de manera manual.
+> > - Geolocalizar automáticamente el análisis.
+> > - Guardar los datos en la nube.
+> > - Mostrar un mapa con los registros realizados.
+> > - Visualizar zonas críticas mediante alertas visuales.
+> > - Consultar historial de registros por zona y fecha.
+> > - Integración de sensor. 
+> > - Panel web para análisis masivo.
+
 > ### 2. Dimensiones del sistema y Requisitos no funcionales
+> > - Usuarios esperados: hasta 100 agricultores en pruebas piloto.
+> > - Peticiones estimadas: 1000-1500 mensuales (registro y consulta).
+> > - Tiempo de respuesta esperado: menos de 2 segundos por operación.
+
+> > Requisitos no funcionales:
+> > - Usabilidad: interfaz intuitiva, diseño rural-friendly.
+> > - Accesibilidad: posible uso sin conexión (caché local temporal).
+> > - Seguridad: autenticación de usuarios (Google/Firebase Auth).
+> > - Mantenibilidad: código modular, repositorio en GitHub.
+> > - Escalabilidad: integración futura con sensores y dashboard web.
+
 > ### 3. Modelado del dominio
+
+SARA PEGAR DIAGRAMA DE CLASES 
+
 > ### 4. Descripción de los componentes 
+> > Se adjunta la descripción de los componentes del sistema que se emplearán en el proyecto. 
+
+> > <img width="886" height="209" alt="image" src="https://github.com/user-attachments/assets/3424d4c5-c4eb-458a-adf4-a75ce1863554" />
+
 > ### 5. Diagrama de componentes del sistema 
+> > Descripción del flujo:
+> > - El usuario usa la app para registrar un análisis.
+> > - La app envía los datos (estado + ubicación) al backend.
+> > - El backend guarda en PostgreSQL (estructura) e InfluxDB (consultas por tiempo).
+> > - Si se detecta acumulación de enfermedades en una zona → se genera una alerta.
+> > - Firebase envía una notificación push a los usuarios cercanos.
+> > - El mapa (OpenStreetMap) se actualiza en tiempo real con los nuevos puntos.
+
+> > Se adjunta el diagrama de componentes del sistema a continuación: 
+
+SARA PEGAR DIAGRAMA DE COMPONENTES
+
 > ### 6. Tecnologías a emplear 
 > > Se adjunta, un resumen de las tecnologías a utilizar en el proyecto.
 
