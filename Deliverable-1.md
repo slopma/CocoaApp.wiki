@@ -103,9 +103,17 @@ SARA FALTA DIAGRAMA DE FLUJO
 
 
 > ### 3.2 Backlog
-> > Se adjunta el backlog del proyecto (por ahora): 
+> > La siguiente es una descripción de lo que se encuentra a detalle en el backlog del proyecto: 
 
-SARA PONER LA IMAGEN CON LAS HU
+> > HU03: Como agricultor, quiero registrar un análisis manual
+> > > - Tareas: Crear formulario - Agregar campos de estado (sano, maduro, enfermo) - Validar entrada de datos.
+> > > - Criterios de Aceptación: El usuario puede registrar el análisis y se guarda correctamente.
+> > > - Estimación: 3 puntos. 
+> > > - Responsable: Dev Frontend.
+
+> > Se adjunta el backlog del proyecto (por ahora) con las HU:
+
+> > SARA PONER IMAGEN 
 
 > ### 3.3 Sprint 1 Planning 
 > >
