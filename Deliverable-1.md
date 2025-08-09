@@ -10,7 +10,7 @@
 > ### 1.2 Personas y roles del proyecto
 > > El proyecto está compuesto por: 
 
-> > <img width="453" height="325" alt="image" src="https://github.com/user-attachments/assets/0b4ecac7-3e95-472e-8b47-9d3ec1fecd2b" />
+> > <img width="453" height="328" alt="image" src="https://github.com/user-attachments/assets/ca200912-c0bd-43ca-b36b-1fa32106c8e1" />
 
 
 > ### 1.3 Público objetivo y contexto
