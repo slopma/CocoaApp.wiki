@@ -1,4 +1,4 @@
-# Definición del Proyecto
+# Definición del Producto
 ### 1. Generalidades del Proyecto
 > ### 1.1 Descripción del problema y su solución software
 > > En Colombia, y particularmente en Antioquia, las enfermedades en el cacao (en este caso la Moniliasis) afectan gravemente la productividad y calidad del fruto. Actualmente, los métodos de detección son tardíos, poco precisos y dependen del criterio visual de los agricultores, lo cual puede causar pérdidas significativas.
