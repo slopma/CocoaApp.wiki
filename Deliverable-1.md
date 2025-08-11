@@ -28,22 +28,16 @@
 > > - Posible conexión a base de datos en la nube (Firebase o Supabase).
 > >  <img width="941" height="523" alt="image" src="https://github.com/user-attachments/assets/b214b3d0-aa86-42a5-99c0-9fa79f3d1789" />
 
-SARA FALTA EL DIAGRAMA DE CONTEXTO 
+> > DIAGRAMA DE CONTEXTO 
+> > <img width="623" height="622" alt="Contexto drawio (1) drawio" src="https://github.com/user-attachments/assets/dabf2074-3f3f-43cd-8b61-606a3be53538" />
 
 > ### 1.4 Descripción del proceso de interacción
 
 > > Usuario: Agricultor
-> > - Conecta el sensor al fruto.
-> > - El microcontrolador procesa la capacitancia.
-> > - Envía el valor a la app móvil.
-> > - La app interpreta el estado del fruto (colores/íconos).
-> > - Geolocaliza automáticamente el análisis.
-> > - Guarda el dato en la nube y lo visualiza en el mapa.
-> > - Si hay múltiples registros enfermos cercanos, genera una alerta de zona crítica.
-> > - Envía reportes. 
-> > - El usuario puede consultar un historial o exportar reportes.
-
-SARA FALTA DIAGRAMA DE FLUJO 
+> > A continuación, una breve descripción del flujo del programa.  
+> > Usuario: Administrador finca/Agricultor  
+> > Diagrama de flujo:  
+> > <img width="849" height="819" alt="CocoApp_Flujo drawio (3)" src="https://github.com/user-attachments/assets/25c0eb9a-ce4e-4d19-9946-d31e509618e8" />
 
 > ### 1.5  Glosario de términos 
 > > - Capacitancia: Magnitud eléctrica que se relaciona con el estado interno del fruto.
@@ -57,6 +51,39 @@ SARA FALTA DIAGRAMA DE FLUJO
 
 ### 2. Determinación de necesidades
 > ### 2.1 Requisitos Funcionales
+> > Técnicas utilizadas: Lluvia de ideas + historias de usuario  
+> > Participantes: Equipo completo 
+> > Evidencias: Fotos de la sesión y trabajo en la wiki
+> > <img width="1094" height="549" alt="image" src="https://github.com/user-attachments/assets/64290601-c793-49cd-9c0c-f9cfb7e8e0e0"/>
+
+> > Requisitos funcionales: 
+> > - RF01: Capturar ubicación GPS del análisis. 
+> > - RF02: Visualizar los registros en un mapa interactivo. 
+> > - RF03: Mostrar alertas visuales por zonas críticas. 
+> > - RF04: Guardar registros históricos con filtros por fecha y zona. 
+> > - RF05: Registrar y editar información del cultivo y del usuario. 
+
+> > Para explicarlo mucho mejor decidimos dividirlo en módulos que contienen ciertos requisitos. Son los siguientes:  
+> > Módulo: Usuario:
+> > > - RF01. El sistema debe permitir a los usuarios registrarse y autenticarse mediante email y contraseña. 
+> > > - RF02. El sistema debe permitir recuperar o cambiar la contraseña. 
+> > > - RF03. El sistema debe permitir cerrar sesión. 
+> > > - RF04. El sistema debe permitir ver y editar datos del perfil. 
+
+> > Módulo: Análisis de cacao 
+> > > - RF05. El sistema debe permitir registrar un análisis con: Estado del fruto (sano, maduro, enfermo) - Comentario opcional -Foto (codificada en base64) - Medida en nanofaradios (nF) - Ubicación geográfica automática (GeoJSON). 
+> > > - RF06. El sistema debe guardar el análisis asociado a: Usuario que lo hizo - Lote y cultivo - Fecha y hora (timestamp) 
+
+> > Módulo: Mapa 
+> > > - RF07. El sistema debe mostrar en un mapa (OpenStreetMap) todos los análisis registrados como puntos geoetiquetados. 
+> > > - RF08. El sistema debe permitir ver en un panel emergente los detalles  del análisis al presionar un punto (foto, comentario, nF, estado, etiqueta). 
+
+> > Módulo: Alertas 
+> > > - RF09. El sistema debe calcular si en una zona se supera un umbral de frutos enfermos. Si se supera el umbral, el sistema debe generar una alerta y enviar una notificación push al usuario. 
+
+> > Módulo: Historial - 
+> > > - RF11. El sistema debe permitir consultar un historial filtrable de análisis (por fecha, lote, estado, etc.). 
+
 > ### 2.2 Exploración de antecedentes
 > > A. Plantix
 > > > URL: https://plantix.net
@@ -86,8 +113,8 @@ SARA FALTA DIAGRAMA DE FLUJO
 > > > - HU01: Como agricultor, quiero registrarme en la app para guardar mi información.
 > > > - HU02: Como agricultor, quiero registrar mis cultivos y lotes para organizarlos.
 
-> > Épica 2: Registro de análisis
-> > > - HU03: Como agricultor, quiero registrar manualmente el estado del fruto (sano, maduro, enfermo).
+> > Épica 2: Análisis de los datos
+> > > - HU03: Como agricultor, quiero visualizar el estado del fruto (sano, maduro, enfermo).
 > > > - HU04: Como agricultor, quiero que se capture automáticamente mi ubicación cuando realizo un análisis.
 > > > - HU05: Como agricultor, quiero guardar los datos del análisis para consultar después.
 
@@ -100,7 +127,7 @@ SARA FALTA DIAGRAMA DE FLUJO
 > > > - HU09: Como agricultor, quiero ver un historial de mis registros de análisis.
 > > > - HU10: Como agricultor, quiero exportar mis datos por zona y fecha.
 
-> > <img width="885" height="315" alt="image" src="https://github.com/user-attachments/assets/12db1d72-d557-4a9f-8c8c-628ace3fe1c9" />
+> > <img width="723" height="256" alt="image" src="https://github.com/user-attachments/assets/1388764c-87d4-4ee5-80eb-41f465061a4d" />
 
 
 > ### 3.2 Backlog
@@ -113,16 +140,19 @@ SARA FALTA DIAGRAMA DE FLUJO
 > > > - Responsable: Dev Frontend.
 
 > > Se adjunta el backlog del proyecto (por ahora) con las HU:
+> > <img width="575" height="444" alt="image" src="https://github.com/user-attachments/assets/1f9bb32d-ba7e-4691-b0c2-999f1d3fd393" />
 
-> > SARA PONER IMAGEN 
 
 > ### 3.3 Sprint 1 Planning 
-> >
+> > Las HU relacionadas al sprint 1 también se encuentran en el backlog. Hicimos énfasis en: 
+> > > - Enviar y guardar datos con FastAPI
+> > > - Mostrar mapa con puntos geoetiquetados ***
+> > > - Enviar alerta si se supera umbral
+> > > - Notificación push ***
 
 # Diseño de la Arquitectura 
 > ### 1. Alcance 
 > > El MVP del proyecto se limita a:
-> > - Registrar análisis del estado del fruto de manera manual.
 > > - Geolocalizar automáticamente el análisis.
 > > - Guardar los datos en la nube.
 > > - Mostrar un mapa con los registros realizados.
@@ -130,6 +160,11 @@ SARA FALTA DIAGRAMA DE FLUJO
 > > - Consultar historial de registros por zona y fecha.
 > > - Integración de sensor. 
 > > - Panel web para análisis masivo.
+
+> > En cuanto a la estructura modular del proyecto, tenemos los siguientes diagramas, del Frontend y Backend respectivamente:  
+> > - <img width="821" height="498" alt="image" src="https://github.com/user-attachments/assets/5d41d9dc-06ba-4bc3-8d8f-1e94e9a542f4"/>
+> > - <img width="781" height="413" alt="image (1)" src="https://github.com/user-attachments/assets/7cafc06c-e1ac-4588-ad28-91348249b337"/>
+
 
 > ### 2. Dimensiones del sistema y Requisitos no funcionales
 > > - Usuarios esperados: hasta 100 agricultores en pruebas piloto.
@@ -144,28 +179,20 @@ SARA FALTA DIAGRAMA DE FLUJO
 > > - Escalabilidad: integración futura con sensores y dashboard web.
 
 > ### 3. Modelado del dominio
-
-SARA PEGAR DIAGRAMA DE CLASES 
+> > En cuanto al dominio, consideramos las siguientes entidades principales:  
+> > - Usuario (id, nombre, correo, rol) 
+> > - Cultivo (id, nombre, ubicación, usuario_id) 
+> > - Lote (id, nombre, cultivo_id) 
+> > - Análisis (id, estado_fruto, ubicación, fecha, lote_id) 
+> > - Zona (id, coordenadas, nivel_alerta) 
+> > - Alerta (id, tipo, zona_id, fecha) 
 
 > ### 4. Descripción de los componentes 
 > > Se adjunta la descripción de los componentes del sistema que se emplearán en el proyecto. 
 
-> > <img width="886" height="209" alt="image" src="https://github.com/user-attachments/assets/3424d4c5-c4eb-458a-adf4-a75ce1863554" />
+> > <img width="733" height="144" alt="image" src="https://github.com/user-attachments/assets/f60457b2-b13e-4434-acfa-05d6eddb6245" />
 
-> ### 5. Diagrama de componentes del sistema 
-> > Descripción del flujo:
-> > - El usuario usa la app para registrar un análisis.
-> > - La app envía los datos (estado + ubicación) al backend.
-> > - El backend guarda en PostgreSQL (estructura) e InfluxDB (consultas por tiempo).
-> > - Si se detecta acumulación de enfermedades en una zona → se genera una alerta.
-> > - Firebase envía una notificación push a los usuarios cercanos.
-> > - El mapa (OpenStreetMap) se actualiza en tiempo real con los nuevos puntos.
-
-> > Se adjunta el diagrama de componentes del sistema a continuación: 
-
-SARA PEGAR DIAGRAMA DE COMPONENTES
-
-> ### 6. Tecnologías a emplear 
+> ### 5. Tecnologías a emplear 
 > > Se adjunta, un resumen de las tecnologías a utilizar en el proyecto.
 
 > > <img width="729" height="236" alt="image" src="https://github.com/user-attachments/assets/0cd01a10-7a4c-4440-8d08-6101f059453c" />
@@ -179,3 +206,7 @@ SARA PEGAR DIAGRAMA DE COMPONENTES
 
 
 > ### 2. Prueba de prototipo 
+> > Se le presentan los mockups anteriores a los diferentes Product Owner y todos están de acuerdo con los diseños preliminares e iniciales de la app.  
+
+> > Nos recomiendan hacer énfasis en el tema del mapa, ya que consideran que es lo 
+que tiene más valor tanto para ellos como para los usuarios finales. 
