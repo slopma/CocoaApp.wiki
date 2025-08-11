@@ -28,7 +28,7 @@
 > > - Posible conexión a base de datos en la nube (Firebase o Supabase).
 > >  <img width="941" height="523" alt="image" src="https://github.com/user-attachments/assets/b214b3d0-aa86-42a5-99c0-9fa79f3d1789" />
 
-> > DIAGRAMA DE CONTEXTO 
+> > Diagrama de contexto:
 
 > > <img width="623" height="622" alt="Contexto drawio (1) drawio" src="https://github.com/user-attachments/assets/dabf2074-3f3f-43cd-8b61-606a3be53538"/>
 
@@ -38,6 +38,7 @@
 > > A continuación, una breve descripción del flujo del programa.  
 > > Usuario: Administrador finca/Agricultor  
 > > Diagrama de flujo:  
+
 > > <img width="849" height="819" alt="CocoApp_Flujo drawio (3)" src="https://github.com/user-attachments/assets/25c0eb9a-ce4e-4d19-9946-d31e509618e8"/>
 
 > ### 1.5  Glosario de términos 
@@ -141,6 +142,7 @@
 > > > - Responsable: Dev Frontend.
 
 > > Se adjunta el backlog del proyecto (por ahora) con las HU:
+
 > > <img width="575" height="444" alt="image" src="https://github.com/user-attachments/assets/1f9bb32d-ba7e-4691-b0c2-999f1d3fd393" />
 
 
@@ -163,6 +165,7 @@
 > > - Panel web para análisis masivo.
 
 > > En cuanto a la estructura modular del proyecto, tenemos los siguientes diagramas, del Frontend y Backend respectivamente:  
+
 > > - <img width="821" height="498" alt="image" src="https://github.com/user-attachments/assets/5d41d9dc-06ba-4bc3-8d8f-1e94e9a542f4"/>
 > > - <img width="781" height="413" alt="image (1)" src="https://github.com/user-attachments/assets/7cafc06c-e1ac-4588-ad28-91348249b337"/>
 
