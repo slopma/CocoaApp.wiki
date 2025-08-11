@@ -29,7 +29,8 @@
 > >  <img width="941" height="523" alt="image" src="https://github.com/user-attachments/assets/b214b3d0-aa86-42a5-99c0-9fa79f3d1789" />
 
 > > DIAGRAMA DE CONTEXTO 
-> > <img width="623" height="622" alt="Contexto drawio (1) drawio" src="https://github.com/user-attachments/assets/dabf2074-3f3f-43cd-8b61-606a3be53538" />
+
+> > <img width="623" height="622" alt="Contexto drawio (1) drawio" src="https://github.com/user-attachments/assets/dabf2074-3f3f-43cd-8b61-606a3be53538"/>
 
 > ### 1.4 Descripción del proceso de interacción
 
@@ -37,7 +38,7 @@
 > > A continuación, una breve descripción del flujo del programa.  
 > > Usuario: Administrador finca/Agricultor  
 > > Diagrama de flujo:  
-> > <img width="849" height="819" alt="CocoApp_Flujo drawio (3)" src="https://github.com/user-attachments/assets/25c0eb9a-ce4e-4d19-9946-d31e509618e8" />
+> > <img width="849" height="819" alt="CocoApp_Flujo drawio (3)" src="https://github.com/user-attachments/assets/25c0eb9a-ce4e-4d19-9946-d31e509618e8"/>
 
 > ### 1.5  Glosario de términos 
 > > - Capacitancia: Magnitud eléctrica que se relaciona con el estado interno del fruto.
