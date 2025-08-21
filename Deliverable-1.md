@@ -194,13 +194,12 @@
 > ### 4. Descripción de los componentes 
 > > Se adjunta la descripción de los componentes del sistema que se emplearán en el proyecto. 
 
-> > <img width="733" height="144" alt="image" src="https://github.com/user-attachments/assets/f60457b2-b13e-4434-acfa-05d6eddb6245" />
+> > <img width="814" height="152" alt="image" src="https://github.com/user-attachments/assets/90bb009c-25c6-4c00-91c6-390033386dc0" />
 
 > ### 5. Tecnologías a emplear 
 > > Se adjunta, un resumen de las tecnologías a utilizar en el proyecto.
 
-> > <img width="829" height="194" alt="image" src="https://github.com/user-attachments/assets/4d601704-e8d1-4f0c-8877-91c961887514" />
-
+> > <img width="808" height="176" alt="image" src="https://github.com/user-attachments/assets/5fcba124-479c-44a2-9ef8-b46557848f8c" />
 
 
 # Diseño de Interfaces 
