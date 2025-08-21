@@ -199,7 +199,8 @@
 > ### 5. Tecnologías a emplear 
 > > Se adjunta, un resumen de las tecnologías a utilizar en el proyecto.
 
-> > <img width="729" height="236" alt="image" src="https://github.com/user-attachments/assets/0cd01a10-7a4c-4440-8d08-6101f059453c" />
+> > <img width="829" height="194" alt="image" src="https://github.com/user-attachments/assets/4d601704-e8d1-4f0c-8877-91c961887514" />
+
 
 
 # Diseño de Interfaces 
