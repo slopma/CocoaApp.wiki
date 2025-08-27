@@ -1,67 +1,38 @@
 # Plan de Negocio
 ### 1. Plan de Negocio
 > ### 1.1 Resumen Ejecutivo
-> > Descripción del Negocio: 
-> > - Texto texto
-
-> > Fundadores / Equipo de Gestión: 
-> > - Texto texto
-
-> > Productos / Servicios: 
-> > - Texto texto
-
-> > Mercado Objetivo: 
-> > - Texto texto
-
-> > Competencia: 
-> > - Texto texto
-
-> > Objetivos a Corto y Largo Plazo: 
-> > - Texto texto
+> > - Descripción del Negocio: 
+> > - Fundadores / Equipo de Gestión: 
+> > - Productos / Servicios: 
+> > - Mercado Objetivo: 
+> > - Competencia: 
+> > - Objetivos a Corto y Largo Plazo: 
 
 > ### 1.2 Descripción del Negocio
-> > Historia y Antecedentes:
-> > - Texto texto
-
-> > Misión y Visión:
-> > - Texto texto
-
-> > Valores:
-> > - Texto texto
+> > - Historia y Antecedentes:
+> > - Misión y Visión:
+> > - Valores:
 
 > ### 1.3 Análisis del Mercado
-> > Investigación del Mercado:
-> > Segmentación del Mercado:
-> > Clientes Objetivo:
-> > Análisis y Competencia:
+> > - Investigación del Mercado:
+> > - Segmentación del Mercado:
+> > - Clientes Objetivo:
+> > - Análisis y Competencia:
 
 > ### 1.4 Producto o Servicio
-> > Descripción delProducto / Servicio:
-> > - Texto texto 
-
-> > Propuesta de Valor:
-> > - Texto texto
-
-> > Ciclo de Vida del Producto:
-> > - Texto texto
+> > - Descripción delProducto / Servicio:
+> > - Propuesta de Valor:
+> > - Ciclo de Vida del Producto:
 
 > ### 1.5 Implementación 
-> > Cronograma:
-> > - Texto texto 
-
-> > Hitos Clave:
-> > - Texto texto
-
-> > Recursos Necesarios:
-> > - Texto texto
+> > - Cronograma:
+> > - Hitos Clave:
+> > - Recursos Necesarios:
 
 ### 2.  Desarrollo de código
 > ### 2.1 Desarrollo Sprint1
-> > Cumplimiento funcional:
-> > - Texto texto
-
-> > Gestión técnica del desarrollo:
-> > - Texto texto
+> > - Cumplimiento funcional:
+> > - Gestión técnica del desarrollo:
 
 ### 3. Diseño de casos de Pruebas Funcionales
 > ### 3.1 Casos de pruebas:
