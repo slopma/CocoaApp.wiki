@@ -1,12 +1,18 @@
 # Plan de Negocio
 ### 1. Plan de Negocio
 > ### 1.1 Resumen Ejecutivo
-> > Descripción del Negocio
-> > Fundadores / Equipo de Gestión
-> > Productos / Servicios 
-> > Mercado Objetivo
-> > Competencia
-> > Objetivos a Corto y Largo Plazo
+> > Descripción del Negocio: 
+> > Texto texto
+> > Fundadores / Equipo de Gestión: 
+> > Texto texto
+> > Productos / Servicios: 
+> > Texto texto
+> > Mercado Objetivo: 
+> > Texto texto
+> > Competencia: 
+> > Texto texto
+> > Objetivos a Corto y Largo Plazo: 
+> > Texto texto
 
 > ### 1.2 Descripción del Negocio
 > > Historia y Antecedentes:
