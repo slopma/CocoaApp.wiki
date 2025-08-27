@@ -68,7 +68,7 @@
 > ### 3.2 Ejecución de pruebas y errores:
 > ### 3.3 Conexión HU-CP-Errores:
  
-# 4. Checklist Calidad del Software 
+### 4. Checklist Calidad del Software 
 > ### 4.1 Estándares de nombramiento
 > ### 4.2 Análisis estático de código
  
