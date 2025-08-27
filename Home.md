@@ -4,3 +4,4 @@ Here you'll find important information about our project. Let's take a look at o
 
 #### Deliverables:
 * [Deliverable 1](https://github.com/slopma/P2_CocoaApp_/wiki/Deliverable-1)
+* [Deliverable 2](https://github.com/slopma/P2_CocoaApp_/wiki/Deliverable-2)
