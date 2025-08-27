@@ -1,26 +1,45 @@
-# Definición del Producto
-### 1. Generalidades del Proyecto
-> ### 1.1 Descripción del problema y su solución software
-> ### 1.2 Personas y roles del proyecto
-> ### 1.3 Público objetivo y contexto
-> ### 1.4 Descripción del proceso de interacción
-> ### 1.5  Glosario de términos 
+# Plan de Negocio
+### 1. Plan de Negocio
+> ### 1.1 Resumen Ejecutivo
+> > Descripción del Negocio
+> > Fundadores / Equipo de Gestión
+> > Productos / Servicios 
+> > Mercado Objetivo
+> > Competencia
+> > Objetivos a Corto y Largo Plazo
 
-### 2. Determinación de necesidades
-> ### 2.1 Requisitos Funcionales
-> ### 2.2 Exploración de antecedentes
+> ### 1.2 Descripción del Negocio
+> > Historia y Antecedentes:
+> > Misión y Visión:
+> > Valores:
 
-### 3. User Story Mapping y Backlog del producto 
-> ### 3.1 Story Mapping
-> ### 3.2 Backlog
-> ### 3.3 Sprint 1 Planning 
+> ### 1.3 Análisis del Mercado
+> > Investigación del Mercado:
+> > Segmentación del Mercado:
+> > Clientes Objetivo:
+> > Análisis y Competencia:
 
-# Diseño de la Arquitectura 
-> ### 1. Alcance 
-> ### 2. Dimensiones del sistema y Requisitos no funcionales
-> ### 3. Modelado del dominio
-> ### 4. Descripción de los componentes 
-> ### 5. Tecnologías a emplear 
+> ### 1.4 Producto o Servicio
+> > Descripción delProducto / Servicio:
+> > Propuesta de Valor:
+> > Ciclo de Vida del Producto:
 
-# Diseño de Interfaces 
+> ### 1.5 Implementación 
+> > Cronograma:
+> > Hitos Clave:
+> > Recursos Necesarios:
 
+### 2.  Desarrollo de código
+> ### 2.1 Desarrollo Sprint1
+> > Cumplimiento funcional:
+> > Gestión técnica del desarrollo:
+
+### 3. Diseño de casos de Pruebas Funcionales
+> ### 3.1 Casos de pruebas:
+> ### 3.2 Ejecución de pruebas y errores:
+> ### 3.3 Conexión HU-CP-Errores:
+ 
+# 4. Checklist Calidad del Software 
+> ### 4.1 Estándares de nombramiento
+> ### 4.2 Análisis estático de código
+ 
