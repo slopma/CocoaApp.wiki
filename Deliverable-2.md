@@ -2,6 +2,8 @@
 ### 1. Plan de Negocio
 > ### 1.1 Resumen Ejecutivo
 > > - **Descripción del Negocio:**
+> > > Cocoa App es una innovadora aplicación web diseñada para optimizar el cultivo de cacao en la región de Antioquia, Colombia. Abordamos el crítico problema de la detección temprana de enfermedades y la evaluación precisa del estado de maduración de los frutos, dos factores que impactan significativamente la productividad y la calidad del cacao. Nuestra solución permite a los cacaoteros identificar y tratar enfermedades antes de que causen daños extensos, y cosechar los frutos en su punto óptimo de madurez, maximizando así su rendimiento y rentabilidad.
+
 > > - **Fundadores / Equipo de Gestión:**
 > > - **Productos / Servicios:** 
 > > - **Mercado Objetivo:** 
