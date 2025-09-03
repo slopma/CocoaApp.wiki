@@ -7,6 +7,8 @@
 > > - **Fundadores / Equipo de Gestión:**
 > > - **Productos / Servicios:** 
 > > - **Mercado Objetivo:** 
+> > > Nuestro mercado objetivo principal son los pequeños y medianos productores de cacao en Antioquia, que representan una parte significativa de la industria cacaotera de la región. También nos dirigimos a cooperativas agrícolas, asociaciones de productores y empresas procesadoras de cacao que buscan mejorar la eficiencia y la calidad de su cadena de suministro.
+
 > > - **Competencia:** 
 > > - **Objetivos a Corto y Largo Plazo:** 
 
