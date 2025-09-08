@@ -1,216 +1,209 @@
-# Definición del Producto
-### 1. Generalidades del Proyecto
-> ### 1.1 Descripción del problema y su solución software
-> > En Colombia, y particularmente en Antioquia, las enfermedades en el cacao (en este caso la Moniliasis) afectan gravemente la productividad y calidad del fruto. Actualmente, los métodos de detección son tardíos, poco precisos y dependen del criterio visual de los agricultores, lo cual puede causar pérdidas significativas.
+# Product Definition
+### 1. Project Overview
+> ### 1.1 Description of the Problem and Its Software Solution
+> > In Colombia, and particularly in Antioquia, cacao diseases (in this case, Moniliasis) severely affect fruit productivity and quality. Currently, detection methods are slow, inaccurate, and rely on farmers' visual judgment, which can cause significant losses.
 
-> > La solución planteada es un sistema inteligente compuesto por sensores capacitivos (desarrollados en el SISE de EAFIT) conectados a una app móvil que determina el estado del fruto (inmaduro, maduro, enfermo). Además, la app contará con geolocalización, para mapear zonas de cultivo con presencia de enfermedades, creando alertas comunitarias y permitiendo a los agricultores tomar decisiones informadas.
+> > The proposed solution is an intelligent system composed of capacitive sensors (developed at EAFIT's SISE) connected to a mobile app that determines the fruit's condition (unripe, ripe, diseased). Additionally, the app will feature geolocation to map growing areas with disease presence, creating community alerts and allowing farmers to make informed decisions.
 
-> > Esta app funcionará como una especie de SIATA agrícola, identificando y visualizando focos de enfermedad en tiempo real sobre un mapa, con alertas y análisis históricos.
+> > This app will function as a kind of agricultural SIATA, identifying and visualizing disease outbreaks in real time on a map, with alerts and historical analysis.
 
-> ### 1.2 Personas y roles del proyecto
-> > El proyecto está compuesto por: 
+> ### 1.2 Project People and Roles
+> > The project is composed of:
 
 > > <img width="453" height="328" alt="image" src="https://github.com/user-attachments/assets/ca200912-c0bd-43ca-b36b-1fa32106c8e1" />
 
+> ### 1.3 Target Audience and Context
+> > The system is aimed at:
+> > - Small and medium-sized cocoa farmers located in rural regions of Antioquia.
+> > - Agricultural associations interested in pest and disease monitoring.
+> > - Agroindustrial researchers for behavior pattern analysis.
 
-> ### 1.3 Público objetivo y contexto
-> > El sistema está dirigido a:
-> > - Pequeños y medianos agricultores de cacao, ubicados en regiones rurales de Antioquia.
-> > - Asociaciones agrícolas interesadas en el monitoreo de plagas y enfermedades.
-> > - Investigadores agroindustriales, para análisis de patrones de comportamiento.
+> > Technical Context:
+> > - Capacitive sensor device connected to an ESP32 microcontroller.
+> > - Data transmission to a mobile app via Bluetooth and WiFi.
+> > - Signal processing and interpretation.
+> > - Real-time display of fruit status + GPS location.
+> > - Heat map to observe affected areas.
+> > - Possible connection to a cloud database (Firebase or Supabase).
+> > <img width="941" height="523" alt="image" src="https://github.com/user-attachments/assets/b214b3d0-aa86-42a5-99c0-9fa79f3d1789" />
 
-> > Contexto técnico:
-> > - Dispositivo sensor capacitivo conectado a un microcontrolador ESP32.
-> > - Transmisión de datos a una app móvil vía Bluetooth y WiFi.
-> > - Procesamiento e interpretación de la señal.
-> > - Visualización en tiempo real del estado del fruto + ubicación GPS.
-> > - Mapa tipo “calor” para observar zonas afectadas.
-> > - Posible conexión a base de datos en la nube (Firebase o Supabase).
-> >  <img width="941" height="523" alt="image" src="https://github.com/user-attachments/assets/b214b3d0-aa86-42a5-99c0-9fa79f3d1789" />
+> > Context diagram:
 
-> > Diagrama de contexto:
+> > <img width="623" height="622" alt="drawio context (1) drawio" src="https://github.com/user-attachments/assets/dabf2074-3f3f-43cd-8b61-606a3be53538"/>
 
-> > <img width="623" height="622" alt="Contexto drawio (1) drawio" src="https://github.com/user-attachments/assets/dabf2074-3f3f-43cd-8b61-606a3be53538"/>
+> ### 1.4 Description of the interaction process
 
-> ### 1.4 Descripción del proceso de interacción
-
-> > Usuario: Agricultor
-> > A continuación, una breve descripción del flujo del programa.  
-> > Usuario: Administrador finca/Agricultor  
-> > Diagrama de flujo:  
+> > User: Farmer
+> > Below is a brief description of the program flow.
+> > User: Farm Administrator/Farmer
+> > Flowchart:
 
 > > <img width="849" height="819" alt="CocoApp_Flujo drawio (3)" src="https://github.com/user-attachments/assets/25c0eb9a-ce4e-4d19-9946-d31e509618e8"/>
 
-> ### 1.5  Glosario de términos 
-> > - Capacitancia: Magnitud eléctrica que se relaciona con el estado interno del fruto.
-> > - ESP32: Microcontrolador utilizado para procesar señales del sensor.
-> > - SIATA: Sistema de Alerta Temprana del Valle de Aburrá; referencia conceptual para este proyecto.
-> > - Geolocalización: Registro de coordenadas del lugar donde se hace el análisis.
-> > - Mapa de calor: Visualización en colores según intensidad o frecuencia de eventos.
-> > - Firebase: Plataforma usada para almacenamiento y análisis de datos en tiempo real.
-> > - Moniliasis: Enfermedad fúngica que afecta principalmente al cultivo de cacao, afectando su desarrollo y calidad.
-> > - SISE: Semillero de Sistemas Embebidos de la Universidad EAFIT. 
+> ### 1.5 Glossary of Terms
+> > - Capacitance: Electrical magnitude related to the internal state of the fruit.
+> > - ESP32: Microcontroller used to process sensor signals.
+> > - SIATA: Early Warning System for the Aburrá Valley; conceptual reference for this project.
+> > - Geolocation: Recording of coordinates of the location where the analysis is performed.
+> > - Heat map: Color visualization based on intensity or frequency of events.
+> > - Firebase: Platform used for real-time data storage and analysis.
+> > - Moniliasis: Fungal disease that primarily affects cacao crops, affecting their development and quality.
+> > - SISE: Embedded Systems Seedbed at EAFIT University.
 
-### 2. Determinación de necesidades
-> ### 2.1 Requisitos Funcionales
-> > Técnicas utilizadas: Lluvia de ideas + historias de usuario  
-> > Participantes: Equipo completo 
-> > Evidencias: Fotos de la sesión y trabajo en la wiki
+### 2. Needs Determination
+> ### 2.1 Functional Requirements
+> > Techniques used: Brainstorming + user stories
+> > Participants: Full team
+> > Evidence: Photos of the session and work on the wiki
 > > <img width="1094" height="549" alt="image" src="https://github.com/user-attachments/assets/64290601-c793-49cd-9c0c-f9cfb7e8e0e0"/>
 
-> > Requisitos funcionales: 
-> > - RF01: Capturar ubicación GPS del análisis. 
-> > - RF02: Visualizar los registros en un mapa interactivo. 
-> > - RF03: Mostrar alertas visuales por zonas críticas. 
-> > - RF04: Guardar registros históricos con filtros por fecha y zona. 
-> > - RF05: Registrar y editar información del cultivo y del usuario. 
+> > Functional Requirements:
+> > - RF01: Capture GPS location of the analysis.
+> > - RF02: Display records on an interactive map.
+> > - RF03: Display visual alerts for critical areas.
+> > - RF04: Save historical records with filters by date and area.
+> > - RF05: Record and edit crop and user information.
 
-> > Para explicarlo mucho mejor decidimos dividirlo en módulos que contienen ciertos requisitos. Son los siguientes:  
-> > Módulo: Usuario:
-> > > - RF01. El sistema debe permitir a los usuarios registrarse y autenticarse mediante email y contraseña. 
-> > > - RF02. El sistema debe permitir recuperar o cambiar la contraseña. 
-> > > - RF03. El sistema debe permitir cerrar sesión. 
-> > > - RF04. El sistema debe permitir ver y editar datos del perfil. 
+> > To explain it better, we decided to divide it into modules that contain certain requirements. They are as follows:
+> > Module: User:
+> > > - RF01. The system must allow users to register and authenticate using email and password.
+> > > - RF02. The system must allow password recovery or change.
+> > > - RF03. The system must allow logging out.
+> > > - RF04. The system must allow viewing and editing profile data.
 
-> > Módulo: Análisis de cacao 
-> > > - RF05. El sistema debe permitir registrar un análisis con: Estado del fruto (sano, maduro, enfermo) - Comentario opcional -Foto (codificada en base64) - Medida en nanofaradios (nF) - Ubicación geográfica automática (GeoJSON). 
-> > > - RF06. El sistema debe guardar el análisis asociado a: Usuario que lo hizo - Lote y cultivo - Fecha y hora (timestamp) 
+> > Module: Cocoa Analysis
+> > > - RF05. The system must allow you to record an analysis with: Fruit condition (healthy, ripe, diseased) - Optional comment - Photo (base64 encoded) - Measurement in nanofarads (nF) - Automatic geographic location (GeoJSON).
+> > > - RF06. The system must save the analysis associated with: User who performed it - Lot and crop - Date and time (timestamp)
 
-> > Módulo: Mapa 
-> > > - RF07. El sistema debe mostrar en un mapa (OpenStreetMap) todos los análisis registrados como puntos geoetiquetados. 
-> > > - RF08. El sistema debe permitir ver en un panel emergente los detalles  del análisis al presionar un punto (foto, comentario, nF, estado, etiqueta). 
+> > Module: Map
+> > > - RF07. The system must display all analyses recorded as geotagged points on a map (OpenStreetMap).
+> > > - RF08. The system must allow viewing of analysis details in a pop-up panel when clicking on a point (photo, comment, ID, status, tag).
 
-> > Módulo: Alertas 
-> > > - RF09. El sistema debe calcular si en una zona se supera un umbral de frutos enfermos. Si se supera el umbral, el sistema debe generar una alerta y enviar una notificación push al usuario. 
+> > Module: Alerts
+> > > - RF09. The system must calculate whether a threshold for diseased fruit is exceeded in an area. If the threshold is exceeded, the system must generate an alert and send a push notification to the user.
 
-> > Módulo: Historial - 
-> > > - RF11. El sistema debe permitir consultar un historial filtrable de análisis (por fecha, lote, estado, etc.). 
+> > Module: History -
+> > > - RF11. The system must allow viewing a filterable analysis history (by date, batch, status, etc.).
 
-> ### 2.2 Exploración de antecedentes
+> ### 2.2 Background Scanning
 > > A. Plantix
 > > > URL: https://plantix.net
-> > > App que diagnostica enfermedades por foto. No muestra mapas comunitarios ni zonas críticas.
+> > > App that diagnoses diseases by photo. Does not display community maps or critical areas.
 
 > > B. AgroSmart
 > > > URL: https://agrosmart.com.br
-> > > Herramienta para grandes cultivos, centrada en clima y sensores. No es accesible para pequeños agricultores.
+> > > A tool for large-scale crops, focused on climate and sensors. Not accessible to small farmers.
 
 > > C. CropIn
 > > > URL: https://www.cropin.com
-> > > Plataforma empresarial con análisis satelital. No permite entrada manual ni mapas comunitarios.
+> > > A business platform with satellite analysis. Does not allow manual input or community maps.
 
 > > <img width="1169" height="491" alt="image" src="https://github.com/user-attachments/assets/8066ba3e-bdcf-4a6e-b0f7-cd84a3a6a383" />
 
-> > Diferenciador de nuestra app:
-> > - Simple, accesible, específica para cacao.
-> > - Visualiza zonas enfermas en un mapa comunitario.
-> > - Se adapta a las necesidades y geolocalización del cacaocultor. 
-> > - Integración con sensores precisos. 
+> > What makes our app different:
+> > - Simple, accessible, and specific to cocoa.
+> > - Visualizes diseased areas on a community map.
+> > - Adapts to the needs and geolocation of cocoa farmers.
+> > - Integration with precise sensors.
 
-### 3. User Story Mapping y Backlog del producto 
+### 3. User Story Mapping and Product Backlog
 > ### 3.1 Story Mapping
-> > Objetivo principal del usuario: Monitorear el estado de salud del cacao y visualizar zonas afectadas en un mapa.
+> > Main user objective: Monitor the health status of the cacao and view affected areas on a map.
 
-> > Épica 1: Gestión de usuario y cultivo
-> > > - HU01: Como agricultor, quiero registrarme en la app para guardar mi información.
-> > > - HU02: Como agricultor, quiero registrar mis cultivos y lotes para organizarlos.
+> > Epic 1: User and Crop Management
+> > > - HU01: As a farmer, I want to register in the app to save my information.
+> > > - HU02: As a farmer, I want to record my crops and plots to organize them.
 
-> > Épica 2: Análisis de los datos
-> > > - HU03: Como agricultor, quiero visualizar el estado del fruto (sano, maduro, enfermo).
-> > > - HU04: Como agricultor, quiero que se capture automáticamente mi ubicación cuando realizo un análisis.
-> > > - HU05: Como agricultor, quiero guardar los datos del análisis para consultar después.
+> > Epic 2: Data Analysis
+> > > - HU03: As a farmer, I want to view the status of the fruit (healthy, ripe, diseased).
+> > > - HU04: As a farmer, I want my location to be automatically captured when I perform an analysis.
+> > > - HU05: As a farmer, I want to save the analysis data for later reference.
 
-> > Épica 3: Visualización en mapa
-> > > - HU06: Como agricultor, quiero ver en un mapa todos los registros de análisis.
-> > > - HU07: Como agricultor, quiero identificar zonas con alta concentración de enfermedades mediante colores o alertas.
-> > > - HU08: Como agricultor, quiero poder filtrar los datos del mapa por fecha o lote.
+> > Epic 3: Map Visualization
+> > > - HU06: As a farmer, I want to see all analysis records on a map.
+> > > - HU07: As a farmer, I want to identify areas with a high concentration of diseases using colors or alerts.
+> > > - HU08: As a farmer, I want to be able to filter the map data by date or field.
 
-> > Épica 4: Historial y reportes
-> > > - HU09: Como agricultor, quiero ver un historial de mis registros de análisis.
-> > > - HU10: Como agricultor, quiero exportar mis datos por zona y fecha.
+> > Epic 4: History and Reports
+> > > - HU09: As a farmer, I want to see a history of my analysis records.
+> > > - HU10: As a farmer, I want to export my data by area and date.
 
 > > <img width="723" height="256" alt="image" src="https://github.com/user-attachments/assets/1388764c-87d4-4ee5-80eb-41f465061a4d" />
 
-
 > ### 3.2 Backlog
-> > La siguiente es una descripción de lo que se encuentra a detalle en el backlog del proyecto: 
+> > The following is a detailed description of the project backlog:
 
-> > HU03: Como agricultor, quiero registrar un análisis manual
-> > > - Tareas: Crear formulario - Agregar campos de estado (sano, maduro, enfermo) - Validar entrada de datos.
-> > > - Criterios de Aceptación: El usuario puede registrar el análisis y se guarda correctamente.
-> > > - Estimación: 3 puntos. 
-> > > - Responsable: Dev Frontend.
+> > HU03: As a farmer, I want to record a manual analysis.
+> > > - Tasks: Create form - Add status fields (healthy, ripe, diseased) - Validate data entry.
+> > > - Acceptance Criteria: The user can record the analysis and it is saved correctly.
+> > > - Estimate: 3 points.
+> > > - Responsible: Frontend Developer.
 
-> > Se adjunta el backlog del proyecto (por ahora) con las HU:
+> > The project backlog (for now) is attached with the HUs:
 
 > > <img width="575" height="444" alt="image" src="https://github.com/user-attachments/assets/1f9bb32d-ba7e-4691-b0c2-999f1d3fd393" />
 
+> ### 3.3 Sprint 1 Planning
+> > The HUs related to Sprint 1 are also in the backlog. We emphasized:
+> > > - Sending and saving data with FastAPI
+> > > - Displaying a map with geotagged points ***
+> > > - Sending an alert if the threshold is exceeded
+> > > - Push notifications ***
 
-> ### 3.3 Sprint 1 Planning 
-> > Las HU relacionadas al sprint 1 también se encuentran en el backlog. Hicimos énfasis en: 
-> > > - Enviar y guardar datos con FastAPI
-> > > - Mostrar mapa con puntos geoetiquetados ***
-> > > - Enviar alerta si se supera umbral
-> > > - Notificación push ***
+# Architecture Design
+> ### 1. Scope
+> > The project MVP is limited to:
+> > - Automatically geolocating the analysis.
+> > - Saving data to the cloud.
+> > - Display a map with the records made.
+> > - View critical areas using visual alerts.
+> > - View record history by area and date.
+> > - Sensor integration.
+> > - Web dashboard for mass analysis.
 
-# Diseño de la Arquitectura 
-> ### 1. Alcance 
-> > El MVP del proyecto se limita a:
-> > - Geolocalizar automáticamente el análisis.
-> > - Guardar los datos en la nube.
-> > - Mostrar un mapa con los registros realizados.
-> > - Visualizar zonas críticas mediante alertas visuales.
-> > - Consultar historial de registros por zona y fecha.
-> > - Integración de sensor. 
-> > - Panel web para análisis masivo.
-
-> > En cuanto a la estructura modular del proyecto, tenemos los siguientes diagramas, del Frontend y Backend respectivamente:  
+> > Regarding the modular structure of the project, we have the following diagrams, for the Frontend and Backend respectively:
 
 > > - <img width="821" height="498" alt="image" src="https://github.com/user-attachments/assets/5d41d9dc-06ba-4bc3-8d8f-1e94e9a542f4"/>
 > > - <img width="781" height="413" alt="image (1)" src="https://github.com/user-attachments/assets/7cafc06c-e1ac-4588-ad28-91348249b337"/>
 
+> ### 2. System Dimensions and Non-Functional Requirements
+> > - Expected users: up to 100 farmers in pilot tests.
+> > - Estimated requests: 1,000-1,500 per month (registration and query).
+> > - Expected response time: less than 2 seconds per operation.
 
-> ### 2. Dimensiones del sistema y Requisitos no funcionales
-> > - Usuarios esperados: hasta 100 agricultores en pruebas piloto.
-> > - Peticiones estimadas: 1000-1500 mensuales (registro y consulta).
-> > - Tiempo de respuesta esperado: menos de 2 segundos por operación.
+Non-functional requirements:
+> > - Usability: intuitive interface, rural-friendly design.
+> > - Accessibility: possible offline use (temporary local cache).
+> > - Security: user authentication (Google/Firebase Auth).
+> > - Maintainability: modular code, GitHub repository.
+> > - Scalability: future integration with sensors and web dashboard.
 
-> > Requisitos no funcionales:
-> > - Usabilidad: interfaz intuitiva, diseño rural-friendly.
-> > - Accesibilidad: posible uso sin conexión (caché local temporal).
-> > - Seguridad: autenticación de usuarios (Google/Firebase Auth).
-> > - Mantenibilidad: código modular, repositorio en GitHub.
-> > - Escalabilidad: integración futura con sensores y dashboard web.
+> ### 3. Domain Modeling
+> > Regarding the domain, we consider the following main entities:
+> > - User (id, name, email, role)
+> > - Crop (id, name, location, user_id)
+> > - Field (id, name, crop_id)
+> > - Analysis (id, fruit_status, location, date, field_id)
+> > - Zone (id, coordinates, alert_level)
+> > - Alert (id, type, zone_id, date)
 
-> ### 3. Modelado del dominio
-> > En cuanto al dominio, consideramos las siguientes entidades principales:  
-> > - Usuario (id, nombre, correo, rol) 
-> > - Cultivo (id, nombre, ubicación, usuario_id) 
-> > - Lote (id, nombre, cultivo_id) 
-> > - Análisis (id, estado_fruto, ubicación, fecha, lote_id) 
-> > - Zona (id, coordenadas, nivel_alerta) 
-> > - Alerta (id, tipo, zona_id, fecha) 
-
-> ### 4. Descripción de los componentes 
-> > Se adjunta la descripción de los componentes del sistema que se emplearán en el proyecto. 
+> ### 4. Component Description
+> > A description of the system components that will be used in the project is attached.
 
 > > <img width="814" height="152" alt="image" src="https://github.com/user-attachments/assets/90bb009c-25c6-4c00-91c6-390033386dc0" />
 
-> ### 5. Tecnologías a emplear 
-> > Se adjunta, un resumen de las tecnologías a utilizar en el proyecto.
+> ### 5. Technologies to be used
+> > A summary of the technologies to be used in the project is attached.
 
 > > <img width="808" height="176" alt="image" src="https://github.com/user-attachments/assets/5fcba124-479c-44a2-9ef8-b46557848f8c" />
 
-
-# Diseño de Interfaces 
-> ### 1. Prototipo 
-> > Se adjuntan algunos de los Mockups realizados para la elaboración de la app: 
+# Interface Design
+> ### 1. Prototype
+> > Some of the mockups created for the app are attached:
 
 > > <img width="693" height="374" alt="image" src="https://github.com/user-attachments/assets/047954ed-9a3b-4034-9f12-33690f2c4dbd" />
 
+> ### 2. Prototype Testing
+> > The previous mockups are presented to the different Product Owners and everyone agrees on the preliminary designs. Initials of the app.
 
-> ### 2. Prueba de prototipo 
-> > Se le presentan los mockups anteriores a los diferentes Product Owner y todos están de acuerdo con los diseños preliminares e iniciales de la app.  
-
-> > Nos recomiendan hacer énfasis en el tema del mapa, ya que consideran que es lo 
-que tiene más valor tanto para ellos como para los usuarios finales. 
+> > They recommend emphasizing the map, as they believe it is what is most valuable to both them and the end users.
