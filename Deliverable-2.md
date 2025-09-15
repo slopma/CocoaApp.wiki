@@ -505,7 +505,7 @@
 > > - <img width="872" height="546" alt="image" src="https://github.com/user-attachments/assets/386a5bef-9d18-41bb-9369-aa8b615954dc" />
 
 > ### 5.4 Presentation
-> > The presentation of Sprint 1 was held in class on 09/10/25, where we used the following slide deck: _https://www.canva.com/design/DAGu3OVkqWU/tbxqAmvHQXSFzLXdTOSS6w/edit?utm_content=DAGu3OVkqWU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton_
+> > The presentation of Sprint 1 was held in class on September 10, 2025. We used the following slide deck: _https://www.canva.com/design/DAGu3OVkqWU/tbxqAmvHQXSFzLXdTOSS6w/edit?utm_content=DAGu3OVkqWU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton_
 
 
 
