@@ -497,8 +497,8 @@
 > ### 5.2 Evidencias
 > > Adjuntamos algunas imágenes de la evidencia del trabajo realizado: 
 > > > - <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/a9f49bb5-d425-4f25-81f3-8e7ff7349024" />
-> > > - <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/d64e4b1d-e8a7-4af6-9d48-41a92553bef8" />
-> > > - <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/90bcccd8-91c8-4999-a753-8b8a04d18ac8" />
+> > > - <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/d64e4b1d-e8a7-4af6-9d48-41a92553bef8" />
+> > > - <img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/90bcccd8-91c8-4999-a753-8b8a04d18ac8" />
 
 > ### 5.3 Backlog actualizado
 > ### 5.4 Sustentación
