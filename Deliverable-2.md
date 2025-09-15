@@ -1,511 +1,511 @@
-# Plan de Negocio
-### 1. Plan de Negocio
-> ### 1.1 Resumen Ejecutivo
-> > - **Descripción del Negocio:**
-> > > CocoApp es una solución tecnológica innovadora diseñada específicamente para revolucionar el cultivo de cacao en la región de Antioquia, Colombia. La aplicación web integra tecnología de sensores capacitivos desarrollados en el SISE (Semillero de Sistemas Embebidos) de EAFIT con algoritmos de inteligencia artificial para abordar dos problemas críticos que afectan a los cacaoteros:
-> > > -  Detección tardía e imprecisa de enfermedades del cacao (especialmente la Moniliasis)
-> > > - Dificultad para determinar el momento óptimo de cosecha
+# Business Plan
+### 1. Business Plan
+> ### 1.1 Executive Summary
+> > - **Business Description:**
+> > > CocoApp is an innovative technological solution specifically designed to revolutionize cacao farming in the Antioquia region of Colombia. The web application integrates capacitive sensor technology developed at EAFIT's SISE (Embedded Systems Seedbed) with artificial intelligence algorithms to address two critical problems affecting cacao farmers:
+> > > - Late and inaccurate detection of cacao diseases (especially Moniliasis)
+> > > - Difficulty in determining the optimal harvest time
 
-> > > La aplicación funciona como un "SIATA agrícola", creando un mapa interactivo en tiempo real que visualiza focos de enfermedad y estados de maduración del cacao en diferentes zonas de cultivo. Los agricultores utilizan sensores capacitivos conectados a microcontroladores ESP32 que, junto con la geolocalización GPS, permiten:
-> > > - Identificar automáticamente el estado del fruto (inmaduro, maduro, enfermo)
-> > > - Crear alertas comunitarias sobre zonas afectadas
-> > > - Generar mapas de calor para visualizar patrones de enfermedades
-> > > - Mantener un historial detallado de análisis por zona y fecha
+> > > The application functions as an "agricultural SIATA," creating a real-time interactive map that visualizes disease outbreaks and cacao ripening stages in different growing areas. Farmers use capacitive sensors connected to ESP32 microcontrollers that, along with GPS geolocation, allow them to:
+> > > - Automatically identify the fruit's condition (unripe, ripe, diseased)
+> > > - Create community alerts about affected areas
+> > > - Generate heat maps to visualize disease patterns
+> > > - Maintain a detailed analysis history by area and date
 
+> > - **Founders / Management Team:**
+> > > The CocoApp team is made up of Systems Engineering students from EAFIT University with complementary skills and relevant experience:
+> > > - Software development experience: Handling web technologies (React Native), databases (Firebase/Supabase), and embedded systems (ESP32)
+> > > - Local context knowledge: Deep understanding of agricultural challenges in Antioquia
+> > > - Diverse technical capabilities: Frontend, backend, sensor management, data analysis
+> > > - Multidisciplinary approach: Combining systems engineering with agroindustrial knowledge
 
-> > - **Fundadores / Equipo de Gestión:**
-> > > El equipo de CocoApp está conformado por estudiantes de Ingeniería de Sistemas de la Universidad EAFIT con habilidades complementarias y experiencia relevante:
-> > > - Experiencia en desarrollo de software: Manejo de tecnologías web (React Native), bases de datos (Firebase/Supabase), y sistemas embebidos (ESP32)
-> > > - Conocimiento del contexto local: Comprensión profunda de los desafíos agrícolas en Antioquia
-> > > - Capacidades técnicas diversas: Frontend, backend, manejo de sensores, análisis de datos
-> > > - Enfoque multidisciplinario: Combinación de ingeniería de sistemas con conocimientos agroindustriales
-
-> > > Adicionalmente, contamos con el apoyo del Semillero de Sistemas Embebidos de la universidad, que cuenta con estudiantes de Ingeniería Física e Ingeniería Agronómica y profesores de la que conocen completamente estas áreas. 
-> > > El equipo de trabajo es: 
+> > > Additionally, we have the support of the university's Embedded Systems Seedbed, which is staffed by students from Physics and Agricultural Engineering, as well as professors who are fully versed in these areas.
+> > > The work team is:
 
 > > > <img width="551" height="325" alt="image" src="https://github.com/user-attachments/assets/b56ebd35-14dd-4bd5-bb96-0d33d0b44f76" />
 
+> > - **Products / Services:**
+> > > Main Product: Web application that includes:
 
-> > - **Productos / Servicios:** 
-> > > Producto Principal: Aplicación web que incluye:
+> > > - Cacao Analysis Module:
+> > > > - Analysis log with fruit status, comments, and Base64-encoded photos
+> > > > - Automatic measurement in nanofarads (nF) using capacitive sensors
+> > > > - Automatic geographic location capture (GeoJSON)
 
-> > > - Módulo de Análisis de Cacao:
-> > > > - Registro de análisis con estado del fruto, comentarios, fotos codificadas en base64
-> > > > - Medición automática en nanofaradios (nF) mediante sensores capacitivos
-> > > > - Captura automática de ubicación geográfica (GeoJSON)
+> > > - Interactive Maps Module:
+> > > > - OpenStreetMap display of all recorded analyses
+> > > > - Geotagged points with detailed information
+> > > > - Pop-up panels with photos, comments, measurements, and fruit status
 
-> > > - Módulo de Mapas Interactivos:
-> > > > - Visualización en OpenStreetMap de todos los análisis registrados
-> > > > - Puntos geoetiquetados con información detallada
-> > > > - Paneles emergentes con fotos, comentarios, mediciones y estado del fruto
+> > > - Smart Alerts Module:
+> > > > - Automatic calculation of diseased fruit thresholds by area
+> > > > - Generation of alerts when critical thresholds are exceeded
+> > > > - Push notifications to affected users
 
-> > > - Módulo de Alertas Inteligentes:
-> > > > - Cálculo automático de umbrales de frutos enfermos por zona
-> > > > - Generación de alertas cuando se superan los umbrales críticos
-> > > > - Notificaciones push a usuarios afectados
+> > > - User Management Module:
+> > > > - Secure registration and authentication
+> > > > - Profile and crop management
+> > > > - Password recovery
 
-> > > - Módulo de Gestión de Usuario:
-> > > > - Registro y autenticación segura
-> > > > - Gestión de perfiles y cultivos
-> > > > - Recuperación de contraseñas
+> > > - History Module:
+> > > > - Filterable query of historical analyses
+> > > > - Filters by date, field, status, zone
+> > > > - Trend and pattern analysis
 
-> > > - Módulo de Historial:
-> > > > - Consulta filtrable de análisis históricos
-> > > > - Filtros por fecha, lote, estado, zona
-> > > > - Análisis de tendencias y patrones
+> > - **Target Market:** 
+> > > Our primary target market is small and medium-sized cocoa producers in Antioquia, who represent a significant part of the region’s cocoa industry. We also target agricultural cooperatives, producer associations, and cocoa processing companies seeking to improve the efficiency and quality of their supply chain.
 
+> > > - Primary Market: Small and medium-sized cocoa producers in Antioquia
+> > > > - Estimated Size: Approximately 25,000 producers in the region
+> > > > - Characteristics: Family-owned farms of 1-10 hectares
+> > > > - Profile: Producers with limited access to specialized technology for crop diagnosis
 
-> > - **Mercado Objetivo:** 
-> > > Nuestro mercado objetivo principal son los pequeños y medianos productores de cacao en Antioquia, que representan una parte significativa de la industria cacaotera de la región. También nos dirigimos a cooperativas agrícolas, asociaciones de productores y empresas procesadoras de cacao que buscan mejorar la eficiencia y la calidad de su cadena de suministro.
+> > > - Secondary Market:
+> > > > - Agricultural associations: Cooperatives and cocoa federations
+> > > > - Agro-industrial researchers: For pattern and behavior analysis
+> > > > - Cocoa exporting companies: Interested in traceability and quality
+> > > > - Consulting agronomists: Providing advisory services to producers
 
-> > > - Mercado Primario: Pequeños y medianos productores de cacao en Antioquia
-> > > > - Tamaño estimado: Aproximadamente 25,000 productores en la región
-> > > > - Características: Fincas familiares de 1-10 hectáreas
-> > > > - Perfil: Productores con acceso limitado a tecnología especializada para diagnóstico de cultivos
+> > - **Competition:** 
+> > > Key differentiators of CocoApp:
 
-> > > - Mercado Secundario:
-> > > > - Asociaciones agrícolas: Cooperativas y federaciones de cacaoteros
-> > > > - Investigadores agroindustriales: Para análisis de patrones y comportamientos
-> > > > - Empresas exportadoras de cacao: Interesadas en trazabilidad y calidad
-> > > > - Ingenieros agrónomos consultores: Que brindan asesoría a productores
+> > > - Compared to Plantix:
+> > > > - CocoApp includes community maps and visualization of critical zones
+> > > > - Integration with physical sensors for greater accuracy
+> > > > - Specific focus on Antioquian cocoa
 
+> > > - Compared to AgroSmart:
+> > > > - Designed for small farmers (not only large-scale crops)
+> > > > - Simple and accessible interface
+> > > > - Competitive prices for the local market
 
-> > - **Competencia:** 
-> > > Diferenciadores clave de CocoApp:
-
-> > > - Frente a Plantix:
-> > > > - CocoApp incluye mapas comunitarios y visualización de zonas críticas
-> > > > -Integración con sensores físicos para mayor precisión
-> > > > - Enfoque específico en cacao antioqueño
-
-> > > - Frente a AgroSmart:
-> > > > - Diseñado para pequeños agricultores (no solo grandes cultivos)
-> > > > - Interfaz simple y accesible
-> > > > - Precios competitivos para el mercado local
-
-> > > - Frente a CropIn:
-> > > > - Permite entrada manual y automática de datos
-> > > > - Mapas comunitarios colaborativos
-> > > > - No requiere análisis satelital costoso
-
-> > - **Objetivos a Corto y Largo Plazo:** 
-
-> > > - Corto Plazo (Año 1):
-> > > > - Alcanzar 300 usuarios activos
-> > > > - Consolidar presencia en el mercado antioqueño
-> > > > - Lograr rentabilidad operativa
-> > > > - Validar y refinar algoritmos de detección
-
-> > > - Largo Plazo (+5 años):
-> > > > - Expandir a otras regiones productoras de cacao en Colombia
-> > > > - Alcanzar +3,000 usuarios registrados
-> > > > - Desarrollar funcionalidades adicionales (predicción de cosechas, gestión de cadena de suministro)
-> > > > - Explorar internacionalización a países vecinos (Ecuador, Perú)
-> > > > - Establecer alianzas con empresas internacionales del sector cacaotero
+> > > - Compared to CropIn:
+> > > > - Allows both manual and automatic data entry
+> > > > - Collaborative community maps
+> > > > - Does not require costly satellite analysis
 
 
-> ### 1.2 Descripción del Negocio
-> > - **Historia y Antecedentes:**
+> > - **Short- and Long-Term Objectives:** 
 
-> > > - Historia y Antecedentes
-> > > > - CocoApp surge como respuesta a una problemática identificada durante investigaciones realizadas en el marco académico del Semillero de Sistemas Embebidos SISE en la Universidad EAFIT. El equipo desarrollador identificó que en Colombia, particularmente en Antioquia, las enfermedades del cacao (especialmente la Moniliasis) causan pérdidas significativas en la productividad y calidad del fruto. Se establece que para Proyecto Integrador 2 CocoApp es una gran propuesta para desarrollar con los estudiantes de Sistemas.
+> > > - Short Term (Year 1):
+> > > > - Reach 300 active users  
+> > > > - Consolidate presence in the Antioquian market  
+> > > > - Achieve operational profitability  
+> > > > - Validate and refine detection algorithms  
 
-> > > - Contexto del Problema:
-> > > > - Colombia es reconocida mundialmente por producir cacao fino de aroma
-> > > > - Antioquia contribuye significativamente a esta reputación
-> > > > - Los métodos tradicionales de detección de enfermedades son tardíos y poco precisos
-> > > > - Los agricultores dependen del criterio visual, lo que puede causar pérdidas del 30-40% anual
-> > > > - La determinación manual del estado de maduración es subjetiva e inconsistente
-> > > - Hitos Importantes:
-> > > > - 2024-1: Identificación del problema mediante investigación de campo
-> > > > - 2024-2: Planteamiento de la solución (electrónica) del problema
-> > > > - 2025-1: Publicación paper investigativo 
-> > > > - 2025-2/Sprint 0: Definición de arquitectura y requisitos funcionales (software)
-> > > > - 2025-2/Sprint 1: Desarrollo del MVP con funcionalidades básicas (software)
+> > > - Long Term (+5 years):
+> > > > - Expand to other cocoa-producing regions in Colombia  
+> > > > - Reach over 3,000 registered users  
+> > > > - Develop additional features (harvest prediction, supply chain management)  
+> > > > - Explore international expansion to neighboring countries (Ecuador, Peru)  
+> > > > - Establish partnerships with international companies in the cocoa sector  
 
-> > - **Misión y Visión:**
-> > > Misión: 
-> > > - Potenciar el sector cacaotero de Antioquia mediante herramientas tecnológicas innovadoras y accesibles que permitan a los agricultores optimizar sus cultivos, detectar enfermedades tempranamente, y asegurar la calidad y maduración óptima del cacao. Transformamos la producción de cacao haciéndola más eficiente, sostenible y rentable, contribuyendo al bienestar de los agricultores y al desarrollo económico de la región.
+> ### 1.2 Business Description
+> > - **History and Background:**
 
-> > > Visión: 
-> > > - Ser la plataforma líder en soluciones tecnológicas para la optimización del cultivo de cacao en Colombia y Latinoamérica para el año 2029, reconocida por contribuir significativamente a la mejora de la productividad, la sostenibilidad del sector cacaotero, y la calidad de vida de miles de productores rurales.
+> > > - History and Background
+> > > > - CocoApp emerges as a response to a problem identified during research carried out within the academic framework of the Embedded Systems Research Group (SISE) at Universidad EAFIT. The development team identified that in Colombia, particularly in Antioquia, cocoa diseases (especially Moniliasis) cause significant losses in fruit productivity and quality. It was established that for Integrative Project 2, CocoApp is a great proposal to be developed with Systems Engineering students.
 
-> > - **Valores:**
-> > > - Accesibilidad: Desarrollamos tecnología que esté al alcance de pequeños y medianos productores, con interfaces intuitivas y precios justos.
-> > > - Precisión: Nos comprometemos con la exactitud de nuestros diagnósticos y recomendaciones, validando constantemente nuestros algoritmos con expertos y datos reales.
-> > > - Sostenibilidad: Promovemos prácticas agrícolas que protejan el medio ambiente y sean sostenibles a largo plazo.
-> > > - Innovación: Mantenemos un enfoque constante en la mejora y actualización de nuestra tecnología para ofrecer siempre las mejores soluciones.
-> > > - Comunidad: Fomentamos la colaboración entre productores mediante mapas compartidos y alertas comunitarias.
-> > > - Transparencia: Operamos con honestidad en todas nuestras relaciones comerciales y técnicas.
+> > > - Problem Context:
+> > > > - Colombia is globally recognized for producing fine-flavor cocoa  
+> > > > - Antioquia contributes significantly to this reputation  
+> > > > - Traditional methods of disease detection are late and inaccurate  
+> > > > - Farmers rely on visual criteria, which can cause 30–40% annual losses  
+> > > > - Manual determination of ripeness is subjective and inconsistent  
 
+> > > - Key Milestones:
+> > > > - 2024-1: Problem identification through field research  
+> > > > - 2024-2: Proposal of the (electronic) solution to the problem  
+> > > > - 2025-1: Publication of research paper  
+> > > > - 2025-2/Sprint 0: Definition of architecture and functional requirements (software)  
+> > > > - 2025-2/Sprint 1: Development of MVP with basic functionalities (software)  
 
-> ### 1.3 Análisis del Mercado
-> > - **Investigación del Mercado:**
-> > > Fuentes Utilizadas:
-> > > - Datos de la Federación Nacional de Cacaoteros (Fedecacao)
-> > > - Estudios del Ministerio de Agricultura de Colombia
-> > > - Investigaciones de la Universidad Eafit (Encuestas demográficas realizadas en el SISE)
-> > > - Entrevistas con productores locales durante el desarrollo del proyecto (Finca Yariguíes)
+> > - **Mission and Vision:**
+> > > Mission:  
+> > > - To strengthen the cocoa sector in Antioquia through innovative and accessible technological tools that enable farmers to optimize their crops, detect diseases early, and ensure the quality and optimal ripening of cocoa. We transform cocoa production by making it more efficient, sustainable, and profitable, contributing to the well-being of farmers and the economic development of the region.  
 
-> > > Hallazgos Principales:
-> > > - Tamaño del Mercado:
-> > > > - Antioquia cuenta con aproximadamente 25,000 productores de cacao
-> > > > - El 80% son pequeños productores (menos de 5 hectáreas)
-> > > > - Área total cultivada: ~50,000 hectáreas en la región
-> > > > - Producción anual promedio: 15,000 toneladas
-> > > - Problemas Identificados:
-> > > > - 30-40% de pérdidas anuales por enfermedades no detectadas a tiempo
-> > > > - Subjetividad en evaluación de maduración causa variaciones de calidad del 25%
-> > > > - Acceso limitado a tecnología especializada en el 90% de las fincas
-> > > > - Falta de información técnica actualizada reportada por el 75% de productores
+> > > Vision:  
+> > > - To be the leading platform in technological solutions for cocoa cultivation optimization in Colombia and Latin America by 2029, recognized for significantly contributing to improved productivity, sustainability of the cocoa sector, and the quality of life of thousands of rural producers.  
 
-> > - **Segmentación del Mercado:**
-> > > Se divide el mercado en 3 segmentos: 
+> > - **Values:**
+> > > - Accessibility: We develop technology that is within reach of small and medium-sized producers, with intuitive interfaces and fair prices.  
+> > > - Accuracy: We are committed to the precision of our diagnoses and recommendations, constantly validating our algorithms with experts and real data.  
+> > > - Sustainability: We promote agricultural practices that protect the environment and are sustainable in the long term.  
+> > > - Innovation: We maintain a constant focus on improving and updating our technology to always offer the best solutions.  
+> > > - Community: We foster collaboration among producers through shared maps and community alerts.  
+> > > - Transparency: We operate with honesty in all our commercial and technical relationships.  
 
-> > > - Segmento Primario: Pequeños Productores Tecnificados (60% del mercado objetivo)
-> > > > - Características: Fincas de 1-5 hectáreas, propietarios de 35-55 años
-> > > > - Necesidades: Herramientas simples para mejorar productividad y calidad
-> > > > - Capacidad de pago: COP $200,000 - $500,000 anuales en tecnología
-> > > > - Comportamiento: Abiertos a adoptar tecnología si demuestran ROI claro
+> ### 1.3 Market Analysis
+> > - **Market Research:**
+> > > Sources Used:
+> > > - Data from the National Federation of Cocoa Growers (Fedecacao)  
+> > > - Studies from the Ministry of Agriculture of Colombia  
+> > > - Research from Universidad EAFIT (Demographic surveys conducted in SISE)  
+> > > - Interviews with local producers during project development (Finca Yariguíes)  
 
-> > > - Segmento Secundario: Medianos Productores (25% del mercado objetivo)
-> > > > - Características: Fincas de 5-20 hectáreas, operaciones semi-industriales
-> > > > - Necesidades: Sistemas integrados de monitoreo y gestión
-> > > > - Capacidad de pago: COP $1,000,000 - $3,000,000 anuales en tecnología
-> > > > - Comportamiento: Requieren validación técnica y soporte especializado
+> > > Key Findings:
+> > > - Market Size:
+> > > > - Antioquia has approximately 25,000 cocoa producers  
+> > > > - 80% are small producers (less than 5 hectares)  
+> > > > - Total cultivated area: ~50,000 hectares in the region  
+> > > > - Average annual production: 15,000 tons  
+> > > - Identified Problems:
+> > > > - 30–40% annual losses due to undetected diseases  
+> > > > - Subjectivity in ripeness evaluation causes 25% quality variations  
+> > > > - Limited access to specialized technology in 90% of farms  
+> > > > - Lack of updated technical information reported by 75% of producers  
 
-> > > - Segmento Terciario: Asesores y Cooperativas (15% del mercado objetivo)
-> > > > - Características: Ingenieros agrónomos, cooperativas regionales
-> > > > - Necesidades: Herramientas para brindar mejor servicio a sus asociados
-> > > > - Capacidad de pago: Modelos B2B con precios diferenciados
-> > > > - Comportamiento: Influenciadores en decisiones de adopción tecnológica
+> > - **Market Segmentation:**
+> > > The market is divided into 3 segments: 
 
+> > > - Primary Segment: Small Technified Producers (60% of the target market)
+> > > > - Characteristics: Farms of 1–5 hectares, owners aged 35–55  
+> > > > - Needs: Simple tools to improve productivity and quality  
+> > > > - Payment capacity: COP $200,000 – $500,000 annually in technology  
+> > > > - Behavior: Open to adopting technology if a clear ROI is demonstrated  
 
-> > - **Clientes Objetivo:**
-> > > Identificamos 2 prototipos de compradores (buyer) o clientes principales: 
+> > > - Secondary Segment: Medium Producers (25% of the target market)
+> > > > - Characteristics: Farms of 5–20 hectares, semi-industrial operations  
+> > > > - Needs: Integrated monitoring and management systems  
+> > > > - Payment capacity: COP $1,000,000 – $3,000,000 annually in technology  
+> > > > - Behavior: Require technical validation and specialized support  
 
-> > > - Buyer Persona Principal: "Don Elías - El Pequeño Productor Tecnificado"
-> > > > - Demografía: 45 años, masculino, propietario de 3 hectáreas
-> > > > - Ingresos: COP 15-25 millones anuales (variable según cosecha)
-> > > > - Ubicación: Zona rural de municipios como Urrao, Andes, Jardín
-> > > > - Motivaciones: Aumentar productividad, mejorar calidad, reducir pérdidas
-> > > > - Comportamiento digital: Usa WhatsApp, consulta Facebook, asiste a capacitaciones
-> > > > - Puntos de dolor: Pérdidas por enfermedades no detectadas, dificultad para timing de cosecha
-> > > > - Objeciones: Costo de suscripción, facilidad de uso, confiabilidad de la tecnología
+> > > - Tertiary Segment: Advisors and Cooperatives (15% of the target market)
+> > > > - Characteristics: Agronomical engineers, regional cooperatives  
+> > > > - Needs: Tools to provide better services to their members  
+> > > > - Payment capacity: B2B models with differentiated pricing  
+> > > > - Behavior: Influencers in decisions regarding technology adoption 
 
-> > > - Buyer Persona Secundaria: "Sofía Vargas - Ingeniera Agrónoma Consultora"
-> > > > - Demografía: 32 años, femenina, consultora independiente
-> > > > - Ingresos: COP 30-50 millones anuales
-> > > > - Ubicación: Medellín con visitas frecuentes a fincas
-> > > > - Motivaciones: Ofrecer servicios más precisos, diferenciarse de competencia
-> > > > - Comportamiento digital: LinkedIn, revistas científicas, congresos profesionales
-> > > > - Puntos de dolor: Diagnósticos imprecisos, tiempo de desplazamiento, actualización constante
-> > > > - Objeciones: Costo adicional de herramientas, curva de aprendizaje, integración con workflows
+> > - **Target Customers:**
+> > > We identified 2 buyer prototypes or main clients: 
 
-> > - **Análisis y Competencia:**
-> > > Competidores Directos:
-> > > -  Agrosmart (Brasil - con posible expansión)
-> > > > - Fortalezas: Experiencia en agricultura digital, tecnología madura, casos de éxito
-> > > > - Debilidades: No específico para cacao, enfoque en grandes cultivos, precio alto
-> > > > - Estrategia: Demostraciones de ROI, webinars técnicos
-> > > > - Participación de mercado: ~5% en Colombia
+> > > - Primary Buyer Persona: "Don Elías - The Small Technified Producer"
+> > > > - Demographics: 45 years old, male, owner of 3 hectares  
+> > > > - Income: COP 15–25 million annually (variable depending on harvest)  
+> > > > - Location: Rural areas of municipalities such as Urrao, Andes, Jardín  
+> > > > - Motivations: Increase productivity, improve quality, reduce losses  
+> > > > - Digital behavior: Uses WhatsApp, checks Facebook, attends training sessions  
+> > > > - Pain points: Losses due to undetected diseases, difficulty with harvest timing  
+> > > > - Objections: Subscription cost, ease of use, reliability of the technology  
+
+> > > - Secondary Buyer Persona: "Sofía Vargas - Consulting Agronomist"
+> > > > - Demographics: 32 years old, female, independent consultant  
+> > > > - Income: COP 30–50 million annually  
+> > > > - Location: Medellín with frequent visits to farms  
+> > > > - Motivations: Provide more accurate services, differentiate from competitors  
+> > > > - Digital behavior: LinkedIn, scientific journals, professional conferences  
+> > > > - Pain points: Inaccurate diagnoses, travel time, constant need for updates  
+> > > > - Objections: Additional cost of tools, learning curve, integration with workflows  
+
+> > - **Analysis and Competition:**
+> > > Direct Competitors:
+> > > - Agrosmart (Brazil – with possible expansion)
+> > > > - Strengths: Experience in digital agriculture, mature technology, success stories  
+> > > > - Weaknesses: Not specific to cocoa, focus on large-scale crops, high price  
+> > > > - Strategy: ROI demonstrations, technical webinars  
+> > > > - Market share: ~5% in Colombia  
 
 > > > - Tecnologías Aplicadas S.A.S. (Local)
-> > > > - Fortalezas: Conocimiento del mercado local, relaciones establecidas
-> > > > - Debilidades: Soluciones genéricas, menor capacidad tecnológica
-> > > > - Estrategia: Relación directa con agricultores, personalización
-> > > > - Participación de mercado: ~8% en Antioquia
+> > > > - Strengths: Knowledge of the local market, established relationships  
+> > > > - Weaknesses: Generic solutions, lower technological capacity  
+> > > > - Strategy: Direct relationship with farmers, customization  
+> > > > - Market share: ~8% in Antioquia  
 
-> > > Competidores Indirectos:
-> > > -  Proveedores de Servicios con Drones
-> > > > - Fortalezas: Tecnología visual avanzada, capacidad de mapeo
-> > > > - Debilidades: Costo alto, no específico para enfermedades del cacao
-> > > > - Participación de mercado: ~3% del mercado agrícola
+> > > Indirect Competitors:
+> > > - Drone Service Providers
+> > > > - Strengths: Advanced visual technology, mapping capability  
+> > > > - Weaknesses: High cost, not specific to cocoa diseases  
+> > > > - Market share: ~3% of the agricultural market  
 
-> > > - Cooperativas Tradicionales
-> > > > - Fortalezas: Confianza establecida, red de contactos
-> > > > - Debilidades: Métodos manuales, limitaciones técnicas
-> > > > - Participación de mercado: ~40% de los productores son miembros
+> > > - Traditional Cooperatives
+> > > > - Strengths: Established trust, contact network  
+> > > > - Weaknesses: Manual methods, technical limitations  
+> > > > - Market share: ~40% of producers are members  
 
-> > > Ventajas Competitivas de CocoApp:
-> > > - Especialización: Única solución específicamente diseñada para cacao
-> > > - Integración: Combina sensores físicos con software inteligente
-> > > - Accesibilidad: Interfaz diseñada para pequeños productores
-> > > - Mapas comunitarios: Funcionalidad colaborativa única en el mercado
-> > > - Precio: Modelo de suscripción accesible para el mercado objetivo
+> > > Competitive Advantages of CocoApp:
+> > > - Specialization: Only solution specifically designed for cocoa  
+> > > - Integration: Combines physical sensors with intelligent software  
+> > > - Accessibility: Interface designed for small producers  
+> > > - Community maps: Unique collaborative functionality in the market  
+> > > - Price: Subscription model accessible to the target market  
 
-> ### 1.4 Producto o Servicio
-> > - **Descripción del Producto / Servicio:**
-> > > CocoApp es una aplicación web integral que combina hardware especializado (sensores capacitivos) con software inteligente para ofrecer una solución completa de monitoreo y diagnóstico para cultivos de cacao.
 
-> > > Componentes del Sistema:
-> > > - Hardware - Sensores Capacitivos:
-> > > > - Dispositivo: Sensores desarrollados en el SISE de EAFIT
-> > > > - Conectividad: Microcontrolador ESP32 con Bluetooth y WiFi
-> > > > - Función: Mide capacitancia del fruto para determinar estado interno
-> > > > - Precisión: Detección en nanofaradios (nF) con alta precisión
-> > > > - Alimentación: Batería recargable con autonomía de 8 horas de uso continuo
+> ### 1.4 Product or Service
+> > - **Product / Service Description:**
+> > > CocoApp is a comprehensive web application that combines specialized hardware (capacitive sensors) with intelligent software to provide a complete monitoring and diagnostic solution for cocoa crops.
 
-> > > - Software - Aplicación Web:
-> > > > - Módulo de Usuario:
-> > > > > - Registro y autenticación mediante email y contraseña
-> > > > > - Recuperación y cambio de contraseñas
-> > > > > - Gestión de perfiles con datos del cultivo
-> > > > > - Cierre de sesión seguro
+> > > System Components:
+> > > - Hardware - Capacitive Sensors:
+> > > > - Device: Sensors developed at EAFIT’s SISE
+> > > > - Connectivity: ESP32 microcontroller with Bluetooth and WiFi
+> > > > - Function: Measures fruit capacitance to determine internal state
+> > > > - Accuracy: Detection in nanofarads (nF) with high precision
+> > > > - Power supply: Rechargeable battery with 8 hours of continuous use
 
-> > > > - Módulo de Análisis de Cacao:
-> > > > > - Captura de datos: Estado del fruto (sano, maduro, enfermo)
-> > > > > - Documentación: Comentarios opcionales del agricultor
-> > > > > - Evidencia visual: Fotografías codificadas en base64
-> > > > > - Medición técnica: Valores automáticos en nanofaradios
-> > > > > - Geolocalización: Ubicación automática en formato GeoJSON
-> > > > > - Asociación: Vinculación con usuario, lote, cultivo y timestamp
+> > > - Software - Web Application:
+> > > > - User Module:
+> > > > > - Registration and authentication via email and password
+> > > > > - Password recovery and change
+> > > > > - Profile management with crop data
+> > > > > - Secure logout
 
-> > > > - Módulo de Mapas Interactivos:
-> > > > > - Plataforma base: OpenStreetMap para visualización
-> > > > > - Representación: Puntos geoetiquetados para cada análisis
-> > > > > - Interactividad: Paneles emergentes con detalles completos
-> > > > > - Información mostrada: Foto, comentario, medición nF, estado, etiquetas
+> > > > - Cocoa Analysis Module:
+> > > > > - Data capture: Pod state (healthy, ripe, diseased)
+> > > > > - Documentation: Optional farmer comments
+> > > > > - Visual evidence: Photos encoded in base64
+> > > > > - Technical measurement: Automatic values in nanofarads
+> > > > > - Geolocation: Automatic location in GeoJSON format
+> > > > > - Association: Linked to user, plot, crop, and timestamp
 
-> > > > - Módulo de Alertas Inteligentes:
-> > > > > - Algoritmo: Cálculo automático de umbrales por zona geográfica
-> > > > > - Activación: Generación de alertas cuando se superan límites críticos
-> > > > > - Notificación: Push notifications a usuarios en zonas afectadas
-> > > > > - Escalamiento: Diferentes niveles de alerta según severidad
+> > > > - Interactive Maps Module:
+> > > > > - Base platform: OpenStreetMap for visualization
+> > > > > - Representation: Geo-tagged points for each analysis
+> > > > > - Interactivity: Pop-up panels with full details
+> > > > > - Information displayed: Photo, comment, nF measurement, status, labels
 
-> > > > - Módulo de Historial y Análisis:
-> > > > > - Consulta: Interfaz filtrable por múltiples criterios
-> > > > > - Filtros disponibles: Fecha, lote, estado del fruto, zona geográfica
-> > > > > - Exportación: Reportes en formato PDF y Excel
-> > > > > - Análisis temporal: Gráficos de tendencias y patrones estacionales
+> > > > - Intelligent Alerts Module:
+> > > > > - Algorithm: Automatic calculation of thresholds by geographic area
+> > > > > - Activation: Alerts generated when critical limits are exceeded
+> > > > > - Notification: Push notifications to users in affected areas
+> > > > > - Escalation: Different alert levels depending on severity
 
-> > - **Propuesta de Valor:**
-> > > Para Pequeños Productores: "CocoApp te permite detectar enfermedades de tu cacao 15 días antes de que sean visibles, aumentando tu producción hasta un 30% y reduciendo pérdidas por timing incorrecto de cosecha."
+> > > > - History and Analysis Module:
+> > > > > - Query: Interface filterable by multiple criteria
+> > > > > - Available filters: Date, plot, pod status, geographic area
+> > > > > - Export: Reports in PDF and Excel format
+> > > > > - Temporal analysis: Trend graphs and seasonal patterns
 
-> > > Beneficios Clave:
-> > > - Detección Temprana Automatizada:
-> > > > - Identifica Moniliasis hasta 2 semanas antes que métodos visuales
-> > > > - Reduce pérdidas por enfermedades del 30% al 8%
-> > > > - Algoritmos entrenados específicamente con cacao antioqueño
+> > - **Value Proposition:**
+> > > For Small Producers: "CocoApp allows you to detect cocoa diseases 15 days before they become visible, increasing your production by up to 30% and reducing losses due to incorrect harvest timing."
 
-> > > - Optimización del Momento de Cosecha:
-> > > > - Determina el punto exacto de maduración óptima
-> > > > - Mejora la calidad del grano en un 25%
-> > > > - Aumenta precios de venta por mejor calidad
+> > > Key Benefits:
+> > > - Automated Early Detection:
+> > > > - Identifies Moniliasis up to 2 weeks earlier than visual methods
+> > > > - Reduces disease-related losses from 30% to 8%
+> > > > - Algorithms specifically trained with Antioquian cocoa
 
-> > > - Inteligencia Comunitaria:
-> > > > - Mapas compartidos muestran patrones regionales
-> > > > - Alertas tempranas para toda la comunidad
-> > > > - Aprendizaje colectivo sobre mejores prácticas
+> > > - Harvest Timing Optimization:
+> > > > - Determines the exact point of optimal ripeness
+> > > > - Improves bean quality by 25%
+> > > > - Increases selling prices due to better quality
 
-> > > - Facilidad de Uso:
-> > > > - Interfaz diseñada para agricultores con mínima experiencia digital
-> > > > - Solo requiere smartphone y sensor
-> > > > - Soporte técnico en español colombiano
+> > > - Community Intelligence:
+> > > > - Shared maps show regional patterns
+> > > > - Early alerts for the entire community
+> > > > - Collective learning on best practices
 
-> > > - Accesibilidad Económica:
-> > > > - Costo 70% menor que contratar agrónomo mensual
-> > > > - Modelo de suscripción flexible según tamaño de finca
+> > > - Ease of Use:
+> > > > - Interface designed for farmers with minimal digital experience
+> > > > - Only requires a smartphone and sensor
+> > > > - Technical support in Colombian Spanish
 
-> > - **Ciclo de Vida del Producto:**
-> > > - Fase 1: Introducción (Meses 1-12) Objetivo: Validación del mercado y primeros adoptadores Estrategias:
-> > > > - Programa piloto con 50 fincas seleccionadas
-> > > > - Pruebas gratuitas de 3 meses para validar efectividad
-> > > > - Recolección intensiva de feedback para mejoras
-> > > > - Desarrollo de casos de éxito documentados Métricas clave: 500 usuarios registrados, 95% satisfacción, validación técnica
+> > > - Economic Accessibility:
+> > > > - 70% cheaper than hiring a monthly agronomist
+> > > > - Flexible subscription model depending on farm size
 
-> > > - Fase 2: Crecimiento (Meses 13-36) Objetivo: Escalamiento y penetración de mercado Estrategias:
-> > > > - Marketing digital agresivo en redes sociales rurales
-> > > > - Alianzas con cooperativas y asociaciones
-> > > > - Programa de referidos con incentivos
-> > > > - Expansión a municipios vecinos Métricas clave: 2,500 usuarios activos, 20% market share en zonas piloto
+> > - **Product Life Cycle:**
+> > > - Phase 1: Introduction (Months 1-12) Objective: Market validation and early adopters Strategies:
+> > > > - Pilot program with 50 selected farms
+> > > > - 3-month free trials to validate effectiveness
+> > > > - Intensive feedback collection for improvements
+> > > > - Development of documented success stories Key metrics: 500 registered users, 95% satisfaction, technical validation
 
-> > > - Fase 3: Madurez (Años 4-7) Objetivo: Dominancia del mercado y diversificación Estrategias:
-> > > > - Desarrollo de funcionalidades premium
-> > > > - Integración con otros sistemas agrícolas
-> > > > - Servicios de consultoría especializada
-> > > > - Expansión a otros cultivos (café, aguacate) Métricas clave: 8,000 usuarios, liderazgo en Antioquia, expansión nacional
+> > > - Phase 2: Growth (Months 13-36) Objective: Scaling and market penetration Strategies:
+> > > > - Aggressive digital marketing in rural social networks
+> > > > - Partnerships with cooperatives and associations
+> > > > - Referral program with incentives
+> > > > - Expansion to neighboring municipalities Key metrics: 2,500 active users, 20% market share in pilot areas
 
-> > > - Fase 4: Evolución (Años 8+) Objetivo: Innovación continua y expansión internacional Estrategias:
-> > > > - Tecnologías emergentes (IoT, AI avanzada)
-> > > > - Mercados internacionales (Ecuador, Perú, Venezuela)
-> > > > - Plataforma integral de agricultura digital
-> > > > - Servicios financieros para agricultores
+> > > - Phase 3: Maturity (Years 4-7) Objective: Market dominance and diversification Strategies:
+> > > > - Development of premium features
+> > > > - Integration with other agricultural systems
+> > > > - Specialized consulting services
+> > > > - Expansion to other crops (coffee, avocado) Key metrics: 8,000 users, leadership in Antioquia, national expansion
 
-> ### 1.5 Implementación 
-> > - **Cronograma:**
+> > > - Phase 4: Evolution (Years 8+) Objective: Continuous innovation and international expansion Strategies:
+> > > > - Emerging technologies (IoT, advanced AI)
+> > > > - International markets (Ecuador, Peru, Venezuela)
+> > > > - Comprehensive digital agriculture platform
+> > > > - Financial services for farmers
 
-> > - **Hitos Clave:**
-> > > - Hitos Técnicos:
-> > > > - Mes 2: MVP completamente funcional y probado
-> > > > - Mes 4: Validación técnica por expertos externos
-> > > > - Mes 6: Precisión de detección >90% en pruebas piloto
-> > > > - Mes 12: Tiempo de respuesta <2 segundos consistente
-> > > > - Mes 18: Integración completa con sistemas terceros
+> ### 1.5 Implementation
+> > - **Key Milestones:**
+> > > - Technical Milestones:
+> > > > - Month 2: Fully functional and tested MVP
+> > > > - Month 4: Technical validation by external experts
+> > > > - Month 6: Detection accuracy >90% in pilot tests
+> > > > - Month 12: Consistent response time <2 seconds
+> > > > - Month 18: Full integration with third-party systems
 
-> > > - Hitos Comerciales:
-> > > > - Mes 6: 50 usuarios piloto activos
-> > > > - Mes 9: 200 suscriptores pagando
-> > > > - Mes 12: 500 usuarios activos, break-even operativo
-> > > > - Mes 15: 1,000 usuarios, rentabilidad sostenible
-> > > > - Mes 18: 2,000 usuarios, liderazgo regional
+> > > - Commercial Milestones:
+> > > > - Month 6: 50 active pilot users
+> > > > - Month 9: 200 paying subscribers
+> > > > - Month 12: 500 active users, operational break-even
+> > > > - Month 15: 1,000 users, sustainable profitability
+> > > > - Month 18: 2,000 users, regional leadership
 
-> > > - Hitos de Calidad:
-> > > > - Mes 3: Satisfacción de usuarios >85%
-> > > > - Mes 6: NPS (Net Promoter Score) >50
-> > > > - Mes 12: Tasa de retención >80%
-> > > > - Mes 18: Satisfacción >95%, NPS >70
+> > > - Quality Milestones:
+> > > > - Month 3: User satisfaction >85%
+> > > > - Month 6: NPS (Net Promoter Score) >50
+> > > > - Month 12: Retention rate >80%
+> > > > - Month 18: Satisfaction >95%, NPS >70
 
-> > - **Recursos Necesarios:**
-> > > - Recursos Humanos: 
-> > > > - Equipo Inicial (5 personas):
-> > > > > - CEO/Product Manager: Gestión general, estrategia, relaciones con stakeholders
-> > > > > - CTO/Desarrollador Principal: Arquitectura técnica, desarrollo backend, integración sensores
-> > > > > - Frontend Developer: Desarrollo de interfaz, experiencia de usuario, testing
-> > > > > - Agrónomo Especialista: Validación técnica, soporte a usuarios, desarrollo de contenido
+> > - **Required Resources:**
+> > > - Human Resources: 
+> > > > - Initial Team (5 people):
+> > > > > - CEO/Product Manager: General management, strategy, stakeholder relations
+> > > > > - CTO/Lead Developer: Technical architecture, backend development, sensor integration
+> > > > > - Frontend Developer: Interface development, user experience, testing
+> > > > > - Agronomy Specialist: Technical validation, user support, content development
 
-> > > > - Expansión Mes 6 (+2 personas):
-> > > > > - Marketing Digital Specialist: Campañas, redes sociales, generación de leads
-> > > > > - Customer Success Manager: Soporte técnico, capacitación, retención de clientes
+> > > > - Expansion Month 6 (+2 people):
+> > > > > - Digital Marketing Specialist: Campaigns, social media, lead generation
+> > > > > - Customer Success Manager: Technical support, training, customer retention
 
-> > > > - Expansión Mes 12 (+3 personas):
-> > > > > - Sales Representative: Ventas directas, alianzas comerciales
-> > > > > - Data Analyst: Análisis de uso, optimización de algoritmos, reportes
-> > > > > - QA Tester: Aseguramiento de calidad, testing sistemático
+> > > > - Expansion Month 12 (+3 people):
+> > > > > - Sales Representative: Direct sales, business partnerships
+> > > > > - Data Analyst: Usage analysis, algorithm optimization, reporting
+> > > > > - QA Tester: Quality assurance, systematic testing
 
-> > > - Recursos Tecnológicos:
-> > > > - Infraestructura Cloud (Meses 1-18):
+> > > - Technological Resources:
+> > > > - Cloud Infrastructure (Months 1-18):
 > > > > > - Hosting: AWS/Google Cloud 
-> > > > > - Base de datos: Firebase/Supabase 
-> > > > > - Servicios de mapas: OpenStreetMap 
+> > > > > - Database: Firebase/Supabase 
+> > > > > - Mapping services: OpenStreetMap 
 
-> > > > - Hardware y Desarrollo:
-> > > > > - Sensores capacitivos: $50 USD/unidad 
-> > > > > - Equipos de desarrollo: Laptops, testing devices 
-> > > > > - Herramientas de software: Licencias, IDE, servicios 
+> > > > - Hardware and Development:
+> > > > > - Capacitive sensors: $50 USD/unit 
+> > > > > - Development equipment: Laptops, testing devices 
+> > > > > - Software tools: Licenses, IDE, services 
 
-> > > Justificación de Recursos: Cada recurso está dimensionado para soportar el crecimiento proyectado mientras mantiene alta calidad de servicio. La inversión en talento técnico especializado es crítica para diferenciarnos de competidores, mientras que la inversión en marketing es necesaria para superar las barreras de adopción tecnológica en el sector agrícola tradicional.
+> > > Resource Justification: Each resource is sized to support the projected growth while maintaining high service quality. Investment in specialized technical talent is critical to differentiate us from competitors, while investment in marketing is necessary to overcome technological adoption barriers in the traditional agricultural sector.
 
-### 2.  Desarrollo de código
-> ### 2.1 Desarrollo Sprint1
-> > - **Cumplimiento funcional:**
-> > - **Gestión técnica del desarrollo:**
 
-### 3. Diseño de casos de Pruebas Funcionales
-> ### 3.1 Casos de pruebas:
-> ### 3.2 Ejecución de pruebas y errores:
-> ### 3.3 Conexión HU-CP-Errores:
+### 2. Code Development
+> ### 2.1 Sprint 1 Development
+> > - **Functional compliance:**
+> > - **Technical development management:**
+
+### 3. Functional Test Case Design
+> ### 3.1 Test cases:
+> ### 3.2 Test execution and errors:
+> ### 3.3 Connection HU-CP-Errors:
+
  
-### 4. Checklist Calidad del Software 
-> ### 4.1 Estándares de nombramiento
-> > Estándar Adoptado: JavaScript Standard Style + React Native Best Practices
-> > - Justificación: Seleccionamos JavaScript Standard Style porque es ampliamente adoptado por la comunidad de desarrollo React Native, no requiere configuración adicional, y está respaldado por empresas como GitHub, MongoDB y Zendesk. Para React Native específicamente, seguimos las convenciones establecidas en la documentación oficial de Facebook.
+### 4. Software Quality Checklist 
+> ### 4.1 Naming Standards
+> > Adopted Standard: JavaScript Standard Style + React Native Best Practices  
+> > - Justification: We selected JavaScript Standard Style because it is widely adopted by the React Native development community, requires no additional configuration, and is backed by companies such as GitHub, MongoDB, and Zendesk. For React Native specifically, we follow the conventions established in Facebook’s official documentation.
 
-> > - Referencias:
+> > - References:
 > > > - [JavaScript Standard Style](https://standardjs.com/)
 > > > - [React Native Style Guide](https://github.com/facebook/react-native)
-> > > - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) (referencia complementaria)
+> > > - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) (complementary reference)
 
-> > - Convenciones Implementadas:
-> > > - Nombres de Archivos:
-> > > > - Componentes React: PascalCase (ej. AnalysisForm.js, UserProfile.js)
-> > > > - Servicios y utilidades: camelCase (ej. authService.js, geoLocation.js)
-> > > > - Constantes: UPPER_SNAKE_CASE (ej. API_ENDPOINTS.js)
-> > > > - Carpetas: kebab-case (ej. user-management/, analysis-module/)
+> > - Implemented Conventions:
+> > > - File Names:
+> > > > - React Components: PascalCase (e.g., AnalysisForm.js, UserProfile.js)
+> > > > - Services and utilities: camelCase (e.g., authService.js, geoLocation.js)
+> > > > - Constants: UPPER_SNAKE_CASE (e.g., API_ENDPOINTS.js)
+> > > > - Folders: kebab-case (e.g., user-management/, analysis-module/)
 
-> > > - Nombres de Variables y Funciones:
-> > > > - Variables: camelCase (ej. userName, analysisData)
-> > > > - Funciones: camelCase con verbos descriptivos (ej. getUserData(), validateAnalysis())
-> > > > - Constantes: UPPER_SNAKE_CASE (ej. MAX_UPLOAD_SIZE, DEFAULT_LOCATION)
-> > > > - Componentes React: PascalCase (ej. <AnalysisForm />, <MapView />)
+> > > - Variable and Function Names:
+> > > > - Variables: camelCase (e.g., userName, analysisData)
+> > > > - Functions: camelCase with descriptive verbs (e.g., getUserData(), validateAnalysis())
+> > > > - Constants: UPPER_SNAKE_CASE (e.g., MAX_UPLOAD_SIZE, DEFAULT_LOCATION)
+> > > > - React Components: PascalCase (e.g., <AnalysisForm />, <MapView />)
 
-> > > - Nombres de CSS/Estilos:
-> > > > - Clases de estilo: camelCase (ej. container, primaryButton)
-> > > > - IDs: camelCase (ej. mainContent, navigationBar)
+> > > - CSS/Style Names:
+> > > > - Style classes: camelCase (e.g., container, primaryButton)
+> > > > - IDs: camelCase (e.g., mainContent, navigationBar)
 
-> > > - Base de Datos (Firebase):
-> > > > - Colecciones: snake_case (ej. user_profiles, cacao_analysis)
-> > > > - Campos de documentos: camelCase (ej. createdAt, userId)
+> > > - Database (Firebase):
+> > > > - Collections: snake_case (e.g., user_profiles, cacao_analysis)
+> > > > - Document fields: camelCase (e.g., createdAt, userId)
 
-> ### 4.2 Análisis estático de código
-> > Herramientas Implementadas:
-> > - ESLint - Análisis Estático Principal
-> > > - Versión: ESLint 8.0+
-> > > - Configuración: Estándar con reglas específicas para React Native
-> > > - Integración: Pre-commit hooks + CI/CD pipeline
 
-> > - Prettier - Formateador de Código Automático
-> > > - Versión: Prettier 2.8+
-> > > - Integración: Auto-formateo en save + pre-commit hooks
-> > > - Configuración: Compatible con ESLint para evitar conflictos
+> ### 4.2 Static Code Analysis
+> > Implemented Tools:
+> > - ESLint - Main Static Analysis
+> > > - Version: ESLint 8.0+
+> > > - Configuration: Standard with specific rules for React Native
+> > > - Integration: Pre-commit hooks + CI/CD pipeline
 
-> > - React Native específico - Metro
-> > > - Integración: Análisis de bundle size y optimización
-> > > - Configuración: Detección de imports no utilizados y tree-shaking
+> > - Prettier - Automatic Code Formatter
+> > > - Version: Prettier 2.8+
+> > > - Integration: Auto-format on save + pre-commit hooks
+> > > - Configuration: Compatible with ESLint to avoid conflicts
 
-> > Justificación de Selección:
-> > - ESLint: Estándar de la industria, extensible, amplio soporte de reglas
-> > - Prettier: Elimina debates sobre formato, ahorra tiempo en code reviews
-> > - Integración: Automatización completa reduce errores humanos
+> > - React Native Specific - Metro
+> > > - Integration: Bundle size analysis and optimization
+> > > - Configuration: Detection of unused imports and tree-shaking
 
-> ###  4.3 Extras Implementados
-> > Estrategia de Branching - GitHub Flow
-> > - Estrategia Implementada: GitHub Flow (simplificado)
-> > > - Rama principal: main (código en producción)
-> > > - Ramas de feature: feature/nombre-funcionalidad
-> > > - Ramas de bugfix: bugfix/nombre-error
-> > > - Ramas de hotfix: hotfix/correcion-urgente
+> > Selection Justification:
+> > - ESLint: Industry standard, extensible, broad rule support
+> > - Prettier: Eliminates debates about formatting, saves time in code reviews
+> > - Integration: Full automation reduces human errors
 
-> > - Flujo de Trabajo:
-> > > - Crear rama desde main: git checkout -b feature/user-authentication
-> > > - Desarrollar funcionalidad con commits descriptivos
-> > > - Push de rama y creación de Pull Request
-> > > - Code review obligatorio por al menos 1 desarrollador
+
+> ### 4.3 Implemented Extras
+> > Branching Strategy - GitHub Flow
+> > - Implemented Strategy: GitHub Flow (simplified)
+> > > - Main branch: main (production code)
+> > > - Feature branches: feature/feature-name
+> > > - Bugfix branches: bugfix/error-name
+> > > - Hotfix branches: hotfix/urgent-fix
+
+> > - Workflow:
+> > > - Create branch from main: git checkout -b feature/user-authentication
+> > > - Develop functionality with descriptive commits
+> > > - Push branch and create Pull Request
+> > > - Mandatory code review by at least 1 developer
 > > > - Tests
-> > > - Merge a main solo con aprobación
-> > > - Deploy automático desde main
+> > > - Merge into main only with approval
+> > > - Automatic deploy from main
 
-> > - Mejoras Planificadas para Sprint 2:
-> > > - Implementar SonarQube para análisis de código más profundo
-> > > - Añadir tests de seguridad automatizados
-> > > - Integrar análisis de performance
-> > > - Implementar conventional commits para mejor trazabilidad
+> > - Planned Improvements for Sprint 2:
+> > > - Implement SonarQube for deeper code analysis
+> > > - Add automated security tests
+> > > - Integrate performance analysis
+> > > - Implement conventional commits for better traceability
 
-### 5. Evidencias de ceremonias 
+
+### 5. Evidence of Ceremonies 
 > ### 5.1 Sprint Planning
-> > Resumen reuniones semanales: 
-> > - Reunión 1: 
-> > > - Establecer Sprint Goal: "Implementar funcionalidades básicas de autenticación y registro de análisis"
-> > > - Seleccionar historias de usuario del Product Backlog
-> > > - Estimar complejidad usando Planning Poker
-> > > - Asignar responsabilidades por historia
+> > Weekly meeting summary: 
+> > - Meeting 1: 
+> > > - Establish Sprint Goal: "Implement basic authentication and analysis registration features"
+> > > - Select user stories from the Product Backlog
+> > > - Estimate complexity using Planning Poker
+> > > - Assign responsibilities per story
 
-> > - Reunión 2: 
-> > > - Implementación de navegación entre pantallas
-> > > - Configuración geoJSON
-> > > - Visualización Básica de Análisis
+> > - Meeting 2: 
+> > > - Implementation of screen navigation
+> > > - GeoJSON configuration
+> > > - Basic Analysis Visualization
 
-> > - Reunión 3: 
-> > > - Setup de herramientas de calidad de código
-> > > - Mapa Interactivo con Puntos de Análisis
-> > > - Sistema de Alertas Básico
+> > - Meeting 3: 
+> > > - Setup of code quality tools
+> > > - Interactive Map with Analysis Points
+> > > - Basic Alerts System
 
-> > - Reunión 4: 
-> > > - Validación de criterios de aceptación
-> > > - Estimaciones preliminares realizadas
+> > - Meeting 4: 
+> > > - Validation of acceptance criteria
+> > > - Preliminary estimates completed
 
-> ### 5.2 Evidencias
-> > Adjuntamos algunas imágenes de la evidencia del trabajo realizado: 
+
+> ### 5.2 Evidence
+> > We attach some images as evidence of the work carried out: 
 > > > - <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/a9f49bb5-d425-4f25-81f3-8e7ff7349024" />
 > > > - <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/d64e4b1d-e8a7-4af6-9d48-41a92553bef8" />
 > > > - <img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/90bcccd8-91c8-4999-a753-8b8a04d18ac8" />
 
-> ### 5.3 Backlog actualizado
-> > Adjuntamos el backlog actualizado (hasta ahora): 
+> ### 5.3 Updated Backlog
+> > We attach the updated backlog (so far):  
 > > - <img width="872" height="546" alt="image" src="https://github.com/user-attachments/assets/386a5bef-9d18-41bb-9369-aa8b615954dc" />
 
-> ### 5.4 Sustentación
-> > La sustentación del sprint 1 se realizó en la clase del 10/09/25 donde empleamos la siguiente presentación: _https://www.canva.com/design/DAGu3OVkqWU/tbxqAmvHQXSFzLXdTOSS6w/edit?utm_content=DAGu3OVkqWU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton_
+> ### 5.4 Presentation
+> > The presentation of Sprint 1 was held in class on 09/10/25, where we used the following slide deck: _https://www.canva.com/design/DAGu3OVkqWU/tbxqAmvHQXSFzLXdTOSS6w/edit?utm_content=DAGu3OVkqWU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton_
 
 
 
