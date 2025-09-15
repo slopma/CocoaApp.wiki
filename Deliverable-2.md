@@ -2,7 +2,16 @@
 ### 1. Plan de Negocio
 > ### 1.1 Resumen Ejecutivo
 > > - **Descripción del Negocio:**
-> > > Cocoa App es una innovadora aplicación web diseñada para optimizar el cultivo de cacao en la región de Antioquia, Colombia. Abordamos el crítico problema de la detección temprana de enfermedades y la evaluación precisa del estado de maduración de los frutos, dos factores que impactan significativamente la productividad y la calidad del cacao. Nuestra solución permite a los cacaoteros identificar y tratar enfermedades antes de que causen daños extensos, y cosechar los frutos en su punto óptimo de madurez, maximizando así su rendimiento y rentabilidad.
+> > > CocoApp es una solución tecnológica innovadora diseñada específicamente para revolucionar el cultivo de cacao en la región de Antioquia, Colombia. La aplicación web integra tecnología de sensores capacitivos desarrollados en el SISE (Semillero de Sistemas Embebidos) de EAFIT con algoritmos de inteligencia artificial para abordar dos problemas críticos que afectan a los cacaoteros:
+> > > -  Detección tardía e imprecisa de enfermedades del cacao (especialmente la Moniliasis)
+> > > - Dificultad para determinar el momento óptimo de cosecha
+
+> > > La aplicación funciona como un "SIATA agrícola", creando un mapa interactivo en tiempo real que visualiza focos de enfermedad y estados de maduración del cacao en diferentes zonas de cultivo. Los agricultores utilizan sensores capacitivos conectados a microcontroladores ESP32 que, junto con la geolocalización GPS, permiten:
+> > > - Identificar automáticamente el estado del fruto (inmaduro, maduro, enfermo)
+> > > - Crear alertas comunitarias sobre zonas afectadas
+> > > - Generar mapas de calor para visualizar patrones de enfermedades
+> > > - Mantener un historial detallado de análisis por zona y fecha
+
 
 > > - **Fundadores / Equipo de Gestión:**
 > > - **Productos / Servicios:** 
