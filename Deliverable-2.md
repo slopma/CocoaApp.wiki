@@ -398,5 +398,111 @@
  
 ### 4. Checklist Calidad del Software 
 > ### 4.1 Estándares de nombramiento
+> > Estándar Adoptado: JavaScript Standard Style + React Native Best Practices
+> > - Justificación: Seleccionamos JavaScript Standard Style porque es ampliamente adoptado por la comunidad de desarrollo React Native, no requiere configuración adicional, y está respaldado por empresas como GitHub, MongoDB y Zendesk. Para React Native específicamente, seguimos las convenciones establecidas en la documentación oficial de Facebook.
+
+> > - Referencias:
+> > > - [JavaScript Standard Style](https://standardjs.com/)
+> > > - [React Native Style Guide](https://github.com/facebook/react-native)
+> > > - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) (referencia complementaria)
+
+> > - Convenciones Implementadas:
+> > > - Nombres de Archivos:
+> > > > - Componentes React: PascalCase (ej. AnalysisForm.js, UserProfile.js)
+> > > > - Servicios y utilidades: camelCase (ej. authService.js, geoLocation.js)
+> > > > - Constantes: UPPER_SNAKE_CASE (ej. API_ENDPOINTS.js)
+> > > > - Carpetas: kebab-case (ej. user-management/, analysis-module/)
+
+> > > - Nombres de Variables y Funciones:
+> > > > - Variables: camelCase (ej. userName, analysisData)
+> > > > - Funciones: camelCase con verbos descriptivos (ej. getUserData(), validateAnalysis())
+> > > > - Constantes: UPPER_SNAKE_CASE (ej. MAX_UPLOAD_SIZE, DEFAULT_LOCATION)
+> > > > - Componentes React: PascalCase (ej. <AnalysisForm />, <MapView />)
+
+> > > - Nombres de CSS/Estilos:
+> > > > - Clases de estilo: camelCase (ej. container, primaryButton)
+> > > > - IDs: camelCase (ej. mainContent, navigationBar)
+
+> > > - Base de Datos (Firebase):
+> > > > - Colecciones: snake_case (ej. user_profiles, cacao_analysis)
+> > > > - Campos de documentos: camelCase (ej. createdAt, userId)
+
 > ### 4.2 Análisis estático de código
- 
+> > Herramientas Implementadas:
+> > - ESLint - Análisis Estático Principal
+> > > - Versión: ESLint 8.0+
+> > > - Configuración: Estándar con reglas específicas para React Native
+> > > - Integración: Pre-commit hooks + CI/CD pipeline
+
+> > - Prettier - Formateador de Código Automático
+> > > - Versión: Prettier 2.8+
+> > > - Integración: Auto-formateo en save + pre-commit hooks
+> > > - Configuración: Compatible con ESLint para evitar conflictos
+
+> > - React Native específico - Metro
+> > > - Integración: Análisis de bundle size y optimización
+> > > - Configuración: Detección de imports no utilizados y tree-shaking
+
+> > Justificación de Selección:
+> > - ESLint: Estándar de la industria, extensible, amplio soporte de reglas
+> > - Prettier: Elimina debates sobre formato, ahorra tiempo en code reviews
+> > - Integración: Automatización completa reduce errores humanos
+
+> ###  4.3 Extras Implementados
+> > Estrategia de Branching - GitHub Flow
+> > - Estrategia Implementada: GitHub Flow (simplificado)
+> > > - Rama principal: main (código en producción)
+> > > - Ramas de feature: feature/nombre-funcionalidad
+> > > - Ramas de bugfix: bugfix/nombre-error
+> > > - Ramas de hotfix: hotfix/correcion-urgente
+
+> > - Flujo de Trabajo:
+> > > - Crear rama desde main: git checkout -b feature/user-authentication
+> > > - Desarrollar funcionalidad con commits descriptivos
+> > > - Push de rama y creación de Pull Request
+> > > - Code review obligatorio por al menos 1 desarrollador
+> > > - Tests
+> > > - Merge a main solo con aprobación
+> > > - Deploy automático desde main
+
+> > - Mejoras Planificadas para Sprint 2:
+> > > - Implementar SonarQube para análisis de código más profundo
+> > > - Añadir tests de seguridad automatizados
+> > > - Integrar análisis de performance
+> > > - Implementar conventional commits para mejor trazabilidad
+
+### 5. Evidencias de ceremonias 
+> ### 5.1 Sprint Planning
+> > Resumen reuniones semanales: 
+> > - Reunión 1: 
+> > > - Establecer Sprint Goal: "Implementar funcionalidades básicas de autenticación y registro de análisis"
+> > > - Seleccionar historias de usuario del Product Backlog
+> > > - Estimar complejidad usando Planning Poker
+> > > - Asignar responsabilidades por historia
+
+> > - Reunión 2: 
+> > > - Implementación de navegación entre pantallas
+> > > - Configuración geoJSON
+> > > - Visualización Básica de Análisis
+
+> > - Reunión 3: 
+> > > - Setup de herramientas de calidad de código
+> > > - Mapa Interactivo con Puntos de Análisis
+> > > - Sistema de Alertas Básico
+
+> > - Reunión 4: 
+> > > - Validación de criterios de aceptación
+> > > - Estimaciones preliminares realizadas
+
+> ### 5.2 Evidencias
+> > Adjuntamos algunas imágenes de la evidencia del trabajo realizado: 
+> > > - <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/a9f49bb5-d425-4f25-81f3-8e7ff7349024" />
+> > > - <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/d64e4b1d-e8a7-4af6-9d48-41a92553bef8" />
+> > > -  <img width="933" height="544" alt="image" src="https://github.com/user-attachments/assets/90bcccd8-91c8-4999-a753-8b8a04d18ac8" />
+
+> ### 5.3 Backlog actualizado
+> ### 5.4 Sustentación
+
+
+
+
