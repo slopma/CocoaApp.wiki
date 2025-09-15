@@ -22,10 +22,39 @@
 
 > > > Adicionalmente, contamos con el apoyo del Semillero de Sistemas Embebidos de la universidad, que cuenta con estudiantes de Ingeniería Física e Ingeniería Agronómica y profesores de la que conocen completamente estas áreas. 
 > > > El equipo de trabajo es: 
+
 > > > <img width="551" height="325" alt="image" src="https://github.com/user-attachments/assets/b56ebd35-14dd-4bd5-bb96-0d33d0b44f76" />
 
 
 > > - **Productos / Servicios:** 
+> > > Producto Principal: Aplicación web que incluye:
+
+> > > - Módulo de Análisis de Cacao:
+> > > > - Registro de análisis con estado del fruto, comentarios, fotos codificadas en base64
+> > > > - Medición automática en nanofaradios (nF) mediante sensores capacitivos
+> > > > - Captura automática de ubicación geográfica (GeoJSON)
+
+> > > - Módulo de Mapas Interactivos:
+> > > > - Visualización en OpenStreetMap de todos los análisis registrados
+> > > > - Puntos geoetiquetados con información detallada
+> > > > - Paneles emergentes con fotos, comentarios, mediciones y estado del fruto
+
+> > > -Módulo de Alertas Inteligentes:
+> > > > - Cálculo automático de umbrales de frutos enfermos por zona
+> > > > - Generación de alertas cuando se superan los umbrales críticos
+> > > > - Notificaciones push a usuarios afectados
+
+> > > - Módulo de Gestión de Usuario:
+> > > > - Registro y autenticación segura
+> > > > - Gestión de perfiles y cultivos
+> > > > - Recuperación de contraseñas
+
+> > > - Módulo de Historial:
+> > > > - Consulta filtrable de análisis históricos
+> > > > - Filtros por fecha, lote, estado, zona
+> > > > - Análisis de tendencias y patrones
+
+
 > > - **Mercado Objetivo:** 
 > > > Nuestro mercado objetivo principal son los pequeños y medianos productores de cacao en Antioquia, que representan una parte significativa de la industria cacaotera de la región. También nos dirigimos a cooperativas agrícolas, asociaciones de productores y empresas procesadoras de cacao que buscan mejorar la eficiencia y la calidad de su cadena de suministro.
 
