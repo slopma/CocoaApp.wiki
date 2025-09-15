@@ -384,6 +384,7 @@
 ### 2. Code Development
 > ### 2.1 Sprint 1 Development
 > > - **Functional compliance:**
+
 > > Architecture: Client-Server with modular components
 > > - Frontend (Client):
 > > - Technology: React Native
@@ -399,6 +400,7 @@
 > > - Hosting: Firebase Hosting
 
 > > - **Technical development management:**
+
 > > Version Control:
 > > - Repository: GitHub with clear organizational structure
 > > - Branching Strategy: GitHub Flow implemented
