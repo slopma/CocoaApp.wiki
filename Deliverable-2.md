@@ -162,7 +162,7 @@
 > > - **Segmentación del Mercado:**
 > > > Se divide el mercado en 3 segmentos: 
 
-> > > -Segmento Primario: Pequeños Productores Tecnificados (60% del mercado objetivo)
+> > > - Segmento Primario: Pequeños Productores Tecnificados (60% del mercado objetivo)
 > > > > - Características: Fincas de 1-5 hectáreas, propietarios de 35-55 años
 > > > > - Necesidades: Herramientas simples para mejorar productividad y calidad
 > > > > - Capacidad de pago: COP $200,000 - $500,000 anuales en tecnología
@@ -236,6 +236,49 @@
 
 > ### 1.4 Producto o Servicio
 > > - **Descripción del Producto / Servicio:**
+> > > CocoApp es una aplicación web integral que combina hardware especializado (sensores capacitivos) con software inteligente para ofrecer una solución completa de monitoreo y diagnóstico para cultivos de cacao.
+
+> > > Componentes del Sistema:
+> > > - Hardware - Sensores Capacitivos:
+> > > > - Dispositivo: Sensores desarrollados en el SISE de EAFIT
+> > > > - Conectividad: Microcontrolador ESP32 con Bluetooth y WiFi
+> > > > - Función: Mide capacitancia del fruto para determinar estado interno
+> > > > - Precisión: Detección en nanofaradios (nF) con alta precisión
+> > > > - Alimentación: Batería recargable con autonomía de 8 horas de uso continuo
+
+> > > - Software - Aplicación Web:
+> > > > - Módulo de Usuario:
+> > > > > - Registro y autenticación mediante email y contraseña
+> > > > > - Recuperación y cambio de contraseñas
+> > > > > - Gestión de perfiles con datos del cultivo
+> > > > > - Cierre de sesión seguro
+
+> > > > - Módulo de Análisis de Cacao:
+> > > > > - Captura de datos: Estado del fruto (sano, maduro, enfermo)
+> > > > > - Documentación: Comentarios opcionales del agricultor
+> > > > > - Evidencia visual: Fotografías codificadas en base64
+> > > > > - Medición técnica: Valores automáticos en nanofaradios
+> > > > > - Geolocalización: Ubicación automática en formato GeoJSON
+> > > > > - Asociación: Vinculación con usuario, lote, cultivo y timestamp
+
+> > > > - Módulo de Mapas Interactivos:
+> > > > > - Plataforma base: OpenStreetMap para visualización
+> > > > > - Representación: Puntos geoetiquetados para cada análisis
+> > > > > - Interactividad: Paneles emergentes con detalles completos
+> > > > > - Información mostrada: Foto, comentario, medición nF, estado, etiquetas
+
+> > > > - Módulo de Alertas Inteligentes:
+> > > > > - Algoritmo: Cálculo automático de umbrales por zona geográfica
+> > > > > - Activación: Generación de alertas cuando se superan límites críticos
+> > > > > - Notificación: Push notifications a usuarios en zonas afectadas
+> > > > > - Escalamiento: Diferentes niveles de alerta según severidad
+
+> > > > - Módulo de Historial y Análisis:
+> > > > > - Consulta: Interfaz filtrable por múltiples criterios
+> > > > > - Filtros disponibles: Fecha, lote, estado del fruto, zona geográfica
+> > > > > - Exportación: Reportes en formato PDF y Excel
+> > > > > - Análisis temporal: Gráficos de tendencias y patrones estacionales
+
 > > - **Propuesta de Valor:**
 > > - **Ciclo de Vida del Producto:**
 
