@@ -385,27 +385,27 @@
 > ### 2.1 Sprint 1 Development
 > > - **Functional compliance:**
 
-> > Architecture: Client-Server with modular components
-> > - Frontend (Client):
-> > - Technology: React Native
-> > - State: Context API for global management
-> > - Navigation: React Navigation v6
-> > - Components: Modular and reusable
-> > - Styles: Native StyleSheet
+> > > Architecture: Client-Server with modular components
+> > > - Frontend (Client):
+> > > > - Technology: React Native
+> > > > - State: Context API for global management
+> > > > - Navigation: React Navigation v6
+> > > > - Components: Modular and reusable
+> > > > - Styles: Native StyleSheet
 
-> > - Backend (Server):
-> > - Database: Firebase Firestore
-> > - Authentication: Firebase Auth
-> > - Storage: Firebase Storage (for future images)
-> > - Hosting: Firebase Hosting
+> > > - Backend (Server):
+> > > > - Database: Firebase Firestore
+> > > > - Authentication: Firebase Auth
+> > > > - Storage: Firebase Storage (for future images)
+> > > > - Hosting: Firebase Hosting
 
 > > - **Technical development management:**
 
-> > Version Control:
-> > - Repository: GitHub with clear organizational structure
-> > - Branching Strategy: GitHub Flow implemented
-> > > - main: Main branch with production code
-> > > - /Other branches: Development branch with latest features
+> > > - Version Control:
+> > > > - Repository: GitHub with clear organizational structure
+> > > > - Branching Strategy: GitHub Flow implemented
+> > > > - main: Main branch with production code
+> > > > - /Other branches: Development branch with latest features
 
 > > Commits and Documentation:
 > > - Descriptive commit messages following convention: type(scope): description
