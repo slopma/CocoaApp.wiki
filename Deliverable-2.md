@@ -90,10 +90,54 @@
 
 > > - **Objetivos a Corto y Largo Plazo:** 
 
+> > > - Corto Plazo (Año 1):
+> > > > - Alcanzar 300 usuarios activos
+> > > > - Consolidar presencia en el mercado antioqueño
+> > > > - Lograr rentabilidad operativa
+> > > > - Validar y refinar algoritmos de detección
+
+> > > - Largo Plazo (+5 años):
+> > > > - Expandir a otras regiones productoras de cacao en Colombia
+> > > > - Alcanzar +3,000 usuarios registrados
+> > > > - Desarrollar funcionalidades adicionales (predicción de cosechas, gestión de cadena de suministro)
+> > > > - Explorar internacionalización a países vecinos (Ecuador, Perú)
+> > > > - Establecer alianzas con empresas internacionales del sector cacaotero
+
+
 > ### 1.2 Descripción del Negocio
 > > - **Historia y Antecedentes:**
+
+> > > - Historia y Antecedentes
+> > > > - CocoApp surge como respuesta a una problemática identificada durante investigaciones realizadas en el marco académico del Semillero de Sistemas Embebidos SISE en la Universidad EAFIT. El equipo desarrollador identificó que en Colombia, particularmente en Antioquia, las enfermedades del cacao (especialmente la Moniliasis) causan pérdidas significativas en la productividad y calidad del fruto. Se establece que para Proyecto Integrador 2 CocoApp es una gran propuesta para desarrollar con los estudiantes de Sistemas.
+
+> > > - Contexto del Problema:
+> > > > - Colombia es reconocida mundialmente por producir cacao fino de aroma
+> > > > - Antioquia contribuye significativamente a esta reputación
+> > > > - Los métodos tradicionales de detección de enfermedades son tardíos y poco precisos
+> > > > - Los agricultores dependen del criterio visual, lo que puede causar pérdidas del 30-40% anual
+> > > > - La determinación manual del estado de maduración es subjetiva e inconsistente
+> > > - Hitos Importantes:
+> > > > - 2024-1: Identificación del problema mediante investigación de campo
+> > > > - 2024-2: Planteamiento de la solución (electrónica) del problema
+> > > > - 2025-1: Publicación paper investigativo 
+> > > > - 2025-2/Sprint 0: Definición de arquitectura y requisitos funcionales (software)
+> > > > - 2025-2/Sprint 1: Desarrollo del MVP con funcionalidades básicas (software)
+
 > > - **Misión y Visión:**
+> > > Misión: 
+> > > - Potenciar el sector cacaotero de Antioquia mediante herramientas tecnológicas innovadoras y accesibles que permitan a los agricultores optimizar sus cultivos, detectar enfermedades tempranamente, y asegurar la calidad y maduración óptima del cacao. Transformamos la producción de cacao haciéndola más eficiente, sostenible y rentable, contribuyendo al bienestar de los agricultores y al desarrollo económico de la región.
+
+> > > Visión: 
+> > > - Ser la plataforma líder en soluciones tecnológicas para la optimización del cultivo de cacao en Colombia y Latinoamérica para el año 2029, reconocida por contribuir significativamente a la mejora de la productividad, la sostenibilidad del sector cacaotero, y la calidad de vida de miles de productores rurales.
+
 > > - **Valores:**
+> > > - Accesibilidad: Desarrollamos tecnología que esté al alcance de pequeños y medianos productores, con interfaces intuitivas y precios justos.
+> > > - Precisión: Nos comprometemos con la exactitud de nuestros diagnósticos y recomendaciones, validando constantemente nuestros algoritmos con expertos y datos reales.
+> > > - Sostenibilidad: Promovemos prácticas agrícolas que protejan el medio ambiente y sean sostenibles a largo plazo.
+> > > - Innovación: Mantenemos un enfoque constante en la mejora y actualización de nuestra tecnología para ofrecer siempre las mejores soluciones.
+> > > - Comunidad: Fomentamos la colaboración entre productores mediante mapas compartidos y alertas comunitarias.
+> > > - Transparencia: Operamos con honestidad en todas nuestras relaciones comerciales y técnicas.
+
 
 > ### 1.3 Análisis del Mercado
 > > - **Investigación del Mercado:**
