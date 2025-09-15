@@ -39,7 +39,7 @@
 > > > > - Puntos geoetiquetados con información detallada
 > > > > - Paneles emergentes con fotos, comentarios, mediciones y estado del fruto
 
-> > > -Módulo de Alertas Inteligentes:
+> > > - Módulo de Alertas Inteligentes:
 > > > > - Cálculo automático de umbrales de frutos enfermos por zona
 > > > > - Generación de alertas cuando se superan los umbrales críticos
 > > > > - Notificaciones push a usuarios afectados
@@ -58,7 +58,36 @@
 > > - **Mercado Objetivo:** 
 > > > Nuestro mercado objetivo principal son los pequeños y medianos productores de cacao en Antioquia, que representan una parte significativa de la industria cacaotera de la región. También nos dirigimos a cooperativas agrícolas, asociaciones de productores y empresas procesadoras de cacao que buscan mejorar la eficiencia y la calidad de su cadena de suministro.
 
+> > > - Mercado Primario: Pequeños y medianos productores de cacao en Antioquia
+> > > > - Tamaño estimado: Aproximadamente 25,000 productores en la región
+> > > > - Características: Fincas familiares de 1-10 hectáreas
+> > > > - Perfil: Productores con acceso limitado a tecnología especializada para diagnóstico de cultivos
+
+> > > - Mercado Secundario:
+> > > > - Asociaciones agrícolas: Cooperativas y federaciones de cacaoteros
+> > > > - Investigadores agroindustriales: Para análisis de patrones y comportamientos
+> > > > - Empresas exportadoras de cacao: Interesadas en trazabilidad y calidad
+> > > > - Ingenieros agrónomos consultores: Que brindan asesoría a productores
+
+
 > > - **Competencia:** 
+> > > Diferenciadores clave de CocoApp:
+
+> > > - Frente a Plantix:
+> > > > - CocoApp incluye mapas comunitarios y visualización de zonas críticas
+> > > > -Integración con sensores físicos para mayor precisión
+> > > > - Enfoque específico en cacao antioqueño
+
+> > > - Frente a AgroSmart:
+> > > > - Diseñado para pequeños agricultores (no solo grandes cultivos)
+> > > > - Interfaz simple y accesible
+> > > > - Precios competitivos para el mercado local
+
+> > > - Frente a CropIn:
+> > > > - Permite entrada manual y automática de datos
+> > > > - Mapas comunitarios colaborativos
+> > > > - No requiere análisis satelital costoso
+
 > > - **Objetivos a Corto y Largo Plazo:** 
 
 > ### 1.2 Descripción del Negocio
