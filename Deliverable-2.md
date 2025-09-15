@@ -501,7 +501,11 @@
 > > > - <img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/90bcccd8-91c8-4999-a753-8b8a04d18ac8" />
 
 > ### 5.3 Backlog actualizado
+> > Adjuntamos el backlog actualizado (hasta ahora): 
+> > - <img width="872" height="546" alt="image" src="https://github.com/user-attachments/assets/386a5bef-9d18-41bb-9369-aa8b615954dc" />
+
 > ### 5.4 Sustentación
+> > La sustentación del sprint 1 se realizó en la clase del 10/09/25 donde empleamos la siguiente presentación: _https://www.canva.com/design/DAGu3OVkqWU/tbxqAmvHQXSFzLXdTOSS6w/edit?utm_content=DAGu3OVkqWU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton_
 
 
 
