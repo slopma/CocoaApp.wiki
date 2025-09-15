@@ -14,6 +14,17 @@
 
 
 > > - **Fundadores / Equipo de Gestión:**
+> > > El equipo de CocoApp está conformado por estudiantes de Ingeniería de Sistemas de la Universidad EAFIT con habilidades complementarias y experiencia relevante:
+> > > - Experiencia en desarrollo de software: Manejo de tecnologías web (React Native), bases de datos (Firebase/Supabase), y sistemas embebidos (ESP32)
+> > > - Conocimiento del contexto local: Comprensión profunda de los desafíos agrícolas en Antioquia
+> > > - Capacidades técnicas diversas: Frontend, backend, manejo de sensores, análisis de datos
+> > > - Enfoque multidisciplinario: Combinación de ingeniería de sistemas con conocimientos agroindustriales
+
+> > > Adicionalmente, contamos con el apoyo del Semillero de Sistemas Embebidos de la universidad, que cuenta con estudiantes de Ingeniería Física e Ingeniería Agronómica y profesores de la que conocen completamente estas áreas. 
+> > > El equipo de trabajo es: 
+> > > <img width="551" height="325" alt="image" src="https://github.com/user-attachments/assets/b56ebd35-14dd-4bd5-bb96-0d33d0b44f76" />
+
+
 > > - **Productos / Servicios:** 
 > > - **Mercado Objetivo:** 
 > > > Nuestro mercado objetivo principal son los pequeños y medianos productores de cacao en Antioquia, que representan una parte significativa de la industria cacaotera de la región. También nos dirigimos a cooperativas agrícolas, asociaciones de productores y empresas procesadoras de cacao que buscan mejorar la eficiencia y la calidad de su cadena de suministro.
