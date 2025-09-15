@@ -280,12 +280,111 @@
 > > > > > - Análisis temporal: Gráficos de tendencias y patrones estacionales
 
 > > - **Propuesta de Valor:**
+> > > Para Pequeños Productores: "CocoApp te permite detectar enfermedades de tu cacao 15 días antes de que sean visibles, aumentando tu producción hasta un 30% y reduciendo pérdidas por timing incorrecto de cosecha."
+
+> > > Beneficios Clave:
+> > > - Detección Temprana Automatizada:
+> > > > - Identifica Moniliasis hasta 2 semanas antes que métodos visuales
+> > > > - Reduce pérdidas por enfermedades del 30% al 8%
+> > > > - Algoritmos entrenados específicamente con cacao antioqueño
+
+> > > - Optimización del Momento de Cosecha:
+> > > > - Determina el punto exacto de maduración óptima
+> > > > - Mejora la calidad del grano en un 25%
+> > > > - Aumenta precios de venta por mejor calidad
+
+> > > - Inteligencia Comunitaria:
+> > > > - Mapas compartidos muestran patrones regionales
+> > > > - Alertas tempranas para toda la comunidad
+> > > > - Aprendizaje colectivo sobre mejores prácticas
+
+> > > - Facilidad de Uso:
+> > > > - Interfaz diseñada para agricultores con mínima experiencia digital
+> > > > - Solo requiere smartphone y sensor
+> > > > - Soporte técnico en español colombiano
+
+> > > - Accesibilidad Económica:
+> > > > - Costo 70% menor que contratar agrónomo mensual
+> > > > - Modelo de suscripción flexible según tamaño de finca
+
 > > - **Ciclo de Vida del Producto:**
+> > > - Fase 1: Introducción (Meses 1-12) Objetivo: Validación del mercado y primeros adoptadores Estrategias:
+> > > > - Programa piloto con 50 fincas seleccionadas
+> > > > - Pruebas gratuitas de 3 meses para validar efectividad
+> > > > - Recolección intensiva de feedback para mejoras
+> > > > - Desarrollo de casos de éxito documentados Métricas clave: 500 usuarios registrados, 95% satisfacción, validación técnica
+
+> > > - Fase 2: Crecimiento (Meses 13-36) Objetivo: Escalamiento y penetración de mercado Estrategias:
+> > > > - Marketing digital agresivo en redes sociales rurales
+> > > > - Alianzas con cooperativas y asociaciones
+> > > > - Programa de referidos con incentivos
+> > > > - Expansión a municipios vecinos Métricas clave: 2,500 usuarios activos, 20% market share en zonas piloto
+
+> > > - Fase 3: Madurez (Años 4-7) Objetivo: Dominancia del mercado y diversificación Estrategias:
+> > > > - Desarrollo de funcionalidades premium
+> > > > - Integración con otros sistemas agrícolas
+> > > > - Servicios de consultoría especializada
+> > > > - Expansión a otros cultivos (café, aguacate) Métricas clave: 8,000 usuarios, liderazgo en Antioquia, expansión nacional
+
+> > > - Fase 4: Evolución (Años 8+) Objetivo: Innovación continua y expansión internacional Estrategias:
+> > > > - Tecnologías emergentes (IoT, AI avanzada)
+> > > > - Mercados internacionales (Ecuador, Perú, Venezuela)
+> > > > - Plataforma integral de agricultura digital
+> > > > - Servicios financieros para agricultores
 
 > ### 1.5 Implementación 
 > > - **Cronograma:**
+
 > > - **Hitos Clave:**
+> > > - Hitos Técnicos:
+> > > > - Mes 2: MVP completamente funcional y probado
+> > > > - Mes 4: Validación técnica por expertos externos
+> > > > - Mes 6: Precisión de detección >90% en pruebas piloto
+> > > > - Mes 12: Tiempo de respuesta <2 segundos consistente
+> > > > - Mes 18: Integración completa con sistemas terceros
+
+> > > - Hitos Comerciales:
+> > > > - Mes 6: 50 usuarios piloto activos
+> > > > - Mes 9: 200 suscriptores pagando
+> > > > - Mes 12: 500 usuarios activos, break-even operativo
+> > > > - Mes 15: 1,000 usuarios, rentabilidad sostenible
+> > > > - Mes 18: 2,000 usuarios, liderazgo regional
+
+> > > - Hitos de Calidad:
+> > > > - Mes 3: Satisfacción de usuarios >85%
+> > > > - Mes 6: NPS (Net Promoter Score) >50
+> > > > - Mes 12: Tasa de retención >80%
+> > > > - Mes 18: Satisfacción >95%, NPS >70
+
 > > - **Recursos Necesarios:**
+> > > - Recursos Humanos: 
+> > > > - Equipo Inicial (5 personas):
+> > > > > - CEO/Product Manager: Gestión general, estrategia, relaciones con stakeholders
+> > > > > - CTO/Desarrollador Principal: Arquitectura técnica, desarrollo backend, integración sensores
+> > > > > - Frontend Developer: Desarrollo de interfaz, experiencia de usuario, testing
+> > > > > - Agrónomo Especialista: Validación técnica, soporte a usuarios, desarrollo de contenido
+
+> > > > - Expansión Mes 6 (+2 personas):
+> > > > > - Marketing Digital Specialist: Campañas, redes sociales, generación de leads
+> > > > > - Customer Success Manager: Soporte técnico, capacitación, retención de clientes
+
+> > > > - Expansión Mes 12 (+3 personas):
+> > > > > - Sales Representative: Ventas directas, alianzas comerciales
+> > > > > - Data Analyst: Análisis de uso, optimización de algoritmos, reportes
+> > > > > - QA Tester: Aseguramiento de calidad, testing sistemático
+
+> > > - Recursos Tecnológicos:
+> > > > - Infraestructura Cloud (Meses 1-18):
+> > > > > - Hosting: AWS/Google Cloud 
+> > > > > - Base de datos: Firebase/Supabase 
+> > > > > - Servicios de mapas: OpenStreetMap 
+
+> > > > - Hardware y Desarrollo:
+> > > > > - Sensores capacitivos: $50 USD/unidad 
+> > > > > - Equipos de desarrollo: Laptops, testing devices 
+> > > > > - Herramientas de software: Licencias, IDE, servicios 
+
+> > > Justificación de Recursos: Cada recurso está dimensionado para soportar el crecimiento proyectado mientras mantiene alta calidad de servicio. La inversión en talento técnico especializado es crítica para diferenciarnos de competidores, mientras que la inversión en marketing es necesaria para superar las barreras de adopción tecnológica en el sector agrícola tradicional.
 
 ### 2.  Desarrollo de código
 > ### 2.1 Desarrollo Sprint1
