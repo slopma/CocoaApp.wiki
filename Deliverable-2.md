@@ -141,12 +141,101 @@
 
 > ### 1.3 Análisis del Mercado
 > > - **Investigación del Mercado:**
+> > > Fuentes Utilizadas:
+> > > - Datos de la Federación Nacional de Cacaoteros (Fedecacao)
+> > > - Estudios del Ministerio de Agricultura de Colombia
+> > > - Investigaciones de la Universidad Eafit (Encuestas demográficas realizadas en el SISE)
+> > > - Entrevistas con productores locales durante el desarrollo del proyecto (Finca Yariguíes)
+
+> > > Hallazgos Principales:
+> > > - Tamaño del Mercado:
+> > > > - Antioquia cuenta con aproximadamente 25,000 productores de cacao
+> > > > - El 80% son pequeños productores (menos de 5 hectáreas)
+> > > > - Área total cultivada: ~50,000 hectáreas en la región
+> > > > - Producción anual promedio: 15,000 toneladas
+> > > - Problemas Identificados:
+> > > > - 30-40% de pérdidas anuales por enfermedades no detectadas a tiempo
+> > > > - Subjetividad en evaluación de maduración causa variaciones de calidad del 25%
+> > > > - Acceso limitado a tecnología especializada en el 90% de las fincas
+> > > > - Falta de información técnica actualizada reportada por el 75% de productores
+
 > > - **Segmentación del Mercado:**
+> > > Se divide el mercado en 3 segmentos: 
+
+> > > -Segmento Primario: Pequeños Productores Tecnificados (60% del mercado objetivo)
+> > > > - Características: Fincas de 1-5 hectáreas, propietarios de 35-55 años
+> > > > - Necesidades: Herramientas simples para mejorar productividad y calidad
+> > > > - Capacidad de pago: COP $200,000 - $500,000 anuales en tecnología
+> > > > - Comportamiento: Abiertos a adoptar tecnología si demuestran ROI claro
+
+> > > - Segmento Secundario: Medianos Productores (25% del mercado objetivo)
+> > > > - Características: Fincas de 5-20 hectáreas, operaciones semi-industriales
+> > > > - Necesidades: Sistemas integrados de monitoreo y gestión
+> > > > - Capacidad de pago: COP $1,000,000 - $3,000,000 anuales en tecnología
+> > > > - Comportamiento: Requieren validación técnica y soporte especializado
+
+> > > - Segmento Terciario: Asesores y Cooperativas (15% del mercado objetivo)
+> > > > - Características: Ingenieros agrónomos, cooperativas regionales
+> > > > - Necesidades: Herramientas para brindar mejor servicio a sus asociados
+> > > > - Capacidad de pago: Modelos B2B con precios diferenciados
+> > > > - Comportamiento: Influenciadores en decisiones de adopción tecnológica
+
+
 > > - **Clientes Objetivo:**
+> > > Identificamos 2 prototipos de compradores (buyer) o clientes principales: 
+
+> > > - Buyer Persona Principal: "Don Elías - El Pequeño Productor Tecnificado"
+> > > > - Demografía: 45 años, masculino, propietario de 3 hectáreas
+> > > > - Ingresos: COP 15-25 millones anuales (variable según cosecha)
+> > > > - Ubicación: Zona rural de municipios como Urrao, Andes, Jardín
+> > > > - Motivaciones: Aumentar productividad, mejorar calidad, reducir pérdidas
+> > > > - Comportamiento digital: Usa WhatsApp, consulta Facebook, asiste a capacitaciones
+> > > > - Puntos de dolor: Pérdidas por enfermedades no detectadas, dificultad para timing de cosecha
+> > > > - Objeciones: Costo de suscripción, facilidad de uso, confiabilidad de la tecnología
+
+> > > - Buyer Persona Secundaria: "Sofía Vargas - Ingeniera Agrónoma Consultora"
+> > > > - Demografía: 32 años, femenina, consultora independiente
+> > > > - Ingresos: COP 30-50 millones anuales
+> > > > - Ubicación: Medellín con visitas frecuentes a fincas
+> > > > - Motivaciones: Ofrecer servicios más precisos, diferenciarse de competencia
+> > > > - Comportamiento digital: LinkedIn, revistas científicas, congresos profesionales
+> > > > - Puntos de dolor: Diagnósticos imprecisos, tiempo de desplazamiento, actualización constante
+> > > > - Objeciones: Costo adicional de herramientas, curva de aprendizaje, integración con workflows
+
 > > - **Análisis y Competencia:**
+> > > Competidores Directos:
+> > > -  Agrosmart (Brasil - con posible expansión)
+> > > > - Fortalezas: Experiencia en agricultura digital, tecnología madura, casos de éxito
+> > > > - Debilidades: No específico para cacao, enfoque en grandes cultivos, precio alto
+> > > > - Estrategia: Demostraciones de ROI, webinars técnicos
+> > > > - Participación de mercado: ~5% en Colombia
+
+> > > - Tecnologías Aplicadas S.A.S. (Local)
+> > > > - Fortalezas: Conocimiento del mercado local, relaciones establecidas
+> > > > - Debilidades: Soluciones genéricas, menor capacidad tecnológica
+> > > > - Estrategia: Relación directa con agricultores, personalización
+> > > > - Participación de mercado: ~8% en Antioquia
+
+> > > Competidores Indirectos:
+> > > -  Proveedores de Servicios con Drones
+> > > > - Fortalezas: Tecnología visual avanzada, capacidad de mapeo
+> > > > - Debilidades: Costo alto, no específico para enfermedades del cacao
+> > > > - Participación de mercado: ~3% del mercado agrícola
+
+> > > - Cooperativas Tradicionales
+> > > > - Fortalezas: Confianza establecida, red de contactos
+> > > > - Debilidades: Métodos manuales, limitaciones técnicas
+> > > > - Participación de mercado: ~40% de los productores son miembros
+
+> > > Ventajas Competitivas de CocoApp:
+> > > - Especialización: Única solución específicamente diseñada para cacao
+> > > - Integración: Combina sensores físicos con software inteligente
+> > > - Accesibilidad: Interfaz diseñada para pequeños productores
+> > > - Mapas comunitarios: Funcionalidad colaborativa única en el mercado
+> > > - Precio: Modelo de suscripción accesible para el mercado objetivo
 
 > ### 1.4 Producto o Servicio
-> > - **Descripción delProducto / Servicio:**
+> > - **Descripción del Producto / Servicio:**
 > > - **Propuesta de Valor:**
 > > - **Ciclo de Vida del Producto:**
 
