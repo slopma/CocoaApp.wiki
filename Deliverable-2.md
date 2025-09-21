@@ -459,6 +459,20 @@
 > > > > Execution result: PASSED
 > > > > Observations: Works correctly on web devices.
 
+> > T-002: Check critical zones on the map to generate alerts: UH04
+> > > Test Case CP-001.1: Critical Zone
+> > > > - As a system, I want to check a critical zone.
+> > > > - When reading the fruit data, I need to verify if one crosses the threshold.
+> > > > - Then, I need to associate the field/crop and the alert status.
+> > > > Execution result: PASSED
+
+> > > Test Case CP-001.2: Alert Generation
+> > > > - As a system, I want to generate an alert if a zone crosses the threshold.
+> > > > - When reading the data associated with the field, I check the alert status.
+> > > > - Then, I need to send an alert/push notification to the user so they can see the status of the critical zone.
+> > > > Execution result: PASSED
+> > > > Notes: Works correctly on web devices.
+
 > ### 3.3 Connection HU-CP-Errors:
 
  
