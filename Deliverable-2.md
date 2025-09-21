@@ -412,6 +412,12 @@
 > > - Pull requests with mandatory review before merge
 > > - Version tags for each release
 
+> > Finally, we recall that we had set the following goal for the sprint: Have the functional flow to view data analysis with notifications if there are alerts. 
+
+> > To demonstrate the work done, we've provided some examples of the progress, and in the Backlog, you'll be able to see the HUs that were completely closed and those that are still in progress. 
+> > > <img width="624" height="532" alt="image" src="https://github.com/user-attachments/assets/86da5e0e-e86b-4263-b99a-ef3f07078847" />
+> > > <img width="722" height="519" alt="image" src="https://github.com/user-attachments/assets/cd3d468f-9fb2-4a29-88fd-54181a2eb78c" />
+
 ### 3. Functional Test Case Design
 > ### 3.1 Test cases:
 > ### 3.2 Test execution and errors:
