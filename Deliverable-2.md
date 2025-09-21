@@ -440,70 +440,70 @@
 > > > > - Since I am a farmer, I want to see my farm segmented.
 > > > > - When I log in to the app, I want to see the map section.
 > > > > - Then the system should allow me to select my farm and show it segmented by its areas.
-> > > > Execution Result: PASSED
-> > > > Observations: Works correctly on web devices.
+> > > > > - Execution Result: PASSED
+> > > > > - Observations: Works correctly on web devices.
 
 > > > Test Case CP-001.2: Real Map Display
 > > > > - As a farmer, I want to see my actual farm segmented.
 > > > > - When I log in to the app, I want to see the map section.
 > > > > - Therefore, the system should allow me to select my farm on an actual map and display it segmented by area.
-> > > > Execution Result: PASSED
-> > > > Observations: Works correctly on web devices.
+> > > > > - Execution Result: PASSED
+> > > > > - Observations: Works correctly on web devices.
 
 > > > Test Case CP-001.3: Cocoa Real Map Display
 > > > > - As a farmer, I want to see my actual farm segmented with cocoa trees in each area.
 > > > > - When I log in to the app, I want to see the map section.
 > > > > - Therefore, the system should allow me to select my farm on a real map, display it segmented by area, and show me the cocoa trees in the area.
-> > > > Execution result: PASSED
-> > > > Observations: Works correctly on web devices.
+> > > > > - Execution result: PASSED
+> > > > > - Observations: Works correctly on web devices.
 
 > > *T-002: Check critical zones on the map to generate alerts: UH04*
 > > > Test Case CP-002.1: Critical Zone
 > > > > - As a system, I want to check a critical zone.
 > > > > - When reading the fruit data, I need to verify if one crosses the threshold.
 > > > > - Then, I need to associate the field/crop and the alert status.
-> > > > Execution result: PASSED
+> > > > > - Execution result: PASSED
 
 > > > Test Case CP-002.2: Alert Generation
 > > > > - As a system, I want to generate an alert if a zone crosses the threshold.
 > > > > - When reading the data associated with the field, I check the alert status.
 > > > > - Then, I need to send an alert to see the status of the critical zone.
-> > > > Execution result: PASSED
-> > > > Notes: Works correctly on web devices.
+> > > > > - Execution result: PASSED
+> > > > > -  Notes: Works correctly on web devices.
 
 > > *T-003: Send push notification if there is an alert: UH05*
 > > > Test Case CP-003.1: Receive alert
 > > > > - As a system, I want to receive an alert from a critical area.
 > > > > - Upon receiving the alert, check if the threshold was exceeded.
 > > > > - Then, I need to associate the field/crop with the alert status so I can send it.
-> > > > Execution result: PASSED
+> > > > > - Execution result: PASSED
 
 > > > Test Case CP-003.2: Send notification
 > > > > - As a system, I want to send a notification if a zone exceeds the threshold.
 > > > > - Upon receiving the alert status, I generate the notification.
 > > > > - Then, I send the push notification to the user so they can see the status of the critical area. 
-> > > > Execution result: PASSED
-> > > > Notes: Works correctly on web devices.
+> > > > > - Execution result: PASSED
+> > > > > - Notes: Works correctly on web devices.
 
 > > *T-004: GeoJSON Reading: UH06*
 > > > Test Case CP-004.1: Read File
 > > > > - As a system, I want to process GeoJSON files
 > > > > - Upon receiving the file, I must process the data
 > > > > - Then, I must associate the described map type and process the coordinates
-> > > > Execution Result: PASSED
+> > > > > - Execution Result: PASSED
 
 > > > Test Case CP-004.2: Generate Points
 > > > > - As a system, I want to generate points on the map
 > > > > - Upon receiving the processed data and coordinates
 > > > > - Then, I place the points on the map
-> > > > Execution Result: PASSED
+> > > > > - Execution Result: PASSED
 
 > > > Test Case CP-004.3: Generate Map
 > > > > - As a system, I want to generate a map with the points
 > > > > - Upon receiving the points, I associate them with the corresponding map type
 > > > > - Then, I generate the map with the points and display it to the user.
-> > > > Execution result: PASSED
-> > > > Notes: Works correctly on web devices.
+> > > > > - Execution result: PASSED
+> > > > > - Notes: Works correctly on web devices.
 
 > ### 3.3 Connection HU-CP-Errors:
 > > Traceability Matrix:
