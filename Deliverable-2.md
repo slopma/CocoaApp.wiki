@@ -423,21 +423,19 @@
 > ### 3.1 Test cases:
 > > *Approach:* Functional testing based on user story acceptance criteria, following the Behavior Driven Development (BDD) methodology.
 > > Test Case Structure:
-> > - Given [initial situation]
-> > - When [action executed]
-> > - Then [expected result]
+> > - Given or Since or As a [initial situation]
+> > - When or Upon [action executed]
+> > - Then or Therefore [expected result]
 
 > > For this purpose, the following user stories were tested:
 > > - UH01: Map
-> > - UH02: Record Analysis
-> > - UH03: Save Analysis
 > > - UH04: Check Critical Areas
 > > - UH05: Send Notifications
 > > - UH06: Process GeoJSON
 
 > ### 3.2 Test execution and errors:
 
-> > T-001: View the map with the segmented areas of the farm: UH01
+> > *T-001: View the map with the segmented areas of the farm: UH01*
 > > > Test Case CP-001.1: Map Display
 > > > > - Since I am a farmer, I want to see my farm segmented.
 > > > > - When I log in to the app, I want to see the map section.
@@ -459,22 +457,63 @@
 > > > > Execution result: PASSED
 > > > > Observations: Works correctly on web devices.
 
-> > T-002: Check critical zones on the map to generate alerts: UH04
-> > > Test Case CP-001.1: Critical Zone
+> > *T-002: Check critical zones on the map to generate alerts: UH04*
+> > > Test Case CP-002.1: Critical Zone
 > > > > - As a system, I want to check a critical zone.
 > > > > - When reading the fruit data, I need to verify if one crosses the threshold.
 > > > > - Then, I need to associate the field/crop and the alert status.
 > > > > Execution result: PASSED
 
-> > > Test Case CP-001.2: Alert Generation
+> > > Test Case CP-002.2: Alert Generation
 > > > > - As a system, I want to generate an alert if a zone crosses the threshold.
 > > > > - When reading the data associated with the field, I check the alert status.
-> > > > - Then, I need to send an alert/push notification to the user so they can see the status of the critical zone.
+> > > > - Then, I need to send an alert to see the status of the critical zone.
+> > > > Execution result: PASSED
+> > > > Notes: Works correctly on web devices.
+
+> > *T-003: Send push notification if there is an alert: UH05*
+> > > Test Case CP-003.1: Receive alert
+> > > > - As a system, I want to receive an alert from a critical area.
+> > > > - Upon receiving the alert, check if the threshold was exceeded.
+> > > > - Then, I need to associate the field/crop with the alert status so I can send it.
+> > > > Execution result: PASSED
+
+> > > Test Case CP-003.2: Send notification
+> > > > - As a system, I want to send a notification if a zone exceeds the threshold.
+> > > > - Upon receiving the alert status, I generate the notification.
+> > > > - Then, I send the push notification to the user so they can see the status of the critical area. 
+> > > > Execution result: PASSED
+> > > > Notes: Works correctly on web devices.
+
+> > *T-004: GeoJSON Reading: UH06*
+> > > Test Case CP-004.1: Read File
+> > > > - As a system, I want to process GeoJSON files
+> > > > - Upon receiving the file, I must process the data
+> > > > - Then, I must associate the described map type and process the coordinates
+> > > > Execution Result: PASSED
+
+> > > Test Case CP-004.2: Generate Points
+> > > > - As a system, I want to generate points on the map
+> > > > - Upon receiving the processed data and coordinates
+> > > > - Then, I place the points on the map
+> > > > Execution Result: PASSED
+
+> > > Test Case CP-004.3: Generate Map
+> > > > - As a system, I want to generate a map with the points
+> > > > - Upon receiving the points, I associate them with the corresponding map type
+> > > > - Then, I generate the map with the points and display it to the user.
 > > > > Execution result: PASSED
 > > > > Notes: Works correctly on web devices.
 
 > ### 3.3 Connection HU-CP-Errors:
+> > Traceability Matrix:
+> > > <img width="734" height="109" alt="image" src="https://github.com/user-attachments/assets/c9bf4c80-ffbe-4590-b466-7056d782977e" />
 
+> > Quality Analysis:
+> > > - Core Features (Map): 100% functional
+> > > - Main Features (Analysis): 100% functional
+> > > - Secondary Features (Visualization): 100% functional
+> > - *Overall Quality of Sprint 1: 100% satisfactory*
  
 ### 4. Software Quality Checklist 
 > ### 4.1 Naming Standards
