@@ -417,10 +417,48 @@
 > > To demonstrate the work done, we've provided some examples of the progress, and in the Backlog, you'll be able to see the HUs that were completely closed and those that are still in progress. 
 > > > <img width="624" height="532" alt="image" src="https://github.com/user-attachments/assets/86da5e0e-e86b-4263-b99a-ef3f07078847" />
 > > > <img width="722" height="519" alt="image" src="https://github.com/user-attachments/assets/cd3d468f-9fb2-4a29-88fd-54181a2eb78c" />
+> > > <img width="1067" height="485" alt="image" src="https://github.com/user-attachments/assets/0f682655-a550-4780-a1ff-6c2b0c5bf70b" />
 
 ### 3. Functional Test Case Design
 > ### 3.1 Test cases:
+> > *Approach:* Functional testing based on user story acceptance criteria, following the Behavior Driven Development (BDD) methodology.
+> > Test Case Structure:
+> > - Given [initial situation]
+> > - When [action executed]
+> > - Then [expected result]
+
+> > For this purpose, the following user stories were tested:
+> > - UH01: Map
+> > - UH02: Record Analysis
+> > - UH03: Save Analysis
+> > - UH04: Check Critical Areas
+> > - UH05: Send Notifications
+> > - UH06: Process GeoJSON
+
 > ### 3.2 Test execution and errors:
+
+> > T-001: View the map with the segmented areas of the farm: UH01
+> > > Test Case CP-001.1: Map Display
+> > > > - Since I am a farmer, I want to see my farm segmented.
+> > > > - When I log in to the app, I want to see the map section.
+> > > > - Then the system should allow me to select my farm and show it segmented by its areas.
+> > > > Execution Result: PASSED
+> > > > Observations: Works correctly on web devices.
+
+> > > Test Case CP-001.2: Real Map Display
+> > > > - As a farmer, I want to see my actual farm segmented.
+> > > > - When I log in to the app, I want to see the map section.
+> > > > - Therefore, the system should allow me to select my farm on an actual map and display it segmented by area.
+> > > > Execution Result: PASSED
+> > > > Observations: Works correctly on web devices.
+
+> > > Test Case CP-001.3: Cocoa Real Map Display
+> > > > - As a farmer, I want to see my actual farm segmented with cocoa trees in each area.
+> > > > - When I log in to the app, I want to see the map section.
+> > > > - Therefore, the system should allow me to select my farm on a real map, display it segmented by area, and show me the cocoa trees in the area.
+> > > > Execution result: PASSED
+> > > > Observations: Works correctly on web devices.
+
 > ### 3.3 Connection HU-CP-Errors:
 
  
