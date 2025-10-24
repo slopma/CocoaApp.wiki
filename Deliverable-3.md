@@ -303,7 +303,7 @@
 > > > - **TOTAL PRE-OPERATION BUDGET:** $80,000,000 COP (~$19,700 USD)
 
 > > - Breakdown by Items:
-> > > - GRAFICA
+> > > - <img width="755" height="548" alt="image" src="https://github.com/user-attachments/assets/aeada3df-c8ac-4d48-bc56-331c11fbe451" />
 
 > > - Pre-operational Summary:
 > > > - Period: 6 months of development and validation
@@ -317,7 +317,8 @@
 > > - **Monthly Fixed Costs**
 > > > Costs that remain independent of the number of clients or users.
 > > > _Annual Fixed Costs:_ $244,800,000 COP (~$60,300 USD)
-> > > - GRAFICA
+> > > - <img width="851" height="515" alt="image" src="https://github.com/user-attachments/assets/52209824-ef8d-4430-92b8-7c558ffe5ed2" />
+
 
 > > - **Variable Costs**
 > > > Costs directly associated with each customer or unit sold.
@@ -327,13 +328,15 @@
 > > > - 20% of Professional Plan users with a new sensor: $14,700/user/month
 > > > - Weighted average: $8,300 COP/user/month (~$2.05 USD)
 > > > > - _Note:_ The sensor cost only applies to ~40% of users (Professional Plan with sensor). Basic Plan users and users who already have a sensor do not incur this cost.
-> > > > - GRAFICA 
+> > > > - <img width="1236" height="331" alt="image" src="https://github.com/user-attachments/assets/9dc3b9a5-3a66-480a-be59-a8a89ef286a0" />
+
 
 > ### 2.3 First year of operation
 > > Month-by-month projection of CocoApp's first year of operation, considering gradual growth in users, revenue, and expenses.
 
 > > - **Product/Service Types and Prices**
-> > > - GRAFICA 
+> > > - <img width="1084" height="189" alt="image" src="https://github.com/user-attachments/assets/065f5366-7c0e-4fa3-986f-becd2ba208c5" />
+
 > > > Additional Services (Non-recurring):
 > > > - Capacitive Sensor Sales: $180,000 COP one-time
 > > > - Private Farm Training: $200,000 COP
@@ -346,7 +349,8 @@
 > > > > - Early adopters (25% discount) first 200 users
 > > > > - Churn rate: 5% monthly average
 > > > > - Trial-to-payment conversion rate: 15%
-> > > > > - GRAFICA 
+> > > > > - <img width="1179" height="242" alt="image" src="https://github.com/user-attachments/assets/ed749327-bafb-4d1b-89e7-448df739913d" />
+
 
 > > > - Column Explanation:
 > > > > - New Customers: Users who subscribe for the first time that month
@@ -359,7 +363,6 @@
 
 > > > - Key Observations:
 > > > > - Point of Break-even point: Achieved in Month 5 (May 2026)
-> > > > - Net Income Year 1: $18,977,000 COP (~$4,670 USD) - 5.4% margin
 > > > > - End Customers: 119 (original target: 110 - exceeded)
 > > > > - Final MRR: $38,080,000 COP/month (~$9,385 USD)
 > > > > - Projected ARR Year 2: $456,960,000 COP (~$112,500 USD)
@@ -380,7 +383,8 @@
 > > > _Note:_ The projection shows break-even in month 5 with 83 customers (not 60) because it includes non-recurring revenue (sensors, services) that accelerate the break-even point.
 
 > > - **Accumulated Cash Flow**
-> > > - GRAFICA 
+> > > - <img width="768" height="331" alt="image" src="https://github.com/user-attachments/assets/2e62c4bf-6ffd-4c88-ad11-dc07ec00d934" />
+
 > > > - Interpretation:
 > > > > - Maximum accumulated loss: -$114,609,000 in Month 4
 > > > > - Starting in Month 5: Each month reduces the accumulated loss
@@ -395,16 +399,20 @@
 
 > > - **Projected Balance Sheet (Year 1)**
 > > > - Assets: 
-> > > > - GRAFICA
+> > > > - <img width="486" height="384" alt="image" src="https://github.com/user-attachments/assets/0f1046f6-efc8-4a79-8932-868b39087c7c" />
+
 > > > - Liabilities:
-> > > > - GRAFICA
+> > > > - <img width="493" height="214" alt="image" src="https://github.com/user-attachments/assets/2e91e740-b5d2-49f7-86ad-fb5d451ddc93" />
+
 > > > - Equity:
-> > > > - GRAFICA
+> > > > - <img width="549" height="144" alt="image" src="https://github.com/user-attachments/assets/d8f3be6b-d20f-4c11-b7cc-162384641c6e" />
 
 > > > - ACCOUNTING QUANTITY: Assets = Liabilities + Equity --> $107,500,000 = $58,200,000 + $49,300,000
 
 > > - **Income Statement (P&L) - Year 1**
-> > > - GRAFICA
+> > > - <img width="591" height="507" alt="image" src="https://github.com/user-attachments/assets/dc0d5ad1-3530-4998-bc1c-d4937442ac7e" />
+
+
 > > > > - _Note:_ Net income adjusted for taxes is lower than that shown in operating cash flow which was $18,977,000 (EBITDA before taxes).
 
 > > - **Key Financial Indicators (KPIs)**
@@ -440,21 +448,21 @@
 > > > > - Debt Coverage: Not applicable (long-term debt with no payments in year 1)
 
 > > - **3-Year Projection (Summary)**
+> > > - <img width="512" height="168" alt="image" src="https://github.com/user-attachments/assets/f276c663-f452-4673-bec2-b9ec2110f7a2" />
+
 > > > Financial Conclusion: 
 > > > - CocoApp presents a viable business model with:
 > > > > - Break-even point reached in month 5
 > > > > - Healthy gross margin (75.7%)
 > > > > - Excellent LTV:CAC ratio (10.1:1)
 > > > > - Positive net income from year 1
-> > > > - 
-> > > > - 
-
-
-
+> > > > - 220% growth projected for year 2
+> > > > - Working capital required to cover accumulated losses in year 1
+> > > > - Total investment recovery projected for months 18-20
 
 
 ### 3. Usability Testing Protocol
-### 4. Pruebas Automáticas de Software
+### 4. Automatic Software Testing
 
 ### 5. Evidence of Ceremonies 
 
