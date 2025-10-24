@@ -307,8 +307,8 @@
 
 > ### 5.2 Evidence
 > > We attach some images as evidence of the work carried out: 
-> > > - <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/a9f49bb5-d425-4f25-81f3-8e7ff7349024" />
-> > > - <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/d64e4b1d-e8a7-4af6-9d48-41a92553bef8" />
+> > > - <img width="935" height="597" alt="image" src="https://github.com/user-attachments/assets/6e6785b7-60c4-41de-81ab-092661265ee1" />
+> > > - <img width="1302" height="705" alt="image" src="https://github.com/user-attachments/assets/b7fbee85-8856-4ede-835e-d90f80b784f8" />
 > > > - <img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/90bcccd8-91c8-4999-a753-8b8a04d18ac8" />
 
 > ### 5.3 Updated Backlog
