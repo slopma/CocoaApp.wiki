@@ -392,10 +392,10 @@
 > > > > - Total projected investment recovery: Months 18-20 (Year 2)
 
 > > - **Break-Even Chart**
-> > > - GRAFICA 
+> > > -  <img width="535" height="326" alt="image" src="https://github.com/user-attachments/assets/82e2aea0-e281-4160-b95e-2d8228d4c9b8" />
 
 > > - **Accumulated Revenue vs. Expenses Chart:**
-> > > - GRAFICA 
+> > > - <img width="727" height="444" alt="image" src="https://github.com/user-attachments/assets/eb58a60d-a9ff-4d14-a796-78b43fd58d3d" />
 
 > > - **Projected Balance Sheet (Year 1)**
 > > > - Assets: 
