@@ -296,9 +296,161 @@
 
 ### 2. Finance
 > ### 2.1 Pre-operation budget
+> > The pre-operation budget includes all costs necessary to develop the product, technically validate it, and prepare it for commercial launch. This period covers 6 months (Development Sprint 0, Sprint 1, Sprint 2 + launch preparation).
+> > - Funding Sources:
+> > > - Equity (Entrepreneurial Team): $30,000,000 COP (~$7,400 USD) - 37.5%
+> > > - Angel Investor/Family: $50,000,000 COP (~$12,300 USD) - 62.5%
+> > > - **TOTAL PRE-OPERATION BUDGET:** $80,000,000 COP (~$19,700 USD)
+
+> > - Breakdown by Items:
+> > > - GRAFICA
+
+> > - Pre-operational Summary:
+> > > - Period: 6 months of development and validation
+> > > - Total Investment: $80,000,000 COP (~$19,700 USD)
+> > > - Primary Use: Personnel (37.5%), Materials/Sensors (18.75%), Equipment (15%)
+> > > - Upon Completion: Functional product validated, 30 sensors ready, 50 pilot users
+
 > ### 2.2 Operation budget
+> > Once the pre-operational phase is complete, CocoApp begins commercial operations. The monthly fixed and variable costs for maintaining operations are detailed below.
+
+> > - **Monthly Fixed Costs**
+> > > Costs that remain independent of the number of clients or users.
+> > > _Annual Fixed Costs:_ $244,800,000 COP (~$60,300 USD)
+> > > - GRAFICA
+
+> > - **Variable Costs**
+> > > Costs directly associated with each customer or unit sold.
+> > > Realistic Variable Cost:
+> > > - 50% of Basic Plan users: $6,700/user/month
+> > > - 30% of Professional Plan users without a sensor: $6,700/user/month
+> > > - 20% of Professional Plan users with a new sensor: $14,700/user/month
+> > > - Weighted average: $8,300 COP/user/month (~$2.05 USD)
+> > > > - _Note:_ The sensor cost only applies to ~40% of users (Professional Plan with sensor). Basic Plan users and users who already have a sensor do not incur this cost.
+> > > > - GRAFICA 
+
 > ### 2.3 First year of operation
+> > Month-by-month projection of CocoApp's first year of operation, considering gradual growth in users, revenue, and expenses.
+
+> > - **Product/Service Types and Prices**
+> > > - GRAFICA 
+> > > Additional Services (Non-recurring):
+> > > - Capacitive Sensor Sales: $180,000 COP one-time
+> > > - Private Farm Training: $200,000 COP
+> > > - Agronomic Consulting (3 sessions): $300,000 COP
+
+> > - **Monthly Projection Year 1**
+> > > - Assumptions:
+> > > > - Official Launch: Month 1
+> > > > - Growth: Accelerated months 1-6, stabilized months 7-12
+> > > > - Early adopters (25% discount) first 200 users
+> > > > - Churn rate: 5% monthly average
+> > > > - Trial-to-payment conversion rate: 15%
+> > > > > - GRAFICA 
+
+> > > - Column Explanation:
+> > > > - New Customers: Users who subscribe for the first time that month
+> > > > - Churn: Users who cancel their subscription
+> > > > - Accumulated Customers: Active base at the end of the month
+> > > > - Subscription Revenue: Average price × accumulated customers
+> > > > - Sensor Sales: ~20% of new Professional Plan customers purchase a sensor
+> > > > - Services: Private training and occasional consulting
+> > > > - Variable Expenses: $8,300/customer × accumulated customers
+
+> > > - Key Observations:
+> > > > - Point of Break-even point: Achieved in Month 5 (May 2026)
+> > > > - Net Income Year 1: $18,977,000 COP (~$4,670 USD) - 5.4% margin
+> > > > - End Customers: 119 (original target: 110 - exceeded)
+> > > > - Final MRR: $38,080,000 COP/month (~$9,385 USD)
+> > > > - Projected ARR Year 2: $456,960,000 COP (~$112,500 USD)
+
 > ### 2.4 Balance and break-even point
+> > - **Break-Even Point Analysis**
+> > > Definition: The point at which accumulated revenue equals accumulated expenses, achieving a zero balance (neither profit nor loss).
+> > > Result: CocoApp reaches the operating break-even point in Month 5 with 83 active customers.
+> > > Break-Even Point Calculation:
+> > > - Formula: Break-Even Point = Fixed Costs / (Average Price - Average Variable Cost)
+> > > - Data:
+> > > > - Monthly Fixed Costs: $20,400,000 COP
+> > > > - Average Price per Customer/Month: $42,500 COP
+> > > > - Average Variable Cost per Customer/Month: $8,300 COP
+> > > > - Contribution Margin per Customer: $34,200 COP
+
+> > > - Customers needed to break even = $20,400,000 / $34,200 = 596.5 ≈ 60 customers
+> > > _Note:_ The projection shows break-even in month 5 with 83 customers (not 60) because it includes non-recurring revenue (sensors, services) that accelerate the break-even point.
+
+> > - **Accumulated Cash Flow**
+> > > - GRAFICA 
+> > > - Interpretation:
+> > > > - Maximum accumulated loss: -$114,609,000 in Month 4
+> > > > - Starting in Month 5: Each month reduces the accumulated loss
+> > > > - At the end of Year 1: Accumulated loss -$61,023,000 COP
+> > > > - Total projected investment recovery: Months 18-20 (Year 2)
+
+> > - **Break-Even Chart**
+> > > - GRAFICA 
+
+> > - **Accumulated Revenue vs. Expenses Chart:**
+> > > - GRAFICA 
+
+> > - **Projected Balance Sheet (Year 1)**
+> > > - Assets: 
+> > > > - GRAFICA
+> > > - Liabilities:
+> > > > - GRAFICA
+> > > - Equity:
+> > > > - GRAFICA
+
+> > > - ACCOUNTING QUANTITY: Assets = Liabilities + Equity --> $107,500,000 = $58,200,000 + $49,300,000
+
+> > - **Income Statement (P&L) - Year 1**
+> > > - GRAFICA
+> > > > - _Note:_ Net income adjusted for taxes is lower than that shown in operating cash flow which was $18,977,000 (EBITDA before taxes).
+
+> > - **Key Financial Indicators (KPIs)**
+> > > - Profitability Metrics:
+> > > > - Gross Margin: 75.7% (excellent for SaaS)
+> > > > - EBITDA Margin: 5.4% (low for year 1, expected for a startup)
+> > > > - Net Margin: 2.2% (positive in year 1 = good indicator)
+> > > > - ROI (Return on Investment): -61% year 1 (projected recovery year 2)
+> > > > - ROE (Return on Equity): 15.4% (on equity of $49.3M)
+
+> > > - SaaS Metrics:
+> > > > - Final MRR (Monthly Recurring Revenue): $38,080,000 COP (~$9,385 USD)
+> > > > - Projected ARR (Annual Recurring Revenue): $456,960,000 COP (~$112,500 USD)
+> > > > - ARPU (Average Revenue) Per User: $320,000 COP/year (~$79 USD/year)
+> > > > - CAC (Customer Acquisition Cost): $68 USD average
+> > > > - LTV (Lifetime Value): $690 USD average (2.3 years retention)
+> > > > - LTV:CAC Ratio: 10.1:1 (excellent - goal >3:1)
+> > > > - Average Churn Rate: 3% monthly (acceptable for B2C SaaS)
+> > > > - CAC Payback Period: 10.4 months (time to recover customer investment)
+
+> > > - Growth Metrics:
+> > > > - Customer Growth Year 1: 0 → 119 customers
+> > > > - Trial Conversion Rate → Payment: 15.5%
+> > > > - NRR (Net Revenue Retention): 97% (good indicator of satisfaction)
+
+> > > - Liquidity Metrics:
+> > > > - Current Ratio: 5.5 (current assets / current liabilities)
+> > > > - Acid Test: 5.1 (very healthy)
+> > > > - Working Capital: $37,300,000 COP positive
+
+> > > - Debt Metrics:
+> > > > - Debt Level: 54% (liabilities/assets)
+> > > > - Debt Coverage: Not applicable (long-term debt with no payments in year 1)
+
+> > - **3-Year Projection (Summary)**
+> > > Financial Conclusion: 
+> > > - CocoApp presents a viable business model with:
+> > > > - Break-even point reached in month 5
+> > > > - 
+> > > > - 
+> > > > - 
+
+
+
+
+
 
 ### 3. Usability Testing Protocol
 ### 4. Pruebas Automáticas de Software
