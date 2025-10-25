@@ -952,4 +952,5 @@
 
 > ### 5.3 Updated Backlog
 > > We attach the updated backlog (so far):  
-> > - 
+> > - <img width="732" height="467" alt="image" src="https://github.com/user-attachments/assets/6b3c6481-d97a-462f-afd9-41df0f606bfc" />
+
