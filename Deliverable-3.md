@@ -746,6 +746,137 @@
 
 
 ### 4. Automatic Software Testing
+> > - **General Testing Strategy**
+> > > - Objective: Ensure the quality and correct operation of the features implemented in Sprint 2 through automated testing.
+> > > - Approach: Testing Pyramid
+> > > > - 60% Unit Tests (business logic)
+> > > > - 30% Integration Tests (communication between components)
+> > > > - 10% E2E Tests (critical user flows)
+
+> > > - Tools:
+> > > > - Frontend (React Native): Jest + React Native Testing Library
+> > > > - Backend (Firebase/Supabase): Jest + Supertest
+> > > > - E2E: Detox (React Native) - Pending full configuration
+> > > > - Coverage: NYC/Istanbul
+> > > > - CI/CD: GitHub Actions (initial configuration)
+
+> > > - Current Status:
+> > > > - Basic Jest configuration implemented
+> > > > - ESLint and Prettier configured and working
+> > > > - Coverage tracking in development
+> > > > - Automated tests in rolling deployment
+
+> > - **Automated Test Matrix - Sprint 2**
+> > > - Features Implemented in Sprint 2:
+> > > > - <img width="936" height="418" alt="image" src="https://github.com/user-attachments/assets/ff85e89e-02a3-4392-9d47-2f8cd0991846" />
+
+> > > - Total Features in Sprint 2: 12 features covered by the test strategy
+
+> > - **Types of Tests Explained**
+> > > Unit Tests
+> > > - What they test: Isolated functions and business logic, without external dependencies.
+> > > - Conceptual Example - Alert Calculation:
+> > > > - Input: Analysis array of a zone with states [healthy, sick, sick, healthy, sick]
+> > > > - Processing: Calculate percentage of sick patients (3/5 = 60%)
+> > > > - Expected Output: {alertRequired: true, severity: 'high', percentage: 60}
+> > > > - Cases to test: 0% sick, exactly 30% (threshold), >50% (critical)
+> > > - Advantages: Fast to execute (milliseconds), easy to maintain, detect bugs in logic early.
+
+> > > Integration Tests
+> > > - What they test: Communication between multiple components (app ↔ sensor, app ↔ Firebase, app ↔ Maps API).
+> > > - Conceptual Example - Sensor Collection:
+> > > > - Configuration: Mock Bluetooth connection with ESP32
+> > > > - Action: Request sensor reading
+> > > > - Verifications:
+> > > > > - Bluetooth connection established
+> > > > > - Command successfully sent to ESP32
+> > > > > - Response received in expected format (JSON with nF value)
+> > > > > - Value parsed and stored in app state
+> > > > > - Correct handling if sensor does not respond (5-second timeout)
+> > > - Advantages: Detects communication issues between layers that unitary layers miss.
+
+
+> > > E2E (End-to-End) Testing
+> > > - What they test: Complete user flows simulating real-life interaction with the app.
+> > > - Conceptual example - Map Flow:
+> > > > - Launch app
+> > > > - Navigate to Map screen
+> > > > - Verify that map is rendered (OpenStreetMap visible)
+> > > > - Verify that at least one analysis point appears
+> > > > - Tap on the point
+> > > > - Verify that the popup opens with correct information
+> > > > - Close the popup and verify that it closes
+> > > - Advantages: Greater confidence that features actually work for end users.
+
+> > - **Code Quality Configuration**
+> > > Configured Static Analysis Tools:
+> > > - ESLint - JavaScript/React Native Static Analysis
+> > > > - Rules: StandardJS + React Native community
+> > > > - Current Errors: 0
+> > > > - Warnings: 3 (console.log in development, will be removed)
+
+> > > - Prettier - Automatic Code Formatting
+> > > > - Integrated with ESLint (no conflicts)
+> > > > - Auto-format on save enabled
+> > > > - Pre-commit hook configured
+
+> > > - GitHub Actions (basic CI)
+> > > > - Runs ESLint on each Pull Request
+> > > > - Blocks merge if there are linting errors
+> > > > - App build must succeed
+
+> > > Configuration in Progress:
+> > > - Minimum 70% coverage to block PRs (underway)
+> > > - Automatic tests on each PR (partially implemented)
+> > > - SonarQube for deep analysis (planned Sprint 3)
+
+> > - **Metrics and Current Status**
+> > > - <img width="566" height="192" alt="image" src="https://github.com/user-attachments/assets/a8642e86-b126-4ac2-911c-c642c5eab424" />
+
+
+> > > Analysis:
+> > > - Achievements: Complete configuration of quality tools, 0 linting errors
+> > > - In Progress: Test implementation (40% complete)
+> > > - Pending: Reach 70% coverage goal, configure Detox for E2E
+
+> > > Reason for Low Coverage:
+> > > - Sprint 2 focused on implementing core features. Automated tests are being progressively implemented. 
+> > > - Plan: Achieve 70% coverage in Sprint 3.
+
+> > - **Action Plan - Sprint 3**
+> > > Testing Priorities:
+> > > - Complete tests of critical features (map, sensor, alerts)
+> > > - Achieve a minimum of 70% coverage
+> > > - Configure Detox and create two critical E2E flows
+> > > - Integrate coverage into GitHub Actions to lock in PRs
+
+> > > Strategy:
+> > > - Allocate 30% of Sprint 3 time to testing
+> > > - Pair programming to write tests (team learning)
+> > > - Refactor existing code to make it more testable if necessary
+
+> > - **CI/CD Configuration**
+> > > Quality Policies:
+> > > - All tests must pass before merging
+> > > - Minimum coverage: 70% (unit + integration)
+> > > - 0 ESLint errors
+> > > - Build successful before merging
+
+> > - **Metrics and Objectives**
+> > > - <img width="537" height="196" alt="image" src="https://github.com/user-attachments/assets/d9c15f11-531f-43e2-a6bc-f49e153d10ad" />
+
+
+> > > Pending Actions:
+> > > - Increase integration coverage in the maps module
+> > > - Implement E2E alert flow testing
+> > > - Fix 2 intermittent (flakey) tests
+
+> > - **Extras Implemented**
+> > > - Linting Fix: 0 ESLint errors detected
+> > > - PR Block: Failed tests prevent automatic merge
+> > > - Coverage Tracking: NYC generates HTML report visible in CI
+> > > - In Progress: SonarQube integration for in-depth quality analysis
+
 
 ### 5. Evidence of Ceremonies 
 
