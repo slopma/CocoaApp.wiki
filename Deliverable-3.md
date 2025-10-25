@@ -509,7 +509,7 @@
 > > > > > - No critical errors (clear validations)
 > > > > > - User understands why email and password are needed
 
-> > > - **Task 2: Initial Profile and Crop Setup*
+> > > - **Task 2: Initial Profile and Crop Setup**
 > > > > - Description for Participant:"Now that you have your account, the application needs to know basic information about your farm and your cacao crop to better help you. Set up your profile with your crop data."
 > > > > - Actual User Objective: Record information about your farm and cacao plots so that subsequent analyses are properly organized.
 
@@ -636,6 +636,114 @@
 > > > - Is there anything you would remove because it doesn't add value?
 > > > - Does the visual design convey professionalism and trust?
 > > > - Would you be willing to pay for this tool? How much do you consider fair?
+
+> > - **Measurable Evaluation Criteria**
+> > > Quantitative Metrics:
+> > > - <img width="798" height="326" alt="image" src="https://github.com/user-attachments/assets/c35bd113-77db-4070-a466-e01b348a9a17" />
+
+> > > Qualitative Metrics:
+> > > - System Usability Scale (SUS):
+> > > > - Administer a 10-question SUS questionnaire at the end of the session.
+> > > > - Goal: Score ≥ 70/100 (considered "good").
+> > > > - Benchmark: Compare with similar agricultural apps.
+
+> > > - Overall Satisfaction:
+> > > > - Scale of 1-5 after each task.
+> > > > - Average Goal: ≥ 4.0/5.0
+> > > > - Specific Questions:
+> > > > > - "How easy was it to complete this task?"
+> > > > > - "How clear was the information presented?"
+> > > > > - "How useful do you find this feature?"
+
+> > > - Net Promoter Score (NPS):
+> > > > - Question at the end: "On a scale of 0 to 10, how likely are you to recommend CocoApp to another cocoa farmer?"
+> > > > - Objective: NPS ≥ 50 (excellent for a new product)
+> > > > - Rating: 0-6 Detractors, 7-8 Passives, 9-10 Promoters
+
+> > > - Mistakes and Sticking Points:
+> > > > - Document any:
+> > > > > - Facial expressions of confusion
+> > > > > - Verbalization of frustration
+> > > > > - Tapping in the wrong places
+> > > > > - Task abandonment
+> > > > > - Requesting help from the moderator
+> > > > - Goal: ≤ 3 critical sticking points per session
+
+> > - **Session Conduct Protocol**
+> > > Before the Session (Preparation):
+> > > - Materials:
+> > > > - 2 Android/iOS devices with CocoApp installed and preloaded test data
+> > > > - Informed consent form (participant's signature)
+> > > > - Printed task script
+> > > > - Audio recorder + screen recording software
+> > > > - Stopwatch
+> > > > - Observation sheets with metrics
+> > > > - Participant incentive (e.g., $50,000 COP or CocoApp merchandise)
+
+> > > - Device Configuration:
+> > > > - Pre-created test account (user: prueba@cocoapp.co)
+> > > > - 5-10 pre-loaded mock scans for history and map tasks
+> > > > - Stable Wi-Fi or mobile data connectivity
+> > > > - Full battery
+> > > > - High brightness for field visibility
+
+> > > During the Session (45 minutes):
+> > > - 1. Welcome and Context (5 minutes):
+> > > > - Thank you for participating
+> > > > - Explain the objective: "We are testing the app, not you"
+> > > > - Request consent to record
+> > > > - Explain the Think Aloud technique: "Say out loud what you think while using the app."
+
+> > > - 2. Pre-Test Questions (5 min):
+> > > > - Name, age, farm location
+> > > > - How many hectares of cocoa do you have?
+> > > > - What apps do you use daily?
+> > > > - Have you used any agricultural apps before?
+> > > > - What is your biggest current problem with your cocoa farm?
+
+> > > - 3. Task Execution (30 min):
+> > > > - Present each task in a neutral manner
+> > > > - Do not guide, just observe and take notes
+> > > > - If the user gets stuck for more than 2 minutes, give a minimum hint
+> > > > - Time each task
+> > > > - Ask follow-up questions after each task
+
+> > > - 4. Final Questionnaires (5 min):
+> > > > - System Usability Scale (SUS)
+> > > > - NPS
+> > > > - Open-ended questions: What did you like most? What would you improve?
+
+> > > - 5. Closing:
+> > > > - Thank and provide an incentive
+> > > > - Ask if they have any questions about CocoApp
+> > > > - Invite them to continue using the app (if applicable)
+
+> > - **Results Analysis Plan**
+> > > - Quantitative Analysis:
+> > > > - Calculate success rates per task
+> > > > - Average completion times
+> > > > - Identify tasks with the highest number of errors
+> > > > - Calculate overall SUS score
+> > > > - Calculate NPS
+
+> > > - Qualitative Analysis:
+> > > > - Transcribe key comments from each session
+> > > > - Group feedback by category (UI, content, flow, terminology)
+> > > > - Create a heat map of friction points on each screen
+> > > > - Identify common patterns among participants
+
+> > > - Prioritization of Findings:
+> > > > - Critical (P0): Prevents task completion, affects >50% of users → Immediate fix
+> > > > - High (P1): Generates significant confusion, affects 30-50% of users → Fix before release
+> > > > - Medium (P2): Improves experience, affects 10-30% of users → Next sprint backlog
+> > > > - Low (P3): Nice-to-have, affects <10% of users → Future backlog
+
+> > > - Results Deliverable:
+> > > > - Report Executive summary with key findings (2 pages)
+> > > > - Detailed white paper with all metrics
+> > > > - Video clips of key moments (confusion, success, frustration)
+> > > > - Prioritized list of improvements to be implemented
+
 
 ### 4. Automatic Software Testing
 
