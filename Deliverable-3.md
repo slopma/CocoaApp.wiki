@@ -462,6 +462,181 @@
 
 
 ### 3. Usability Testing Protocol
+> > - **Introduction and Objectives**
+> > > Purpose of the Protocol: Evaluate the usability of CocoApp with real users from the target audience (small and medium-sized cocoa producers) to identify interface issues, confusing workflows, and opportunities for improvement before mass commercial launch.
+
+> > > Specific Objectives:
+> > > - Validate that farmers with limited technological experience can complete critical tasks without assistance.
+> > > - Identify friction points in the cocoa analysis registration workflow.
+> > > - Evaluate the comprehensibility of the information presented in maps and alerts.
+> > > - Measure overall satisfaction with the app's value proposition.
+> > > - Collect qualitative feedback on expected vs. actual functionalities. Implemented
+
+> > > Participant Profile:
+> > > - 8-10 cacao farmers from Antioquia
+> > > - Age: 35-60 years
+> > > - Smartphone experience: Basic to intermediate (using WhatsApp, Facebook)
+> > > - Education level: Complete primary to secondary school
+> > > - Farm size: 1-10 hectares of cacao
+> > > - No prior experience with CocoApp
+
+> > > Methodology:
+> > > - Moderated in-person testing (on farms or at a neutral location)
+> > > - Duration: 45 minutes per session
+> > > - Technique: Think Aloud (thinking aloud while using the app)
+> > > - Recording: Audio + screencast of the device (with consent)
+
+> > - **Usability Tasks**
+
+> > > - **Task 1: Registration and Login**
+> > > > - Description for Participant: "Imagine that a cocoa-loving friend recommended CocoApp to you and you want to try it out. Your goal is to create a new account and log in to the app for the first time."
+> > > > - Actual User Objective: Successfully register on the platform and access the main features.
+> > > > - Expected Steps:
+> > > > > - Open the CocoApp application
+> > > > > - Select "Register"
+> > > > > - Enter full name
+> > > > > - Enter email
+> > > > > - Create secure password
+> > > > > - Confirm password
+> > > > > - Accept terms and conditions
+> > > > > - Click "Create Account" button
+> > > > > - Verify email (if applicable)
+> > > > > - Log in with created credentials
+
+> > > > - Success Criteria:
+> > > > > - Task completed without moderator assistance
+> > > > > - Time less than 5 minutes
+> > > > > - No critical errors (clear validations)
+> > > > > - User understands why email and password are needed
+
+> > > - **Task 2: Initial Profile and Crop Setup*
+> > > > - Description for Participant:"Now that you have your account, the application needs to know basic information about your farm and your cacao crop to better help you. Set up your profile with your crop data."
+> > > > - Actual User Objective: Record information about your farm and cacao plots so that subsequent analyses are properly organized.
+
+> > > > - Expected Steps:
+> > > > > - Access the "My Profile" section or complete the onboarding wizard
+> > > > > - Enter the farm name
+> > > > > - Add the farm location (manual or GPS)
+> > > > > - Create at least one cocoa lot (name, size in hectares)
+> > > > > - Successfully save the information
+
+> > > > - Success Criteria:
+> > > > > - User completes setup in less than 4 minutes
+> > > > > - Understands the difference between "Farm" and "Lot"
+> > > > > - GPS location capture works without confusion
+> > > > > - User feels the requested information is relevant (not excessive)
+
+> > > - **Task 3: Viewing Analysis on a Map**
+> > > > - Description for Participant: "You want to see exactly where you've recorded analyses in your crop and check if there are areas with more problems than others. Find out how to view your analyses on a map."
+> > > > - Actual User Objective: Access the map view to spatially visualize the analyses performed and detect geographic patterns.
+
+> > > > - Expected Steps:
+> > > > > - Navigate to the "Map" section from the main menu
+> > > > > - Observe geographic points from previous analyses
+> > > > > - Tap on a specific point
+> > > > > - View pop-up information with analysis details
+> > > > > - Visually identify diseased vs. healthy fruit (by colors or icons)
+
+> > > > - Success Criteria:
+> > > > > - User finds the map in less than 30 seconds
+> > > > > - Understands that each point represents an analysis
+> > > > > - Pop-up displays relevant information clearly
+> > > > > - Visual differentiation between states is obvious
+> > > > > - Map is navigable (zoom, pan) without lag
+
+> > > - **Task 4: View Analysis History**
+> > > > - Description for Participant: "It's been two weeks since you started using CocoApp. You want to review all the analyses you've performed to see how your crop has evolved. Find your complete analysis history."
+> > > > - Actual User Objective: Access the analysis history to track time and make decisions about the crop.
+
+> > > > - Expected Steps:
+> > > > > - Navigate to the "History" or "My Analyzes" section
+> > > > > - View the complete list of analyses sorted by date
+> > > > > - Apply a filter by date (last week, last month)
+> > > > > - Apply a filter by status (sick only, mature only)
+> > > > > - Tap a specific analysis to view full details
+
+> > > > - Success Criteria:
+> > > > > - User finds history in less than 20 seconds
+> > > > > - List is understandable and quickly scannable
+> > > > > - Filters are functional and intuitive
+> > > > > - Detailed view shows all analysis information
+> > > > > - User finds it useful to be able to filter by criteria
+
+> > > - **Task 5: Interpreting a Critical Zone Alert**
+> > > > - Description for Participant: "The application has sent you an alert notification because it has detected that there are many reported cases of Moniliasis in your area. Find out where to see more information about this alert and what you should do."
+> > > > - Actual User Objective: Understand zone alerts to take preventive action on your crop.
+
+> > > > - Expected Steps:
+> > > > > - Receive push notification (simulated by moderator)
+> > > > > - Tap on the notification
+> > > > > - View "Active Alerts" screen
+> > > > > - Read alert information: affected area, severity, number of cases
+> > > > > - View recommendations or suggested actions
+> > > > > - Identify the affected area on the map
+
+> > > > - Success Criteria:
+> > > > > - User understands that it is a community alert (not just for their farm)
+> > > > > - Understands the severity level (low, medium, high)
+> > > > > - Recommendation information is clear and actionable
+> > > > > - User feels the alert is useful for prevention
+> > > > > - Does not generate unnecessary panic, just information
+
+> > - **Usability Hypothesis**
+
+> > > - **H1: Registration and Login**
+> > > > - "Farmers will complete registration in less than 5 minutes with a 90% success rate, although some will struggle to remember strong passwords."
+> > > > - _Baseline Assumption:_ The registration flow is similar to the familiar WhatsApp/Facebook platform, but password validation may be stricter than usual.
+
+> > > - **H2: Profile Setup**
+> > > > - "70% of users will understand the difference between 'Finca' and 'Lote' without assistance, but 30% will require explanatory tooltips or visual examples."
+> > > > - _Baseline Assumption:_ Agricultural terminology may be clear to some but confusing to others depending on their level of expertise in crop management.
+
+> > > - **H3: Map Visualization**
+> > > > - "All users (100%) will understand the concept of the analysis map, but 30% will struggle to navigate with touch gestures (zoom, pan)."
+> > > > - _Baseline Assumption:_ Maps are conceptually clear, but touch interaction may be new for less experienced smartphone users.
+
+> > > - **H4: Use of Filters in History**
+> > > > - "60% of users will find and use filters on their own. The remaining 40% will need a visual cue or demonstration."
+> > > > - _Baseline Assumption:_ Filters are an advanced feature that not all users naturally discover on their first session.
+
+> > > - **H5: Understanding Alerts**
+> > > > - "75% of users will understand that alerts are community-wide (area-wide) and not just for their property, reducing unnecessary anxiety."
+> > > > - _Baseline Assumption:_ Clear communication of "area" vs. "your property" is critical to avoid misunderstandings about the severity of the situation.
+
+> > - **Research Questions**
+> > > Task-Associated Questions:
+> > > - **Task 1 (Registration):**
+> > > > - Do users understand why they need to register with an email address instead of just a mobile number?
+> > > > - Are password validations (minimum characters, complexity) clear or frustrating?
+> > > > - Does the email verification flow (if applicable) cause abandonment?
+
+> > > - **Task 2 (Profile Setup):**
+> > > > - Do users see value in setting up their profile before using core features?
+> > > > - Does GPS location capture generate privacy concerns?
+> > > > - Is a guided step-by-step onboarding process necessary, or do they prefer free exploration?
+
+> > > - **Task 3 (Map):**
+> > > > - Are the map colors/icons distinguishable in direct sunlight (field use)?
+> > > > - Do users understand that the map also shows analytics from other farmers (community)?
+> > > > - Is the level of detail in the popups sufficient or excessive?
+
+> > > - **Task 4 (History):**
+> > > > - What metrics or visualizations do you expect to see in the history (charts, statistics)?
+> > > > - Are the filters offered the most useful, or are there other criteria you're looking for?
+> > > > - Do you prefer a list view or a calendar/timeline view?
+
+> > > - **Task 5 (Alerts):**
+> > > > - Are alerts perceived as helpful or as spam/noise?
+> > > > - What concrete actions do you expect to be able to take from an alert?
+> > > > - Would the frequency of alerts be problematic if there are many cases in the area?
+
+> > > General Satisfaction Questions:
+> > > - How likely are you to recommend CocoApp to another cocoa farmer? (NPS)
+> > > - What functionality were you hoping to find that isn't present?
+> > > - Is there anything you would remove because it doesn't add value?
+> > > - Does the visual design convey professionalism and trust?
+> > > - Would you be willing to pay for this tool? How much do you consider fair?
+
 ### 4. Automatic Software Testing
 
 ### 5. Evidence of Ceremonies 
