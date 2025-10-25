@@ -879,6 +879,70 @@
 
 
 ### 5. Evidence of Ceremonies 
+> ### 5.1 Retrospective
+> > Dynamics Used: Starfish Retrospective (Start, Stop, Continue, More of, Less of)
+> > > - Continue:
+> > > > - Pair programming to solve complex problems (Bluetooth, maps)
+> > > > - Daily timely and concise standups
+> > > > - Partial demos during the sprint for early validation
+> > > > - Technical documentation updated in real time
+
+> > > - Start:
+> > > > - Dedicate the first day of the sprint to technical setup and configuration
+> > > > - Mandatory code reviews before merging (even if we are a small team)
+> > > > - Time-boxing for tasks that extend (maximum 4 hours of research)
+> > > > - Weekly mob programming session for complex features
+
+> > > - Stop:
+> > > > - Postpone testing until the end of the sprint (generates technical debt)
+> > > > - Commits directly to main without PR (occurred twice per week) urgency)
+> > > > - Working late at night to "catch up" tasks (burnout risk)
+
+> > > - More of (Do more):
+> > > > - Validations with real users during development
+> > > > - Proactive refactoring when we see complex code
+> > > > - Celebrating small achievements (successful Bluetooth connection was a big milestone)
+
+> > > - Less of (Do less):
+> > > > - Unplanned meetings that interrupt workflow
+> > > > - Overthinking simple solutions (KISS principle)
+
+> > Commitment vs. Delivery:
+> > > - Story Points Committed: 63 SP
+> > > - Story Points Delivered: 63 SP
+> > > - Compliance: 100% 
+
+> > Quality:
+> > > - Bugs in Production: 0
+> > > - Bugs Found in Review: 2 (minor, fixed)
+> > > - Code Coverage: 35% (target not met)
+> > > - Linting Errors: 0
+
+> > Team Velocity:
+> > > - Sprint 1: 26 SP
+> > > - Sprint 2: 63 SP
+> > > - Increment: 142% 
+
+> > Satisfaction:
+> > > - Team Satisfaction: 8.5/10
+> > > - PO Satisfaction: 9/10
+> > > - NPS (Stakeholders): +80 (promoters)
+
+> > Ceremonies:
+> > > - Average Attendance: 98%
+> > > - Average Duration vs. Planned: +5% (acceptable)
+> > > - Impediments resolved: 83%
+
+> > **Product Owner Feedback:**
+> > > - "The map is exactly what we expected, very visual."
+> > > - "The integration with the sensor works surprisingly well."
+> > > - "The alerts are going to be very useful for community prevention."
+> > > - "It would be good to have push notifications when there is an alert, not just see them in the app."
+> > > - "The map could show a heat map of the concentration of patients."
+
+> > **Sprint 2 Conclusion:**
+> > > - Successful Sprint with 100% delivery of committed features. They highlight the integration with physical sensors and the interactive map as significant technical milestones. Technical debt in testing will be a priority in Sprint 3. The team demonstrated high execution capacity and continuous improvement.
+
 
 > ### 5.2 Evidence
 > > We attach some images as evidence of the work carried out: 
