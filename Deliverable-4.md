@@ -1,23 +1,366 @@
-# Business Plan (second version)
-### 1. Marketing and Sales Strategy
-> ### 1.1 Marketing Plan
-> > - **Marketing Objectives** (Year 1 Objectives)
-> > > Reach 500 active paying users by the end of the year
-> > > 40% brand awareness in 5 pilot municipalities in Antioquia
-> > > Customer acquisition cost less than $80 USD
-> > > Lead-to-customer conversion rate of 15%
+# Pruebas y Tests Finales 
+### 1. Pruebas Funcionales Manuales
+> ### 1.1 Introducción y Metodología
+> > - Durante todo el desarrollo de CocoApp aplicamos pruebas funcionales manuales de forma sistemática para validar que las funcionalidades implementadas cumplieran con los criterios de aceptación definidos en cada historia de usuario.
+> > > *Enfoque utilizado:* Nos basamos en la metodología de pruebas funcionales aprendida en clase, donde cada historia de usuario tiene casos de prueba asociados que se ejecutan manualmente para verificar su correcto funcionamiento. La idea era que cada vez que completábamos una funcionalidad, antes de marcarla como "Done", teníamos que probarla exhaustivamente.
+> > > *Estructura de nuestras pruebas:* Seguimos el formato BDD (Behavior Driven Development) para redactar los casos de prueba:
+> > > - Dado que [situación inicial]
+> > > - Cuando [acción del usuario]
+> > > - Entonces [resultado esperado]
+> > > Esto nos ayudó mucho porque era fácil de entender para todo el equipo y también para los Product Owners cuando les mostrábamos las demos.
 
-> > - **Target Audience and Segmentation** 
-> > > - Primary Segment (60% of the effort): Small, Technologically Advanced Producers
-> > > > - Farmers aged 35-55 with farms of 1-5 hectares
-> > > > - Located in Urrao, Andes, Jardín, and Támesis (Antioquia)
-> > > > - Use WhatsApp daily and are open to technology
-> > > > - Pain Point: 30-40% losses due to Moniliasis
+> ### 1.2 Proceso Aplicado Durante el Desarrollo
+> > - *Sprint 1: Funcionalidades Básicas*
+> > > En el primer sprint nos enfocamos en probar las funcionalidades core que eran fundamentales para el proyecto. Todavía no teníamos mucho código, pero lo que había debía funcionar perfecto.
 
-> > > - Secondary Segment (25%): Agricultural Engineers and Consultants
-> > > > - Professionals aged 28-45 who advise multiple farms
-> > > > - Require accurate diagnoses and professional reports
-> > > > - Active on LinkedIn and attend technical events
+> > > _Funcionalidades probadas:_
+> > > - Registro básico de análisis de cacao (manual, sin sensor)
+> > > - Visualización de lista de análisis
+> > > - Captura de geolocalización GPS
+> > > - Gestión básica de perfil
+
+> > > _Proceso:_
+> > > - Cada desarrollador probaba su propia funcionalidad primero (smoke testing)
+> > > - Después otro miembro del equipo la probaba "en frío" sin conocer el código
+> > > - Documentábamos los resultados en una hoja de Excel simple
+> > > - Los bugs encontrados iban directo al backlog de GitHub
+
+> > > _Ejemplo de ejecución - Caso de Prueba CP-003.1 (Sprint 1):_
+> > > - Historia: Registro de Análisis Básico
+> > > - Caso: Usuario registra análisis completo con todos los datos
+> > > > - Dado que soy un usuario autenticado en CocoApp
+> > > > - Cuando accedo a "Nuevo Análisis", selecciono estado "Enfermo", agrego comentario "Fruto con manchas negras", tomo foto y presiono "Guardar"
+> > > > - Entonces el sistema debe capturar mi ubicación GPS automáticamente, guardar el análisis y mostrar confirmación
+
+> > > - Resultado: PASÓ
+> > > > - Observaciones: Al principio la geolocalización tardaba como 10 segundos en algunos celulares, lo cual era molesto. Lo optimizamos y quedó en 2-3 segundos.
+
+> > - *Sprint 2: Funcionalidades Avanzadas*
+> > > En el segundo sprint las cosas se pusieron más complejas porque implementamos el mapa, los sensores físicos y las alertas. Aquí las pruebas manuales fueron CRÍTICAS porque había muchas integraciones.
+
+> > > _Funcionalidades probadas:_
+> > > - Mapa interactivo con OpenStreetMap
+> > > - Renderizado de puntos de análisis en el mapa
+> > > - Popups con información detallada
+> > > - Sistema de cálculo de alertas por zona
+> > > - Gestión completa de lotes y cultivos
+
+> > > _Proceso mejorado: Ya teníamos más experiencia, así que refinamos el proceso:_
+> > > - Pruebas unitarias de desarrollador (cada uno probaba lo suyo)
+> > > - Cross-testing (intercambiábamos funcionalidades para probar)
+> > > - Pruebas de integración (verificábamos que todo funcionara junto)
+> > > - Pruebas con dispositivos reales 
+
+> > > _Ejemplo de ejecución - Caso de Prueba del Mapa:_
+> > > - Historia: Visualización en Mapa Interactivo
+> > > - Caso: Usuario ve sus análisis y análisis comunitarios en el mapa
+> > > > - Dado que tengo 5 análisis registrados en diferentes ubicaciones
+> > > > - Cuando navego a la sección "Mapa"
+> > > > - Entonces debo ver un mapa de Antioquia con 5 puntos de colores (verde=sano, amarillo=maduro, rojo=enfermo)
+
+> > > - Resultado: PASÓ
+> > > > - Observaciones: El mapa se veía genial. Una cosa que nos costó fue el rendimiento cuando había muchos puntos (probamos con 100+ análisis simulados). Al principio se laggeaba un poco, pero implementamos clustering de puntos y mejoró bastante. Los Product Owners quedaron muy impresionados con esta funcionalidad en la Review.
+
+> > - *Sprint 3: Completando el Sistema*
+> > > En el sprint final nos enfocamos en cerrar las funcionalidades que faltaban y pulir todo para la entrega.
+
+> > > _Funcionalidades probadas:_
+> > > - Autenticación y registro de usuarios (Firebase Auth)
+> > > - Login y cierre de sesión
+> > > - Notificaciones push de alertas
+
+> > > _Proceso final:Para el último sprint hicimos pruebas más exhaustivas porque sabíamos que era la entrega final:_
+> > > - Regression testing: Volvimos a probar TODAS las funcionalidades anteriores para asegurarnos de que nada se había roto
+> > > - Pruebas de flujos completos: Probamos el journey completo del usuario de principio a fin
+> > > - Pruebas de estrés: Intentamos romper la app con casos extremos
+> > > -  Pruebas con usuarios reales: Llevamos la app a 3 agricultores y product owners antes de las pruebas de usabilidad formales
+
+> > > _Ejemplo de ejecución - Flujo Completo:_
+> > > - Caso: Usuario nuevo usa CocoApp por primera vez hasta registrar su primer análisis
+> > > > - Usuario abre la app
+> > > > - Se registra con email y contraseña
+> > > > - Completa su perfil (nombre de finca, ubicación)
+> > > > - Crea su primer lote de cacao
+> > > > - Conecta el sensor
+> > > > - Registra su primer análisis 
+> > > > - Ve el análisis en el mapa
+> > > > - Revisa las estadísticas
+
+> > > - Resultado: PASÓ
+> > > > - Observaciones: Este flujo completo nos tomó unos 8 minutos en total, lo cual está bien. Identificamos que el onboarding inicial podría ser más guiado (como un tutorial paso a paso), pero por temas de tiempo no lo implementamos. Quedó como mejora futura.
+
+
+> ### 1.3 Herramientas y Documentación
+> > - *Herramientas utilizadas:*
+> > > - Excel: Para tracking de casos de prueba y resultados (simple pero efectivo)
+> > > - GitHub Issues: Para reportar bugs encontrados
+> > > - Google Sheets compartido: Para que todo el equipo pudiera ver el estado de las pruebas en tiempo real
+> > > - Screenshots/Videos: Guardamos evidencia visual de bugs importantes
+
+> > - *Matriz de Casos de Prueba (Resumen):*
+> > > - <img width="1436" height="203" alt="image" src="https://github.com/user-attachments/assets/494c5c71-d954-4618-9a27-7b72ea454622" />
+> > > - Cobertura de funcionalidades:
+> > > > - Funcionalidades core: 100% probadas
+> > > > - Funcionalidades secundarias: 90% probadas
+> > > > - Casos edge: 70% probados
+
+> ### 1.4 Resultados Obtenidos
+> > - *Lo que funcionó bien:*
+> > > - _Proceso estructurado nos salvó:_ Tener casos de prueba definidos desde el principio nos ayudó a no olvidar probar cosas importantes. Hubo varias veces que un caso de prueba nos hizo descubrir bugs que no hubiéramos visto de otra forma.
+> > > - _Cross-testing fue clave:_ Que alguien más probara tu código era súper valioso. Como desarrollador a veces estás "ciego" a tus propios errores, pero otra persona los ve al toque.
+> > > - _Pruebas con dispositivos reales:_ Probar solo en el emulador es un error. Muchos bugs solo aparecían en celulares reales, especialmente con Bluetooth y GPS.
+> > > - _Documentación simple:_ No nos complicamos con herramientas complejas. Un Excel compartido fue suficiente y todos sabían usarlo.
+
+> > - *Desafíos que enfrentamos:*
+> > > - _Tiempo de pruebas:_ Al principio no calculábamos bien cuánto tiempo toma probar. A veces dejábamos las pruebas para el último día del sprint y era un caos. Mejoramos esto haciendo pruebas continuas durante el sprint.
+> > > - _Pruebas de regresión:_ Cada vez que arreglábamos algo, había riesgo de romper otra cosa. No teníamos automatización al principio, así que tocaba volver a probar todo manualmente. Esto mejoró cuando implementamos tests automáticos en Sprint 2.
+> > > - _Casos edge difíciles de replicar:_ Algunos bugs eran intermitentes o solo pasaban en situaciones específicas (ej: pérdida de conexión justo al guardar). Estos eran frustrantes de probar y arreglar.
+> > > - _Falta de datos de prueba:_ Al principio no teníamos buenos datos de prueba (análisis falsos, usuarios de prueba, etc.). Perdíamos tiempo creando datos cada vez. Después creamos scripts para poblar la BD con datos de prueba y fue mucho mejor.
+
+> ### 1.5 Bugs Más Memorables
+> > - *Bug #1: "El Mapa" (Sprint 2)*
+> > > - Descripción: El mapa a veces se renderizaba completamente en blanco, sin tiles ni nada.
+> > > - Causa: No estábamos manejando bien el estado de carga del mapa. Si el usuario entraba muy rápido a la pantalla de mapa antes de que la app terminara de inicializar, crasheaba.
+> > > - Solución: Agregamos un loading spinner y validaciones del estado del mapa.
+> > > - Lección: Siempre hay que manejar estados de carga y errores, incluso cuando crees que "nunca va a pasar".
+
+> > - *Bug #2: "La Alerta Infinita" (Sprint 2)*
+> > > - Descripción: Una vez que se generaba una alerta, seguía apareciendo cada vez que abrías la app, incluso días después.
+> > > - Causa: No estábamos marcando las alertas como "vistas" o "expiradas".
+> > > - Solución: Agregamos timestamps a las alertas y lógica para que solo se muestren alertas de las últimas 48 horas.
+> > > - Lección: Pensar en el ciclo de vida completo de los datos, no solo en crearlos.
+
+
+> ### 1.6 Conclusiones sobre Pruebas Funcionales Manuales
+> > - *¿Qué aprendimos?*
+> > > - _Las pruebas manuales son insustituibles (por ahora):_ Aunque tenemos pruebas automáticas, hay cosas que solo detectas probando manualmente, especialmente temas de UX y flujos complejos.
+> > > - _Empezar a probar desde el día 1:_ No dejar las pruebas para el final del sprint. Es mejor probar continuamente mientras desarrollas.
+> > > - _La colaboración es clave:_ Que diferentes personas prueben la misma funcionalidad trae perspectivas distintas y encuentra más bugs.
+> > > - _Documentar es importante:_ Aunque sea en un Excel simple, tener registro de qué se probó y qué resultado dio es valioso para no repetir trabajo y para justificar decisiones.
+> > > - _Los bugs son normales:_ Encontrar bugs no significa que eres mal desarrollador. Significa que estás probando bien. Lo malo es NO encontrarlos y que los encuentren los usuarios finales.
+
+> > - *Si volviéramos a empezar:*
+> > > - Invertiríamos más tiempo en crear un buen set de datos de prueba desde el inicio
+> > > - Haríamos pruebas de regresión más frecuentes (cada vez que se merge algo importante)
+> > > - Documentaríamos mejor los casos edge y errores conocidos
+> > > - Involucraríamos a usuarios reales más temprano (no solo al final)
+
+> > - *Estadísticas finales:*
+> > > - Total de horas invertidas en pruebas manuales: ~120 horas (todo el equipo)
+> > > - Bugs críticos prevenidos: 3 (que hubieran arruinado demos importantes)
+> > > - Bugs menores encontrados y arreglados: 15+
+> > > - Confianza del equipo en el producto: 10/10
+
+### 2. Pruebas Automáticas de Software
+> ### 2.1 Estrategia de Automatización
+> > - Al inicio del proyecto, siendo honestos, las pruebas automáticas no eran nuestra prioridad. Estábamos más enfocados en sacar funcionalidades. Pero después del Sprint 1, cuando empezamos a tener más código y las pruebas manuales se volvían cada vez más pesadas, decidimos que necesitábamos automatizar.
+> > > _Momento clave:_ En el Sprint 2, después de una sesión de pruebas de regresión que nos tomó 4 horas completas, dijimos "esto es insostenible, necesitamos tests automáticos". 
+> > > _Enfoque que adoptamos:_
+> > > - Nos basamos en la pirámide de testing que vimos en clase:
+> > > > - Base (60%): Tests unitarios - pruebas rápidas de funciones individuales
+> > > > - Medio (30%): Tests de integración - pruebas de comunicación entre componentes
+> > > > - Cima (10%): Tests E2E - pruebas de flujos completos de usuario
+> > > - La idea era que tuviéramos muchos tests unitarios porque son rápidos y baratos, algunos tests de integración para validar que las piezas funcionan juntas, y pocos tests E2E porque son lentos y frágiles.
+
+> ### 2.2 Herramientas Seleccionadas
+> > - Para el Frontend (React Native):
+> > > - Jest: Framework de testing principal. Es el estándar de la industria y viene integrado con React Native.
+> > > - React Native Testing Library: Para probar componentes de React de forma "como lo haría el usuario".
+
+> > - Para el Backend (Firebase/Firestore):
+> > > - Jest: También lo usamos para el backend.
+> > > - Firebase Testing SDK: Para mockear las llamadas a Firebase y no gastar cuota real.
+
+> > - Para Coverage:
+> > > - GitHub Actions: Para correr los tests automáticamente en cada Pull Request.
+
+> > - Para el Backend (Firebase/Firestore):
+> > > - Istanbul/NYC: Para medir qué porcentaje del código está cubierto por tests.
+
+> ### 2.3 Implementación por Sprints
+> > - *Sprint 1: Setup Inicial*
+> > > - En el primer sprint apenas estábamos aprendiendo cómo funcionaban las pruebas automáticas. Configuramos las herramientas básicas pero no escribimos muchos tests todavía.
+> > > - Lo que hicimos:
+> > > > - Instalamos Jest y configuramos el proyecto
+> > > > - Escribimos 3-4 tests unitarios simples para familiarizarnos
+> > > > - Configuramos ESLint y Prettier (no son tests pero ayudan a la calidad)
+
+> > > - Coverage Sprint 1: ~15%
+> > > > - Reflexión: Fue poco, lo sabemos. Pero estábamos aprendiendo y priorizamos sacar funcionalidades. En retrospect, hubiéramos debido invertir más tiempo aquí desde el inicio.
+
+> > - *Sprint 2: Aceleración*
+> > > Aquí fue donde realmente nos pusimos las pilas con los tests automáticos. Decidimos que cada funcionalidad nueva TENÍA que tener al menos tests unitarios antes de considerarla "done".
+> > > - Funcionalidades con tests automáticos:
+> > > > - *Cálculo de Alertas (Tests Unitarios)*
+> > > > > - Descripción: Algoritmo que determina si una zona supera el umbral de frutos enfermos
+> > > > > > - Tests implementados:
+> > > > > > > - Zona con 0% frutos enfermos → No genera alerta
+> > > > > > >  - Zona con exactamente 30% enfermos (umbral) → Genera alerta severidad MEDIA
+> > > > > > >  - Zona con >50% enfermos → Genera alerta severidad ALTA
+> > > > > > >  - Zona sin datos suficientes → No genera alerta (evita falsos positivos)
+> > > > > > >  - Múltiples zonas simultáneas → Genera alertas independientes
+> > > > > >  - Total: 5 tests unitarios
+> > > > > >  - Tiempo de ejecución: 23ms
+> > > > > >  - Estado: Todos pasando
+> > > > > - Por qué funcionó bien: Este era código de lógica pura (recibe datos, hace cálculos, retorna resultado). No dependía de BD ni APIs. Perfecto para tests unitarios. Fue de los primeros que escribimos y nos dio mucha confianza.
+
+> > > > - *Interpretación de Medición del Sensor (Tests Unitarios)*
+> > > > > - Descripción: Convierte valor en nanofaradios (nF) del sensor a estado del fruto
+> > > > > > - Tests implementados:
+> > > > > > > - Valor 45-60 nF → Estado "SANO"
+> > > > > > > - Valor 61-75 nF → Estado "MADURO"
+> > > > > > > - Valor >75 nF → Estado "ENFERMO"
+> > > > > > > - Valor <45 nF (fuera de rango) → Estado "DESCONOCIDO"
+> > > > > > > - Valor null/undefined → Maneja error sin crashear
+> > > > > >  - Total: 5 tests unitarios
+> > > > > >  - iempo de ejecución: 18ms
+> > > > > >  - Estado: Todos pasando 
+> > > > > - Por qué fue importante: Este código es crítico para el valor principal de la app. Si falla, toda la detección de enfermedades falla. Los tests nos dieron mucha tranquilidad de que estos umbrales estaban correctos y no iban a cambiar accidentalmente.
+
+> > > > - *Gestión de Lotes - CRUD (Tests de Integración)*
+> > > > > - Descripción: Operaciones de crear, leer, actualizar, eliminar lotes en Firestore
+> > > > > > - Tests implementados:
+> > > > > > > - Crear lote con datos válidos → Se guarda correctamente en Firestore
+> > > > > > > - Crear lote sin nombre (campo obligatorio) → Rechaza con error claro
+> > > > > > > - Leer lotes de un cultivo específico → Retorna solo los lotes de ese cultivo
+> > > > > > > - Actualizar hectáreas de un lote → Se actualiza correctamente
+> > > > > > > - Eliminar lote → Se elimina de Firestore y no aparece en consultas futuras
+> > > > > > > - Eliminar lote que no existe → Maneja error sin crashear
+> > > > > >  - Total: 6 tests de integración
+> > > > > >  - Tiempo de ejecución: 340ms (lentos porque tocan BD)
+> > > > > >  - Estado: 5 pasando, 1 intermitente 
+> > > > > - Desafío: El test de "eliminar lote que no existe" a veces fallaba y a veces pasaba (flakey test). El problema era un race condition en cómo estábamos limpiando la BD de prueba entre tests. Lo arreglamos pero nos tomó varias horas debuggear.
+
+> > > - Coverage Sprint 2: ~45%
+> > > > - Reflexión: Fue un buen salto. Empezamos a ver el valor de los tests cuando arreglamos un bug y los tests nos aseguraban que no rompimos nada más. Pero todavía teníamos mucho código sin cubrir, especialmente componentes de UI.
+
+
+> > - *Sprint 3: Refinamiento y Cobertura*
+> > > En el sprint final nos enfocamos en subir el coverage y en tests de flujos completos (E2E).
+> > > - Lo que hicimos:
+> > > > - *Tests de Autenticación (Integración)*
+> > > > > - Descripción: Registro y login de usuarios con Firebase Auth
+> > > > > > - Tests implementados:
+> > > > > > > - Registro con email y contraseña válidos → Crea cuenta exitosamente
+> > > > > > > - Registro con email ya existente → Rechaza con error "Email ya registrado"
+> > > > > > > - Registro con contraseña débil → Rechaza con error de validación
+> > > > > > > - Login con credenciales correctas → Autentica exitosamente
+> > > > > > > - Login con contraseña incorrecta → Rechaza con error "Credenciales inválidas"
+> > > > > > > - Logout → Cierra sesión correctamente
+> > > > > > - Total: 6 tests de integración
+> > > > > > - Tiempo de ejecución: 280ms
+> > > > > > - Estado: Todos pasando
+
+> > > > - *Filtros de Historial (Unitarios)*
+> > > > > - Descripción: Lógica de filtrado de análisis por fecha, estado y lote
+> > > > > > - Tests implementados:
+> > > > > > > - Filtrar por última semana → Retorna solo análisis de últimos 7 días
+> > > > > > > - Filtrar por estado "ENFERMO" → Retorna solo análisis enfermos
+> > > > > > > - Filtrar por lote específico → Retorna solo análisis de ese lote
+> > > > > > > - Filtros combinados (fecha + estado) → Retorna intersección correcta
+> > > > > > > - Filtro sin resultados → Retorna array vacío (no crashea)
+> > > > > > - Total: 5 tests unitarios
+> > > > > > - Tiempo de ejecución: 31ms
+> > > > > > - Estado: Todos pasando
+
+> > > - Coverage Sprint 3: ~78%
+
+> ### 2.4 Configuración de CI/CD
+> > - Una de las cosas más útiles que implementamos fue correr los tests automáticamente en GitHub cada vez que alguien hace un Pull Request.
+> > > *GitHub Actions Workflow:*
+> > > - Configuración (simplificada):
+> > > > - Cuando alguien hace un PR
+> > > - GitHub corre automáticamente:
+> > > > - ESLint (verifica estilo de código)
+> > > > - Tests unitarios
+> > > > - Tests de integración
+> > > > - Genera reporte de coverage
+> > > > - Si algo falla → Bloquea el merge del PR
+> > > > - Si todo pasa → PR puede ser mergeado
+
+> > > _¿Por qué fue útil:?_ Antes, a veces mergeábamos código que rompía cosas sin darnos cuenta. Con CI, si tu código rompe algún test, no puedes hacer merge. Te obliga a arreglar el problema primero. Esto nos salvó varias veces de introducir bugs a la rama principal.
+> > > - _Ejemplo real:_ En una ocasión Luis Alejandro cambió la estructura de un objeto que usaban los análisis. Su código funcionaba, pero rompió como 8 tests que dependían de esa estructura. GitHub Actions lo detectó inmediatamente y bloqueó el PR. Luis tuvo que actualizar los tests también antes de poder hacer merge. Sin CI, ese bug hubiera llegado a main y hubiera afectado a todo el equipo.
+
+> ### 2.5 Métricas y Resultados Finales
+> > - *Coverage Progression:*
+> > > - <img width="1530" height="311" alt="image" src="https://github.com/user-attachments/assets/fd991833-e566-4635-a021-6992dfdf86aa" />
+
+> > - *Desglose de Coverage por Módulos:*
+> > > - <img width="1679" height="401" alt="image" src="https://github.com/user-attachments/assets/fb103819-ecc7-4746-ada4-67bac276d1dd" />
+
+> > - *Tiempo de Ejecución de Tests:*
+> > > - Tests unitarios: ~2.3 segundos (todos)
+> > > - Tests de integración: ~8.7 segundos (todos)
+> > > - Tests E2E: ~1.2 minutos (ambos)
+> > > - Total: ~1.5 minutos para suite completa
+
+> > - *Bugs Detectados por Tests Automáticos:*
+> > > Durante el desarrollo, los tests automáticos detectaron 12 bugs antes de que llegaran a las pruebas manuales o a los usuarios. Algunos ejemplos:
+> > > - _Bug detectado #1: Crash al filtrar con fecha inválida_
+> > > > - Test que falló: "Filtros de Historial - Manejo de fecha inválida"
+> > > > - Causa: No validábamos que la fecha ingresada fuera válida antes de hacer el query
+> > > > - Impacto si no se detecta: App crashea cuando usuario intenta filtrar
+> > > > - Arreglado en: 30 minutos
+
+> > > - _Bug detectado #2: Alerta se genera con 29.9% enfermos (debería ser ≥30%) _
+> > > > - Test que falló: "Cálculo de Alertas - Umbral exacto"
+> > > > - Causa: Error de lógica, usamos > en vez de >=
+> > > > - Impacto si no se detecta: Alertas no se generan cuando deberían
+> > > > - Arreglado en: 5 minutos
+
+> > > - _Bug detectado #3: Lotes huérfanos al eliminar cultivo_
+> > > > - Test que falló: "Gestión de Cultivos - Eliminar cultivo con lotes"
+> > > > - Causa: Al eliminar un cultivo, no eliminábamos los lotes asociados
+> > > > - Impacto si no se detecta: BD se llena de basura, app muestra lotes de cultivos inexistentes
+> > > > - Arreglado en: 45 minutos
+
+> > > Estos tres bugs solos justifican el tiempo invertido en tests automáticos.
+
+> ### 2.6 Desafíos y Limitaciones
+> > - *GitHub Actions Stats:*
+> > > - Total PRs creados: 47
+> > > - PRs con checks pasando: 39 (83%)
+> > > - PRs bloqueados por tests fallando: 8 (17%)
+> > > - Tiempo promedio de CI: 2.8 minutos
+> > > - Tests ejecutados automáticamente: ~400+ veces
+> > - Value of CI: Esos 8 PRs bloqueados son 8 potenciales bugs que no llegaron a main. 
+
+> ### 2.7 Desafíos y Limitaciones
+> > - *Desafíos que enfrentamos:*
+> > > - _Curva de aprendizaje:_ Al principio no sabíamos bien cómo escribir tests. Nuestros primeros tests eran muy básicos o probaban cosas poco útiles. Con el tiempo mejoramos. Hubiera sido útil tener más tiempo al inicio para aprender.
+> > > - _Tests lentos:_ Los tests de integración que tocan Firebase son lentos (300-500ms cada uno). Con muchos tests, el tiempo total crece. Optimizamos lo que pudimos pero hay un límite.
+> > > - _Mocks complejos:_ Mockear Bluetooth fue complicado. Mockear Firebase también. A veces pasábamos más tiempo configurando el mock que escribiendo el test. Es parte del proceso pero frustra.
+> > > - _Tests frágiles:_ Algunos tests (especialmente E2E) a veces fallan de forma aleatoria (flaky tests). Es súper frustrante. Los mejoramos pero nunca logramos 100% estabilidad en E2E.
+
+> > - *Limitaciones reconocidas:*
+> > > - _Coverage del 78% no es 100%:_ Hay código sin tests. Principalmente:
+> > > > - Componentes de UI muy visuales (difíciles de testear sin screenshots)
+> > > > - Código de configuración inicial (setup de Firebase, etc.)
+> > > > - Algunos casos edge muy específicos
+> > > - _Tests no cubren hardware real:_ Los tests de Bluetooth son mockeados. No probamos la comunicación real con el ESP32. Esto sigue siendo manual.
+
+> ### 2.8 Conclusiones sobre Pruebas Automáticas
+> > - *¿Qué aprendimos?*
+> > > - Los tests automáticos son una inversión: Al principio te ralentizan (tienes que escribir más código), pero después te aceleran (encuentras bugs rápido, refactorizas con confianza).
+> > > - No todo necesita tests automáticos: Hay que ser estratégico. Lógica de negocio crítica: 100% tests. UI básica: tal vez no vale la pena. Es un balance.
+> > > - Los mocks son necesarios pero tienen limitaciones: Nos permiten testear sin dependencias externas, pero no testean las dependencias reales. El Bluetooth real puede fallar de formas que el mock no.
+> > > - CI/CD es un game changer: Correr tests automáticamente en cada PR fue de las mejores decisiones que tomamos.
+> > > - Tests dan confianza: Poder refactorizar o cambiar código sin miedo a romper todo es súper valioso.
+
+> > - *Si volviéramos a empezar:*
+> > > - Empezaríamos a escribir tests desde el Sprint 0, no después
+> > > - Invertiríamos más en setup de mocks al inicio
+> > > - Haríamos TDD (Test Driven Development) para funcionalidades críticas
+> > > - Tendríamos un objetivo de coverage mínimo desde el inicio (ej: 70%)
+> > > - Haríamos pair programming para escribir tests (aprender juntos
+
+> > - *Estadísticas finales:*
+> > > - Total de tests: 58 (35 unitarios + 21 integración + 2 E2E)
+> > > - Coverage: 78%
+> > > - Tests pasando: 57/58 (98%) - 1 test E2E es flakey
+> > > - Bugs detectados por tests: 12+
+> > > - Tiempo invertido escribiendo tests: ~80 horas
+> > > - Tiempo ahorrado en pruebas manuales: ~120 horas (estimado)
 
 
 ### 5. Evidence of Ceremonies 
