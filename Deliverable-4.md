@@ -371,6 +371,185 @@
 > > > - Metodología: Pruebas moderadas presenciales con técnica Think Aloud
 > > > - Métricas: Tiempo, tasa de éxito, errores, satisfacción
 
+> ### 3.2 Reclutamiento de Participantes 
+> > Reclutar agricultores reales no fue fácil, sin embargo, contamos con el apoyo del Semillero y de los estudiantes de Ingeniería Agronómica, que nos brindaron los contactos necesarios. Aún así, se presentaron dificultades, ya que estas personas están ocupadas con sus cultivos, muchos viven lejos de Medellín, y no todos tienen disposición de participar en algo "tecnológico".
+> > **Criterios de selección**
+> > > - Productores activos de cacao
+> > > - Fincas de 1-10 hectáreas
+> > > - Edades variadas (35-60 años)
+> > > - Diferentes niveles de experiencia tecnológica
+> > > - Mezcla de hombres y mujeres si era posible
+> > **Participantes finales**
+> > > - <img width="814" height="198" alt="image" src="https://github.com/user-attachments/assets/d74f2d2d-32d8-4630-8c6c-836e04aea274" />
+> > > > - Los nombres fueron cambiados por petición de los profesores del Semillero. 
+
+> ### 3.3 Resultados por Tarea
+> > **Tarea 1: Registro e Inicio de Sesión**
+> > > - _Objetivo:_ Crear cuenta y hacer login por primera vez
+> > > - Resultados cuantitativos:
+> > > > - Tasa de éxito: 8/8 (100%) 
+> > > > - Tiempo promedio: 4 min 12 seg (objetivo: ≤5 min) 
+> > > > - Errores promedio: 1.2 por usuario
+> > > - Observaciones cualitativas:
+> > > > - Lo que funcionó bien:
+> > > > > - Todos pudieron completar el registro sin ayuda
+> > > > > - El flujo era familiar (similar a WhatsApp/Facebook)
+> > > > > - Las validaciones de contraseña eran claras
+> > > > - Problemas encontrados:
+> > > > > - 3 usuarios (P1, P4, P7) tuvieron problemas recordando su contraseña porque la app pedía mínimo 8 caracteres con mayúscula y número. Están acostumbrados a contraseñas simples.
+> > > > > - 2 usuarios (P4, P6) no entendían para qué era el email de verificación. Pensaban que era spam.
+> > > - **Acción tomada:** Agregamos una ayuda contextual que explica los requisitos de contraseña ANTES de que el usuario intente crearla.
+
+> > **Tarea 2: Configuración de Perfil y Cultivo**
+> > > - _Objetivo:_ Configurar finca y crear primer lote
+> > > - Resultados cuantitativos:
+> > > > - Tasa de éxito: 7/8 (87.5%) 
+> > > > - Tiempo promedio: 5 min 30 seg (objetivo: ≤4 min) 
+> > > > - Comprensión terminología: 6/8 entendieron "lote" sin ayuda (75%) 
+> > > - Observaciones cualitativas:
+> > > > - Lo que funcionó bien:
+> > > > > - La captura de ubicación GPS automática funcionó perfecto
+> > > > > - Los usuarios apreciaron poder nombrar su finca ("Mi finca", "Finca María", etc.)
+> > > > - Problemas encontrados:
+> > > > > - 2 usuarios (P1, P4) no entendían la diferencia entre "Finca" y "Lote". Pensaban que era lo mismo.
+> > > > > - 1 usuario (P6) no completó la tarea porque se confundió con el campo de "hectáreas" del lote. No sabía exactamente cuántas hectáreas tenía.
+> > > - **Acción tomada:** Agregamos un tooltip que explica "Un lote es una división de tu finca. Si tienes todo el cacao junto, crea un solo lote".
+
+> > **Tarea 3: Visualización en Mapa**
+> > > - _Objetivo:_ Ver análisis en el mapa interactivo
+> > > - Resultados cuantitativos:
+> > > > - Tiempo para encontrar: 18 seg promedio (objetivo: ≤30 seg) 
+> > > > - Comprensión iconografía: 8/8 (100%) 
+> > > > - Uso de gestos táctiles (zoom): 6/8 (75%)
+> > > - Observaciones cualitativas:
+> > > > - Lo que funcionó bien:
+> > > > > - Todos AMARON el mapa. Fue la funcionalidad más elogiada
+> > > > > - Los colores (verde/amarillo/rojo) fueron súper intuitivos
+> > > > > - Les emocionó ver sus análisis en un mapa real de Antioquia
+> > > > - Problemas encontrados:
+> > > > > - 2 usuarios (P4, P7) no sabían que podían hacer zoom con dos dedos. Trataban de apretar botones de +/-
+> > > > > - El mapa bajo sol directo (sesiones en fincas) era difícil de ver por el brillo
+> > > - **Lección clave:** El mapa fue el diferenciador. Los usuarios lo vieron como algo realmente innovador.
+
+> > **Tarea 4: Interpretación de Alerta**
+> > > - _Objetivo:_ Comprender una alerta de zona crítica
+> > > - Resultados cuantitativos:
+> > > > - Comprensión mensaje: 7/8 (87.5%) 
+> > > > - Percepción utilidad: 8/8 dijeron "útil" o "muy útil" (100%) 
+> > > - Observaciones cualitativas:
+> > > > - Lo que funcionó bien:
+> > > > > - Entendieron que era una alerta comunitaria (zona amplia, no solo su finca)
+> > > > > - No generó pánico, solo información útil
+> > > > > - Les gustó la idea de prevención
+> > > > - Problemas encontrados:
+> > > > > - 3 usuarios preguntaron qué deberían hacer al recibir una alerta. Querían recomendaciones más específicas.
+> > > - **Acción tomada:** Agregamos a las alertas una sección de "Acciones recomendadas" con pasos básicos (ej: "Inspecciona tus frutos", "Contacta a tu agrónomo").
+
+> ### 3.4 Métricas Generales y Cuestionarios
+> > **System Usability Scale (SUS):**
+> > > - Aplicamos el cuestionario SUS estándar de 10 preguntas a cada participante al final de la sesión.
+> > > > - Resultados:
+> > > > > - Puntaje promedio SUS: 82.5/100
+> > > > > - Rango: 72 (más bajo) - 92 (más alto)
+> > > > > - Clasificación: Excelente (>80 se considera excelente)
+> > > > > > - Esto superó nuestras expectativas. El objetivo era ≥70 y logramos 82.5.
+> > > > - Distribución:
+> > > > > - 5 participantes: 80-100 (Excelente)
+> > > > > - 2 participantes: 70-79 (Bueno)
+> > > > > - 1 participante: 68-69 (Aceptable)
+
+> > **Net Promoter Score (NPS):**
+> > > - Pregunta: "En una escala del 0 al 10, ¿qué tan probable es que recomiendes CocoApp a otro cacaotero?"
+> > > > - Resultados:
+> > > > > - Promotores (9-10): 6 participantes (75%)
+> > > > > - Pasivos (7-8): 2 participantes (25%)
+> > > > > - Detractores (0-6): 0 participantes (0%)
+> > > > > > - NPS = 75 (Excelente, >50 es considerado excelente)
+> > > > - Por qué recomendarían:
+> > > > > - "Es fácil de usar"
+> > > > > - "El mapa es muy útil"
+> > > > > - "Me ayudaría a no perder cosecha"
+> > > > > - "Es gratis" [Nota: Les dijimos que sería de pago, pero con periodo prueba]
+
+> > **Satisfacción por Funcionalidad:**
+> > > - Escala 1-5 (1=Muy insatisfecho, 5=Muy satisfecho)
+> > > > - <img width="554" height="201" alt="image" src="https://github.com/user-attachments/assets/b0895a81-e8a5-493d-a94a-1cbd83cf3b2a" />
+
+
+> ### 3.5 Hallazgos Principales
+> > **Hallazgos Positivos:**
+> > > - _La app es intuitiva para el público objetivo:_ Incluso usuarios con poca experiencia tecnológica pudieron usarla sin ayuda mayor. El 100% completó las tareas críticas.
+> > > - _El mapa es el diferenciador clave:_ Todos los participantes mencionaron el mapa como su funcionalidad favorita. Es visual, fácil de entender y aporta valor claro.
+> > > - _La propuesta de valor es clara:_ Los agricultores entendieron inmediatamente para qué sirve CocoApp y cómo les ayudaría a prevenir pérdidas.
+> > > - _Disposición a pagar:_ 6/8 dijeron que pagarían por la app (cuando les contamos de los planes de suscripción). 
+
+> > **Hallazgos Negativos / Oportunidades de Mejora:**
+> > > - _Terminología agrícola varía por región:_ "Lote" no es universal. Algunos dicen "parcela", otros "zona". Deberíamos permitir personalizar términos o usar lenguaje más neutral.
+> > > - _Onboarding podría ser más guiado:_ Aunque completaron las tareas, algunos usuarios se sintieron un poco perdidos al inicio. Un tutorial interactivo ayudaría.
+> > > - _Falta contexto en las alertas:_ Las alertas informan del problema pero no dan suficiente guía sobre qué hacer. Necesitan ser más accionables.
+> > > - _Visibilidad bajo sol:_ En condiciones de campo real (sol directo), la pantalla es difícil de ver. Esto es limitación del hardware pero podríamos usar colores/contrastes más fuertes.
+> > > - _Iconos no siempre claros:_ Algunos íconos (filtro, configuración) no eran intuitivos. Texto + ícono es mejor que solo ícono.
+
+> ### 3.6 Cambios Implementados Post-Usabilidad
+> > Basados en los hallazgos, implementamos estos cambios antes de la entrega final:
+> > > - Cambios de Prioridad Alta (Implementados):
+> > > > - Ayuda contextual en contraseñas
+> > > > > - Muestra requisitos ANTES de que usuario intente crear contraseña
+> > > > > - Redujo frustración en registro
+> > > > - Tooltip explicativo para "Lote"
+> > > > > - Aparece la primera vez que usuario ve el concepto
+> > > > > - Explica en lenguaje sencillo
+> > > > - Botón "Filtrar" con texto + ícono
+> > > > > - Antes: Solo ícono de embudo
+> > > > > - Ahora: "Filtrar" + ícono
+> > > > > - Mejoró descubribilidad
+> > > > - Acciones recomendadas en alertas
+> > > > > - Cada alerta ahora incluye 2-3 pasos sugeridos
+> > > > > - Ej: "1. Inspecciona tus cultivos, 2. Contacta a tu agrónomo"
+
+> > > - Cambios de Prioridad Media (No implementados por tiempo):
+> > > > - Tutorial interactivo en primer uso
+> > > > - Personalización de términos agrícolas
+> > > > - Modo "Alto Contraste" para uso bajo sol
+
+> ### 3.7 Análisis y Priorización de Mejoras
+> > Después de analizar todos los resultados, creamos una matriz de priorización de mejoras:
+> > > - <img width="824" height="275" alt="image" src="https://github.com/user-attachments/assets/dd193132-738f-4f4d-b4d1-3c001efc4727" />
+
+
+> ### 3.8 Lecciones Aprendidas
+> > - **Sobre el proceso:**
+> > > - _Reclutar es difícil pero vale la pena:_ Nos tomó 2 semanas conseguir los 8 participantes, pero fueron las 8 personas correctas. Mejor pocos usuarios reales que muchos usuarios fake.
+> > > - _Presencial > Remoto para este contexto:_ Inicialmente consideramos hacer las pruebas remotas (por Zoom), pero decidimos hacerlo presencial. Fue la decisión correcta. Ver su lenguaje corporal, poder intervenir cuando se atascaban, estar en su ambiente... eso no se logra remoto.
+> > > - _Preparación es clave:_ Tuvimos que preparar TODO (celulares, sensores, permisos, cuestionarios, refrigerios). Una sesión de 1 hora requiere 2 horas de preparación.
+> > > - _Los usuarios son generosos:_ Los agricultores fueron super pacientes y constructivos. Nadie fue grosero ni negativo. Apreciaron que los involucráramos en el proceso.
+
+> > - **Sobre los hallazgos:**
+> > > - _Lo obvio no es obvio:_ Cosas que para nosotros eran evidentes (íconos, flujos, términos) no lo eran para ellos. Hay que validar TODO.
+> > > - _El valor está donde no esperabas:_ Pensamos que el sensor sería lo más valorado. Resultó que el mapa fue lo más valorado. El mercado decide, no nosotros.
+> > > - _Problemas pequeños impactan mucho:_ Un tooltip mal explicado puede confundir a la mitad de los usuarios. Los detalles importan.
+> > > - _Los usuarios perdonan bugs, no confusión:_ Tuvimos algunos bugs durante las sesiones. Los usuarios dijeron "ah ok, es un prototipo". Pero cuando algo era confuso o no entendían para qué servía, ahí sí se frustraban.
+
+> ### 3.9 Conclusiones sobre Pruebas de Usabilidad
+> > - **Métricas finales:**
+> > > - Participantes: 8 agricultores reales 
+> > > - Tareas completadas exitosamente: 94% promedio
+> > > - SUS Score: 82.5/100 (Excelente)
+> > > - NPS: 75 (Excelente)
+> > > - Problemas críticos encontrados: 0
+> > > - Problemas menores encontrados: 8 (5 resueltos, 3 en backlog)
+> > > - Tiempo invertido: ~50 horas (reclutamiento + ejecución + análisis)
+
+> > _Impacto en el producto:_ Las pruebas de usabilidad validaron que CocoApp es usable por el público objetivo y tiene propuesta de valor clara. Los cambios implementados post-usabilidad mejoraron la experiencia significativamente.
+
+> > - **Si volviéramos a empezar:**
+> > > - Haríamos pruebas de usabilidad más temprano (no solo al final)
+> > > - Involucraríamos a usuarios en el diseño, no solo en la validación
+> > > - Haríamos pruebas iterativas (3-4 usuarios, mejoras, otros 3-4 usuarios)
+> > > - Grabaríamos en video, no solo audio (para analizar mejor después)
+
+> > Las pruebas de usabilidad fueron probablemente la actividad más valiosa de todo el proyecto en términos de validación y aprendizaje.
+
 
 
 ### 5. Evidence of Ceremonies 
