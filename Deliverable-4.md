@@ -550,28 +550,135 @@
 
 > > Las pruebas de usabilidad fueron probablemente la actividad más valiosa de todo el proyecto en términos de validación y aprendizaje.
 
+### 4. Producto Software 
+> ### 4.1 Visión General
+> > Problema inicial:
+> > > - En Antioquia, las enfermedades del cacao causan pérdidas del 30-40%. Los métodos tradicionales de detección son tardíos e imprecisos.
+> > > - Solución: CocoApp - Sistema que combina sensores capacitivos con app móvil para:
+> > > > - Detectar enfermedades tempranamente
+> > > > - Visualizar zonas afectadas en mapa comunitario
+> > > > - Generar alertas cuando zona supera umbrales
+> > > > - Permitir decisiones informadas
 
+> ### 4.2 Alcance Final Implementado
+> > Funcionalidades Completadas:
+> > > - Módulo de Usuario
+> > > > - Registro con email y contraseña
+> > > > - Login y cierre de sesión
+> > > > - Recuperación de contraseña
+> > > > - Gestión de perfil
 
-### 5. Evidence of Ceremonies 
-> ### 5.1 Retrospective
-> > Dynamics Used: Starfish Retrospective (Start, Stop, Continue, More of, Less of)
+> > > - Módulo de Mapa
+> > > > - Visualización OpenStreetMap
+> > > > - Puntos con colores por estado
+> > > > - Popups informativos
+> > > > - Zoom y navegación
 
-> > **Product Owner Feedback:**
-> > > - "The map is exactly what we expected, very visual."
-> > > - "The integration with the sensor works surprisingly well."
-> > > - "The alerts are going to be very useful for community prevention."
-> > > - "It would be good to have push notifications when there is an alert, not just see them in the app."
-> > > - "The map could show a heat map of the concentration of patients."
+> > > - Módulo de Alertas
+> > > > - Cálculo automático de umbrales
+> > > > - Generación de alertas (>30% enfermos)
+> > > > - Notificaciones push
+> > > > - Acciones recomendadas
 
-> > **Final Sprint Conclusion:**
-> > > - Successful Sprint with 100% delivery of committed features. They highlight the integration with physical sensors and the interactive map as significant technical milestones. Technical debt in testing will be a priority in Sprint 3. The team demonstrated high execution capacity and continuous improvement.
+> ### 4.3 Arquitectura Técnica
+> > Stack Tecnológico:
+> > > - Frontend:
+> > > > - React Native 0.72
+> > > > - React Navigation 6
+> > > > - React Native Maps
+> > > > - React Native Bluetooth
+> > > > - Context API
 
+> > > - Backend:
+> > > > - Firebase Authentication
+> > > > - Firestore Database
+> > > > - Firebase Cloud Messaging
+> > > > - Firebase Storage
+> > > > - Cloud Functions
 
-> ### 5.2 Evidence
-> > We attach some images as evidence of the work carried out: 
+> ### 4.4 Evolución del Desarrollo
+> > > - Sprint 0: Planificación completa sin código
+> > > - Sprint 1 (Coverage 15%):
+> > > > - Setup React Native
+> > > > - Firebase configurado
+> > > > - Registro básico de análisis
+> > > > - Geolocalización
+> > > > - MVP muy básico
+> > > - Sprint 2 (Coverage 45%):
+> > > > - Mapa interactivo
+> > > > - Sistema de alertas
+> > > > - Gestión lotes
+> > > > - Funcionalidades core completadas
+> > > - Sprint 3 (Coverage 78%):
+> > > > - Autenticación completa
+> > > > - Notificaciones push
+> > > > - Historial con filtros
+> > > > - Mejoras post-usabilidad
+> > > > - Producto completo y pulido
 
+> ### 4.5 Desafíos Técnicos Superados
+> > Desafío #1: Rendimiento del Mapa
+> > > - Problema: Con 100+ puntos, el mapa se laggeaba.
+> > > - Solución:
+> > > > - Clustering de puntos cercanos
+> > > > - Carga lazy (solo visibles)
+> > > > - Iconos más livianos
+> > > > - Límite 200 puntos simultáneos
 
-> ### 5.3 Updated Backlog
-> > We attach the updated backlog (so far):  
+> > Desafío #2: Cálculo de Alertas
+> > > - Problema: Calcular umbrales en el cliente era lento y consumía batería.
+> > > - Solución: 
+> > > > - Firebase Cloud Functions (serverless)
+> > > > - Se ejecutan al crear análisis
+> > > > - Precalculan alertas
+> > > > - App solo lee alertas ya calculadas
 
+> ### 4.6 Decisiones Técnicas Clave
+> > - React Native vs Native: 
+> > > - Elegimos React Native para código compartido. Trade-off: Bluetooth más complejo, pero beneficio de un codebase.
+
+> > - Firebase vs Backend Custom:
+> > > - Elegimos Firebase para no mantener servidores. Trade-off: Menos control, pero menos trabajo.
+
+> > - OpenStreetMap vs Google Maps: 
+> > > - Elegimos OpenStreetMap (gratis). Trade-off: Menos features, pero suficiente.
+
+> ### 4.7 Lo Que Logramos
+> > - Producto funcional end-to-end
+> > - Agricultores pueden registrar análisis
+> > - Pueden usar sensor capacitivo
+> > - Pueden ver mapa comunitario
+> > - Reciben alertas de riesgo
+> > - Tienen historial completo
+
+> ### 4.8 Lo Que NO Logramos (revisar nota)
+> > - Exportación de Reportes PDF: No implementada por tiempo.
+> > - Modo Offline Completo: Solo básico (muestra cache).
+> > > > - NOTA: De lo que comprometimos desde el inicio del curso, el 100% fue correctamente implementado, lo que ponemos aquí son funcionalidades que nos hubieran gustado implementar, más no las que prometimos. 
+
+> ### 4.9 Bugs Conocidos (No Críticos)
+> > - Bug #1: Popup del mapa a veces no cierra al primer tap.
+> > > - Severidad: Baja | Workaround: Tocar botón X
+> > - Bug #2: Notificación push a veces llega duplicada.
+> > > - Severidad: Baja | Causa: Race condition en Cloud Functions
+
+> ### 4.10 Producto Software 
+> > Adjuntamos imágenes del producto funcionando:
+> > > - 
+
+> ### 4.11 Conclusiones 
+> > **¿Resolvimos el problema? 
+> > > - SI. Construimos una herramienta que es capaz ayudar a reducir pérdidas. Todo lo que comprometimos es completamente funcional y tiene un impacto real en la sociedad. 
+
+> > **¿Valió la pena?**
+> > > - Absolutamente. Aprendimos:
+> > > > - Desarrollo de software real
+> > > > - Trabajo en equipo ágil
+> > > > - Integración hardware/software
+> > > > - Pruebas (manuales, automáticas, usabilidad)
+> > > > - Relación con usuarios reales
+> > > > - Gestión y priorización
+> > > > - Y construimos algo tangible que funciona y tiene potencial de impacto social y económico.
+> > > > > - Si CocoApp ayuda aunque sea a 10 agricultores a perder menos cosecha, ya valió la pena.
+ 
 
