@@ -362,6 +362,16 @@
 > > > - Tiempo invertido escribiendo tests: ~80 horas
 > > > - Tiempo ahorrado en pruebas manuales: ~120 horas (estimado)
 
+### 3. Pruebas de Usabilidad 
+> ### 3.1 Contexto y Protocolo 
+> > En el Sprint 2 diseñamos un Protocolo de Pruebas de Usabilidad completo. Ese protocolo lo ejecutamos en el Sprint 3 con usuarios reales: agricultores de cacao de Antioquia.
+> > **Recordatorio del protocolo**
+> > > - 8-10 participantes (pequeños y medianos productores)
+> > > - 6 tareas de usabilidad definidas
+> > > - Metodología: Pruebas moderadas presenciales con técnica Think Aloud
+> > > - Métricas: Tiempo, tasa de éxito, errores, satisfacción
+
+
 
 ### 5. Evidence of Ceremonies 
 > ### 5.1 Retrospective
