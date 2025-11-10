@@ -667,7 +667,7 @@
 > > > - 
 
 > ### 4.11 Conclusiones 
-> > **¿Resolvimos el problema? 
+> > **¿Resolvimos el problema?**
 > > > - SI. Construimos una herramienta que es capaz ayudar a reducir pérdidas. Todo lo que comprometimos es completamente funcional y tiene un impacto real en la sociedad. 
 
 > > **¿Valió la pena?**
