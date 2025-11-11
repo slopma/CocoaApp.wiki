@@ -664,7 +664,16 @@
 
 > ### 4.10 Producto Software 
 > > Adjuntamos imágenes del producto funcionando:
-> > > - 
+> > > - <img width="488" height="411" alt="image" src="https://github.com/user-attachments/assets/af8f6bd9-c535-4049-8be8-1f7691bc6cfa" />
+> > > - <img width="396" height="322" alt="image" src="https://github.com/user-attachments/assets/e961db68-4d14-4c68-8425-a98dbcbcf868" />
+> > > - <img width="1304" height="518" alt="image" src="https://github.com/user-attachments/assets/309d2883-5ad4-4dbf-9c38-c0e457980290" />
+> > > - <img width="1272" height="164" alt="image" src="https://github.com/user-attachments/assets/97a8e6be-550d-428f-afad-67a9802dcc7e" />
+> > > - <img width="1237" height="543" alt="image" src="https://github.com/user-attachments/assets/4e55c173-95e9-46bf-98cb-bab85139a83f" />
+> > > - <img width="221" height="478" alt="image" src="https://github.com/user-attachments/assets/45daf6cc-6b09-463c-b0bf-04c2a1e17c42" />
+> > > - <img width="1296" height="511" alt="image" src="https://github.com/user-attachments/assets/533b88dd-ce48-4a3f-94d6-70492eb9720c" />
+> > > - <img width="502" height="508" alt="image" src="https://github.com/user-attachments/assets/58867464-233b-4234-979f-bca87f73d9e1" />
+> > > - <img width="467" height="540" alt="image" src="https://github.com/user-attachments/assets/d9fda08d-3cae-4b96-8c26-7d499093d75b" />
+
 
 > ### 4.11 Conclusiones 
 > > **¿Resolvimos el problema?**
